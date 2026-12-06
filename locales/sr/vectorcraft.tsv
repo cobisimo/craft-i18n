@@ -227,68 +227,68 @@
 	  — missing	  — недостаје
 	  — substituted by {style}	  — замењено стилом {style}
 	  — {n} characters from another font	  — {n} знакова из другог фонта
-	 a pin to warp  |  	 прибадачу за искривљење  |  
-	 a point to edit it  |  	 тачку да је уредите  |  
-	 a stroke to add a width point  |  	 потез да додате тачку ширине  |  
+	 a pin to warp  |  	 прибадачу за искривљење  |
+	 a point to edit it  |  	 тачку да је уредите  |
+	 a stroke to add a width point  |  	 потез да додате тачку ширине  |
 	 across a selected object to set the gradient direction	 преко изабраног објекта да поставите смер градијента
-	 across paths to push them along  |  	 преко путања да их гурате  |  
-	 an anchor or path segment to select it  |  	 сидро или сегмент путање да га одаберете  |  
-	 an object to copy its attributes  |  	 објекат да копирате његове атрибуте  |  
-	 an object, then another to blend them  |  	 објекат, затим други да их стопите  |  
+	 across paths to push them along  |  	 преко путања да их гурате  |
+	 an anchor or path segment to select it  |  	 сидро или сегмент путање да га одаберете  |
+	 an object to copy its attributes  |  	 објекат да копирате његове атрибуте  |
+	 an object, then another to blend them  |  	 објекат, затим други да их стопите  |
 	 cancels  |  Double-click the tool for options	 отказује  |  Двоструки клик на алат за опције
 	 for exact size	 за тачну величину
 	 for exact values	 за тачне вредности
-	 from center  |  	 из средишта  |  
+	 from center  |  	 из средишта  |
 	 keeps its proportions)	 задржава пропорције)
-	 near a selected pin to rotate  |  	 близу изабране прибадаче за ротацију  |  
+	 near a selected pin to rotate  |  	 близу изабране прибадаче за ротацију  |
 	 on the canvas to create one	 на платно да креирате један
 	 on the canvas to create one (	 на платно да креирате један (
-	 out from a highlighted edge to place its dimension  |  	 од истакнуте ивице да поставите њену коту  |  
-	 over paths to roughen their outlines  |  	 преко путања да охрапавите њихове обрисе  |  
-	 over paths, and hold still to keep going  |  	 преко путања и мирујте да наставите  |  
-	 right or left to zoom in or out  |  	 десно или лево за увећање или умањење  |  
+	 out from a highlighted edge to place its dimension  |  	 од истакнуте ивице да поставите њену коту  |
+	 over paths to roughen their outlines  |  	 преко путања да охрапавите њихове обрисе  |
+	 over paths, and hold still to keep going  |  	 преко путања и мирујте да наставите  |
+	 right or left to zoom in or out  |  	 десно или лево за увећање или умањење  |
 	 selects several, or draws one inside an artboard)	 одабире више или црта један унутар радне плоче)
-	 the art to add a pin  |  	 по цртежу да додате прибадачу  |  
+	 the art to add a pin  |  	 по цртежу да додате прибадачу  |
 	 the object to duplicate	 објекат за дуплицирање
-	 the object to select  |  	 објекат за избор  |  
+	 the object to select  |  	 објекат за избор  |
 	 to add	 за додавање
-	 to add a corner point  |  	 за додавање угаоне тачке  |  
-	 to add a smooth point  |  	 за додавање глатке тачке  |  
-	 to add smooth points  |  	 за додавање глатких тачака  |  
-	 to apply the selection's to it  |  	 да примијените онај из избора  |  
-	 to blend from it  |  	 да стапате од њега  |  
-	 to change one side  |  	 за промјену једне стране  |  
-	 to close  |  	 за затварање  |  
-	 to constrain proportions  |  	 за задржавање пропорција  |  
-	 to copy  |  	 за копирање  |  
-	 to create area type  |  	 за креирање текста у подручју  |  
-	 to create point type  |  	 за креирање тачкастог текста  |  
-	 to draw  |  	 за цртање  |  
+	 to add a corner point  |  	 за додавање угаоне тачке  |
+	 to add a smooth point  |  	 за додавање глатке тачке  |
+	 to add smooth points  |  	 за додавање глатких тачака  |
+	 to apply the selection's to it  |  	 да примените онај из избора  |
+	 to blend from it  |  	 да стапате од њега  |
+	 to change one side  |  	 за промену једне стране  |
+	 to close  |  	 за затварање  |
+	 to constrain proportions  |  	 за задржавање пропорција  |
+	 to copy  |  	 за копирање  |
+	 to create area type  |  	 за креирање текста у подручју  |
+	 to create point type  |  	 за креирање тачкастог текста  |
+	 to draw  |  	 за цртање  |
 	 to exit editing	 за излазак из уређивања
 	 to finish	 за завршетак
 	 to keep zooming	 за наставак зумирања
-	 to move  |  	 за помјерање  |  
-	 to move in perspective  |  	 за помјерање у перспективи  |  
+	 to move  |  	 за померање  |
+	 to move in perspective  |  	 за померање у перспективи  |
 	 to pan the view	 за померање приказа
 	 to remove pins	 за уклањање прибадача
 	 to remove points	 за уклањање тачака
 	 to sample a color	 за узимање узорка боје
 	 to scale in perspective	 за скалирање у перспективи
 	 to search every command	 за претрагу свих наредби
-	 to select an artboard  |  	 за избор радне плоче  |  
-	 to select more pins  |  	 за избор више прибадача  |  
-	 to select more points  |  	 за избор више тачака  |  
-	 to select multiple objects  |  	 за избор више објеката  |  
+	 to select an artboard  |  	 за избор радне плоче  |
+	 to select more pins  |  	 за избор више прибадача  |
+	 to select more points  |  	 за избор више тачака  |
+	 to select multiple objects  |  	 за избор више објеката  |
 	 to set spacing and orientation	 за постављање размака и оријентације
-	 to set the reference point  |  	 за постављање референтне тачке  |  
+	 to set the reference point  |  	 за постављање референтне тачке  |
 	 to size the brush (	 за величину четкице (
-	 to toggle corner  |  	 за пребацивање угла  |  
-	 to transform  |  	 за трансформисање  |  
-	 to zoom in  |  	 за увећање  |  
+	 to toggle corner  |  	 за пребацивање угла  |
+	 to transform  |  	 за трансформисање  |
+	 to zoom in  |  	 за увећање  |
 	 to zoom into an area	 за зумирање подручја
-	 to zoom out  |  	 за умањење  |  
-	 while dragging to move perpendicular to the plane  |  	 током превлачења за помјерање вертикално на раван  |  
-@msg	"{0}" is not a colour: write it as #rrggbb	"{0}" није боја: напишите је као #ррггбб
+	 to zoom out  |  	 за умањење  |
+	 while dragging to move perpendicular to the plane  |  	 током превлачења за померање вертикално на раван  |
+@msg	"{0}" is not a colour: write it as #rrggbb	"{0}" није боја: напишите је као #rrggbb
 	(closest)	(најближе)
 	+ Add Scale	+ Додај скалу
 	0.2 (quality) to 100 (speed)	0,2 (квалитет) до 100 (брзина)
@@ -303,27 +303,27 @@
 	2 Color Job…	Посао с 2 боје…
 	2-Up	2 одједном
 	256 Colors	256 боја
-	2K Cinema	2К кино
+	2K Cinema	2K кино
 	2up	2 одједном
 	3 Color Job	Посао с 3 боје
 	3 Color Job…	Посао с 3 боје…
 	3 Colors	3 боје
-	3 x 3 Average	Просјек 3 x 3
+	3 x 3 Average	Просек 3 x 3
 	30° Angles	Углови од 30°
-	3D and Materials	3Д и материјали
-	3D Lighting Preset	Предложак 3Д осветљења
-	3D Ribbon	3Д трака
+	3D and Materials	3D и материјали
+	3D Lighting Preset	Предложак 3D осветљења
+	3D Ribbon	3D трака
 	4 bit	4 бита
 	4-Up	4 одједном
 	45° Angles	Углови од 45°
-	4K Cinema	4К кино
-	4K UHD	4К UHD
+	4K Cinema	4K кино
+	4K UHD	4K UHD
 	4up	4 одједном
-	5 x 5 Average	Просјек 5 x 5
+	5 x 5 Average	Просек 5 x 5
 	6 Colors	6 боја
 	60° Angles	Углови од 60°
 	8 Colors	8 боја
-	8K UHD	8К UHD
+	8K UHD	8K UHD
 	90° & 45° & 30° Angles	Углови од 90°, 45° и 30°
 	90° & 45° Angles	Углови од 90° и 45°
 	90° Angles	Углови од 90°
@@ -349,7 +349,7 @@
 swatch	[None]	[Ниједна]
 	[Normal Character Style]	[Нормални стил знакова]
 	[Normal Paragraph Style]	[Нормални стил пасуса]
-	[PDF/X-1a:2001]	[PDF/X-1а:2001]
+	[PDF/X-1a:2001]	[PDF/X-1a:2001]
 	[PDF/X-3:2002]	[PDF/X-3:2002]
 	[PDF/X-4:2010]	[PDF/X-4:2010]
 	[Press Quality]	[Штампарски квалитет]
@@ -360,34 +360,34 @@ swatch	[Registration]	[Регистрација]
 @msg	`aspect` must be a number (%)	`aspect` мора бити број (%)
 @msg	`at` must be [x, y]	`at` мора бити [x, y]
 @msg	`color` must be a colour	`color` мора бити боја
-@msg	`command` must be a command whose menu item opens a dialog (see ui.menuDialog)	`command` мора бити наредба чија ставка менија отвара дијалог (види уи.менудиалог)
+@msg	`command` must be a command whose menu item opens a dialog (see ui.menuDialog)	`command` мора бити наредба чија ставка менија отвара дијалог (види ui.menuDialog)
 @msg	`corners` must be an array of anchor indices, not {v}	`corners` мора бити низ индекса сидара, а не {v}
-@msg	`dither` applies to gradient fills (paint.setFill)	`dither` се примењује на градијентне испуне (паинт.сетфилл)
-@msg	`dither` applies to gradient fills (stroke: false)	`dither` се примењује на градијентне испуне (строке: фалсе)
-@msg	`dither` must be true or false	`dither` мора бити труе или фалсе
+@msg	`dither` applies to gradient fills (paint.setFill)	`dither` се примењује на градијентне испуне (paint.setFill)
+@msg	`dither` applies to gradient fills (stroke: false)	`dither` се примењује на градијентне испуне (stroke: false)
+@msg	`dither` must be true or false	`dither` мора бити true или false
 @msg	`freeform.lines` must be an array	`freeform.lines` мора бити низ
 @msg	`freeform.points` must be an array	`freeform.points` мора бити низ
 @msg	`gradient` must be an object	`gradient` мора бити објекат
-@msg	`id` is the step reference {r}, which only `run` and `command_batch` resolve	`id` је референца на корак {r}, коју разрјешавају само `run` и `command_batch`
+@msg	`id` is the step reference {r}, which only `run` and `command_batch` resolve	`id` је референца на корак {r}, коју разрешавају само `run` и `command_batch`
 @msg	`ids` must be an array of object ids, not {v}	`ids` мора бити низ ID-ова објеката, а не {v}
 @msg	`library` is a library id or name (see {list})	`library` је ID или назив библиотеке (види {list})
 @msg	`method` must be classic or perceptual	`method` мора бити classic или perceptual
 @msg	`mode` applies to freeform gradients	`mode` се примењује на градијенте слободног облика
-@msg	`mode` must be grayscale, rgb, hsb, cmyk or websafe	`mode` мора бити grayscale, ргб, хсб, cmyk или websafe
+@msg	`mode` must be grayscale, rgb, hsb, cmyk or websafe	`mode` мора бити grayscale, rgb, hsb, cmyk или websafe
 @msg	`sampleSize` must be 1, 3 or 5	`sampleSize` мора бити 1, 3 или 5
 @msg	`stops` must be an array	`stops` мора бити низ
-@msg	`svg` must be an object of SVG options (see document.formats)	`svg` мора бити објекат SVG опција (види доцумент.форматс)
-@msg	`to` must be "corner" or "smooth"	`to` мора бити "цорнер" или "смоотх"
+@msg	`svg` must be an object of SVG options (see document.formats)	`svg` мора бити објекат SVG опција (види document.formats)
+@msg	`to` must be "corner" or "smooth"	`to` мора бити "corner" или "smooth"
 @msg	`{_1}` is no save command	`{_1}` није наредба чувања
 @msg	`{area}` is no recovery area name	`{area}` није назив подручја за опоравак
-@msg	`{color}` is not a colour (#rrggbb or a preset name)	`{color}` није боја (#ррггбб или назив предлошка)
+@msg	`{color}` is not a colour (#rrggbb or a preset name)	`{color}` није боја (#rrggbb или назив предлошка)
 @msg	`{file}` isn't a VectorCraft document, a PDF or a PDF-compatible .ai file	`{file}` није VectorCraft документ, PDF нити .ai датотека компатибилна с PDF-ом
 @msg	`{given}` isn't a library panel (see window.swatchLibrary)	`{given}` није панел библиотеке (види window.swatchLibrary)
 @msg	`{id}` has no envelope dialog	`{id}` нема дијалог омотнице
 @msg	`{keep}` is not a side of this axis	`{keep}` није страна ове осе
 @msg	`{key}` must be `auto` or a language code such as `en` or `zh-hant`	`{key}` мора бити `auto` или код језика попут `en` или `zh-hant`
-@msg	`{key}` must be a #rrggbb color	`{key}` мора бити боја #ррггбб
-@msg	`{key}` must be a #rrggbb colour	`{key}` мора бити боја #ррггбб
+@msg	`{key}` must be a #rrggbb color	`{key}` мора бити боја #rrggbb
+@msg	`{key}` must be a #rrggbb colour	`{key}` мора бити боја #rrggbb
 @msg	`{key}` must be a number	`{key}` мора бити број
 @msg	`{key}` must be a number, not {v}	`{key}` мора бити број, а не {v}
 @msg	`{key}` must be a string	`{key}` мора бити низ знакова
@@ -396,15 +396,15 @@ swatch	[Registration]	[Регистрација]
 @msg	`{key}` must be an array of these names: {_1}	`{key}` мора бити низ ових назива: {_1}
 @msg	`{key}` must be between {min} and {max} (got {x})	`{key}` мора бити између {min} и {max} (добивено {x})
 @msg	`{key}` must be one of {_1}	`{key}` мора бити једно од {_1}
-@msg	`{key}` must be true or false	`{key}` мора бити труе или фалсе
+@msg	`{key}` must be true or false	`{key}` мора бити true или false
 @msg	`{k}` must be [x, y]	`{k}` мора бити [x, y]
 @msg	`{name}` has no options	`{name}` нема опција
 @msg	`{name}` is a built-in workspace; choose another name	`{name}` је уграђени радни простор; изаберите други назив
-@msg	`{name}` is a process colour: tints apply to global and spot colours	`{name}` је процесна боја: нијансе се примењују на глобалне и спот боје
+@msg	`{name}` is a process colour: tints apply to global and spot colours	`{name}` је процесна боја: нијансе се примењују на глобалне и spot боје
 @msg	`{name}` is no recovery entry name	`{name}` није назив уноса за опоравак
 @msg	`{name}` isn't a colour swatch	`{name}` није узорак боје
-@msg	`{path}` must be a bool or an object of bools	`{path}` мора бити боол или објекат боолова
-@msg	`{s}` is not a colour (#rrggbb or a preset name)	`{s}` није боја (#ррггбб или назив предлошка)
+@msg	`{path}` must be a bool or an object of bools	`{path}` мора бити bool или објекат боолова
+@msg	`{s}` is not a colour (#rrggbb or a preset name)	`{s}` није боја (#rrggbb или назив предлошка)
 @msg	`{text}`: step {i}'s result has no such value (write $$ for a literal $)	`{text}`: резултат корака {i} нема такву вредност (напишите $$ за дословни $)
 @msg	`{text}`: there is no step {i} before this one (steps count from 0; write $$ for a literal $)	`{text}`: пре овог нема корака {i} (кораци се броје од 0; напишите $$ за дословни $)
 @msg	`{tool}` isn't a freehand tool	`{tool}` није алат за слободно цртање
@@ -417,30 +417,30 @@ swatch	[Registration]	[Регистрација]
 @msg	a bristle brush name can have at most {max} characters: `{name}` has {count}	назив четкице с чекињама може имати највише {max} знакова: `{name}` има {count}
 @msg	A browser with WebGPU or WebGL2 is required.	Потребан је прегледник с WebGPU или WebGL2.
 @msg	a calculation has no result, as in a division by zero	израчун нема резултат, као код дељења нулом
-@msg	a clipping path can't be attached to a path	путања исијецања не може се приложити путањи
-@msg	a clipping path can't take objects	путања исијецања не може примити објекте
+@msg	a clipping path can't be attached to a path	путања исецања не може се приложити путањи
+@msg	a clipping path can't take objects	путања исецања не може примити објекте
 @msg	a colour index is 0 to {_1}, not {n}	индекс боје је од 0 до {_1}, а не {n}
-@msg	a colour is an index, #rrggbb or a preset name, not {v}	боја је индекс, #ррггбб или назив предлошка, а не {v}
+@msg	a colour is an index, #rrggbb or a preset name, not {v}	боја је индекс, #rrggbb или назив предлошка, а не {v}
 @msg	a document needs at least one artboard	документ треба барем једну радну плочу
 @msg	a document needs at least one layer	документ треба барем један слој
 	A file dialog is open: choose there first	Дијалог за датотеке је отворен: прво изаберите тамо
 	A File per Object	Датотека по објекту
 	A File…	Датотека…
 @msg	a freeform gradient keeps at least one point	градијент слободног облика задржава барем једну тачку
-@msg	a gradient needs at least two stops	градијент треба барем двије тачке
+@msg	a gradient needs at least two stops	градијент треба барем две тачке
 @msg	a graphic style named `{to}` already exists	графички стил с називом `{to}` већ постоји
 @msg	a key object sits on that point	на тој тачки налази се кључни објекат
 	A later row takes this shortcut	Каснији ред преузима ову пречицу
 @msg	a layer couldn't be read	слој није могуће прочитати
-	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	Наслијеђена .ai датотека садржи једну радну плочу: свака радна плоча коју означите чува се као засебна датотека.
+	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	Наслеђена .ai датотека садржи једну радну плочу: свака радна плоча коју означите чува се као засебна датотека.
 @msg	a linked image can't become a gradient mesh: embed it first	повезана слика не може постати градијентна мрежа: прво је уградите
 	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	Нижа вредност блиско прати потез; виша даје мање тачака и глађе криве.
 @msg	a mask has more than one art block	маска има више од једног блока цртежа
 	A new preset starting from the selected one	Нови предложак који почиње од изабраног
 @msg	a page is missing	недостаје страница
 @msg	a page out of range	страница изван распона
-@msg	a page tree kid isn't a reference	дијете стабла страница није референца
-@msg	a page tree node has no kids	чвор стабла страница нема дјеце
+@msg	a page tree kid isn't a reference	дете стабла страница није референца
+@msg	a page tree node has no kids	чвор стабла страница нема деце
 @msg	a page's placement is not finite	положај странице није коначан
 @msg	a path has too many points	путања има превише тачака
 @msg	a path inside a compound path, blend, envelope, repeat or Intertwine group can't take objects	путања унутар сложене путање, стапања, омотнице, понављања или Intertwine групе не може примити објекте
@@ -456,18 +456,18 @@ swatch	[Registration]	[Регистрација]
 @msg	a PostScript error ({name}; {meaning})	PostScript грешка ({name}; {meaning})
 @msg	a preset named `{_1}` exists	предложак с називом `{_1}` постоји
 	A saved copy of the selected preset	Сачувана копија изабраног предлошка
-@msg	a slice size must be a positive number of points	величина исјечка мора бити позитиван број тачака
-@msg	a spine keeps at least two points	кичма задржава барем двије тачке
+@msg	a slice size must be a positive number of points	величина исечка мора бити позитиван број тачака
+@msg	a spine keeps at least two points	кичма задржава барем две тачке
 @msg	a stream runs past the end	ток иде преко краја
 @msg	a stream's length is wrong	дужина тока је погрешна
 @msg	a stream's length isn't a number	дужина тока није број
 @msg	a swatch or color group named `{n}` exists	узорак боје или група боја с називом `{n}` постоји
-@msg	a value has the wrong type for the operator	вредност има погрешну врсту за оператор
-@msg	a value is outside the range the operator takes	вредност је изван распона који оператор прима
-	A3	А3
-	A4	А4
-	A5	А5
-	A6	А6
+@msg	a value has the wrong type for the operator	вредност има погрешну врсту за operator
+@msg	a value is outside the range the operator takes	вредност је изван распона који operator прима
+	A3	A3
+	A4	A4
+	A5	A5
+	A6	A6
 	About VectorCraft	О Вецторцрафту
 	above	изнад
 	Above Text	Изнад текста
@@ -475,7 +475,7 @@ swatch	[Registration]	[Регистрација]
 	Abutting	Спојено
 	Accent Color	Боја нагласка
 	Accented Edges…	Наглашене ивице…
-@msg	action is required	ацтион је обавезан
+@msg	action is required	action је обавезан
 	Action {n}	Акција {n}
 	Activate Document	Активирај документ
 	Active Perspective Plane	Активна раван перспективе
@@ -565,10 +565,10 @@ swatch	Amber	Јантар
 @msg	an image whose data is cut short was left out	изостављена је слика чији су подаци скраћени
 @msg	an object can't be read	објекат се не може прочитати
 @msg	an object in perspective would leave the edited grid	објекат у перспективи напустио би уређену мрежу
-@msg	An object takes one 3D effect. Edit the existing effect's options, or remove it first.	Објекат прима један 3Д ефекат. Уредите опције постојећег ефекта или га прво уклоните.
+@msg	An object takes one 3D effect. Edit the existing effect's options, or remove it first.	Објекат прима један 3D ефекат. Уредите опције постојећег ефекта или га прво уклоните.
 	Analogous	Аналогне
 	Analogous 2	Аналогне 2
-@msg	anchor must name a registered panel	анцхор мора навести регистровани панел
+@msg	anchor must name a registered panel	anchor мора навести регистровани панел
 	Anchor Point	Сидрена тачка
 	Anchor Point Tool	Алат сидрена тачка
 	Anchor Points	Сидрене тачке
@@ -583,7 +583,7 @@ swatch	Amber	Јантар
 	Anti-alias Rasters	Заглађивање ивица растера
 	Anti-aliased Artwork	Цртеж са заглађеним ивицама
 	Anti-aliasing:	Заглађивање ивица:
-@msg	antiAlias `{id}`: none, art or type	антиалиас `{id}`: ноне, арт или type
+@msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art или type
 	Any except extracting pages	Све осим издвајања страница
 	Any Kind	Било која врста
 	Appearance Attribute	Атрибут изгледа
@@ -591,15 +591,15 @@ swatch	Amber	Јантар
 	Appearance of Black	Изглед црне
 	Appearance Panel	Панел изгледа
 	Appearance panel	Панел изгледа
-	Applied Filters	Примијењени филтери
+	Applied Filters	Примењени филтери
 	Applies the next time VectorCraft starts.	Примењује се при следећем покретању Вецторцрафта.
 	Applies when the linked file is relinked or updated.	Примењује се кад се повезана датотека поново повеже или ажурира.
 	Apply Brush	Примени четкицу
 	Apply Effect	Примени ефекат
 	Apply Graphic Style	Примени графички стил
-	Apply Last Color	Примени посљедњу боју
-	Apply Last Effect	Примени посљедњи ефекат
-	Apply Last Gradient	Примени посљедњи градијент
+	Apply Last Color	Примени последњу боју
+	Apply Last Effect	Примени последњи ефекат
+	Apply Last Gradient	Примени последњи градијент
 	Apply Paragraph Style	Примени стил пасуса
 	Apply SVG Filter…	Примени SVG филтер…
 	Apply to All ({count} more missing)	Примени на све (још недостаје: {count})
@@ -629,8 +629,8 @@ swatch	Aqua	Аква
 	Arrowheads:	Врхови стрелица:
 	Art	Цртеж
 	Art and Bright Colors	Цртеж и јарке боје
-	Art Brush	Умјетничка четкица
-	Art Brush Options	Опције умјетничке четкице
+	Art Brush	Уметничка четкица
+	Art Brush Options	Опције уметничке четкице
 	Art Optimized	Оптимизирано за цртеж
 	Art using a deleted global swatch keeps its colour.	Цртеж који користи избрисани глобални узорак боје задржава своју боју.
 	Artboard Options	Опције радне плоче
@@ -651,7 +651,7 @@ swatch	Aqua	Аква
 	Ask When Modified	Питај кад је измењено
 	Asset Export	Извоз ресурса
 	Asset Export Settings	Поставке извоза ресурса
-	Assign:	Додијели:
+	Assign:	Додели:
 @msg	at this scale the drawing is {w} × {h} pt, more than the canvas holds: choose a smaller scale or fit it to the artboard	у овој скали цртеж је {w} × {h} pt, више него што платно може примити: изаберите мању скалу или га уклопите у радну плочу
 	Attach	Приложи
 	Attach Objects on Path	Приложи објекте на путању
@@ -672,33 +672,33 @@ swatch	Aqua	Аква
 @msg	automation filesystem access is not granted: read authority is absent: {path}	приступ датотечном систему за аутоматизацију није одобрен: нема овлаштења за читање: {path}
 @msg	automation filesystem access is not granted: write authority is absent: {path}	приступ датотечном систему за аутоматизацију није одобрен: нема овлаштења за писање: {path}
 @msg	automation path rejected: a link that leads nowhere: {path}	путања аутоматизације одбијена: веза која не води никуда: {path}
-@msg	automation path rejected: cannot resolve {path}: {e}	путања аутоматизације одбијена: није могуће разријешити {path}: {e}
-@msg	automation path rejected: outside the read root {root}: {path}	путања аутоматизације одбијена: изван коријена за читање {root}: {path}
-@msg	automation path rejected: outside the read roots {roots}: {path}	путања аутоматизације одбијена: изван коријена за читање {roots}: {path}
-@msg	automation path rejected: outside the write root {root}: {path}	путања аутоматизације одбијена: изван коријена за писање {root}: {path}
-@msg	automation path rejected: outside the write roots {roots}: {path}	путања аутоматизације одбијена: изван коријена за писање {roots}: {path}
+@msg	automation path rejected: cannot resolve {path}: {e}	путања аутоматизације одбијена: није могуће разрешити {path}: {e}
+@msg	automation path rejected: outside the read root {root}: {path}	путања аутоматизације одбијена: изван корена за читање {root}: {path}
+@msg	automation path rejected: outside the read roots {roots}: {path}	путања аутоматизације одбијена: изван корена за читање {roots}: {path}
+@msg	automation path rejected: outside the write root {root}: {path}	путања аутоматизације одбијена: изван корена за писање {root}: {path}
+@msg	automation path rejected: outside the write roots {roots}: {path}	путања аутоматизације одбијена: изван корена за писање {roots}: {path}
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	путања аутоматизације одбијена: прелазак на надређени испод фолдера који не постоји: {path}
 @msg	automation path rejected: path is empty	путања аутоматизације одбијена: путања је празна
 @msg	automation path rejected: reserved device names are not allowed: {path}	путања аутоматизације одбијена: резервисани називи уређаја нису дозвољени: {path}
-	Average…	Просјек…
+	Average…	Просек…
 	Away from the Line	Даље од линије
-@msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{v}`	axis мора бити "вертицал", "хоризонтал" или угао у степенима, а не `{v}`
+@msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{v}`	axis мора бити "vertical", "horizontal" или угао у степенима, а не `{v}`
 	Axis side	Страна осе
 	Axis:	Оса:
 swatch	Azure	Азурна
-	B4	Б4
-	B5	Б5
+	B4	B4
+	B5	B5
 	Background Color:	Боја позадине:
 	Background Contents:	Садржај позадине:
-@msg	background {other}: transparent, white, black or a colour such as "#ff8800"	позадина {other}: транспарент, white, блацк или боја попут "#фф8800"
+@msg	background {other}: transparent, white, black or a colour such as "#ff8800"	позадина {other}: transparent, white, black или боја попут "#ff8800"
 	Background:	Позадина:
 @msg	bad color {v}	лоша боја {v}
-@msg	bad colour `{hex}` (#rrggbb)	лоша боја `{hex}` (#ррггбб)
+@msg	bad colour `{hex}` (#rrggbb)	лоша боја `{hex}` (#rrggbb)
 @msg	bad page tree	лоше стабло страница
 @msg	bad shortcut	лоша пречица
 @msg	bad stream length	лоша дужина тока
-@msg	bad trailer	лош траилер
-@msg	balance must be between 0 and 100	баланце мора бити између 0 и 100
+@msg	bad trailer	лош trailer
+@msg	balance must be between 0 and 100	balance мора бити између 0 и 100
 	Bar Graph Tool	Алат за тракасти графикон
 	Barbed	Бодљикаво
 	Bas Relief…	Барељеф…
@@ -706,15 +706,15 @@ swatch	Azure	Азурна
 	Baseline (Standard)	Основно (стандардно)
 @msg	batch step {_1} (`{id}`) failed: {e}	корак пакета {_1} (`{id}`) није успео: {e}
 @msg	Batch: {count} processed	Пакет: обрађено {count}
-@msg	Batch: {count} processed, {failed} failed	Пакет: обрађено {count}, неуспјело {failed}
-	Before Last:	Пре посљедњег:
-@msg	before must name a panel	бефоре мора навести панел
+@msg	Batch: {count} processed, {failed} failed	Пакет: обрађено {count}, неуспело {failed}
+	Before Last:	Пре последњег:
+@msg	before must name a panel	before мора навести панел
 	Begin Recording	Започни снимање
 	Begin Undo Group	Започни групу поништавања
-@msg	below and above must name a panel floating in another group	below и абове морају навести панел који плута у другој групи
+@msg	below and above must name a panel floating in another group	below и above морају навести панел који плута у другој групи
 	Between Line and Object	Између линије и објекта
 3d	Bevel	Закошење
-	Bevel both sides	Закошење с обје стране
+	Bevel both sides	Закошење с обе стране
 	Bevel Inside	Закошење унутра
 	Bevel Join	Закошени спој
 	Bevel Shape	Облик закошења
@@ -722,8 +722,8 @@ swatch	Azure	Азурна
 swatch	Black	Црна
 	Black and White	Црно и бело
 	Black and White Logo	Црно-бели логотип
-	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	Црна и бела остају какве јесу. Тамне боје постају сјене боје потеза, а свијетле боје њене нијансе.
-	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	Црна постаје боја потеза, а бела остаје бела. Остале боје постају нијансе боје потеза према свјетлини.
+	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	Црна и бела остају какве јесу. Тамне боје постају сене боје потеза, а светле боје њене нијансе.
+	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	Црна постаје боја потеза, а бела остаје бела. Остале боје постају нијансе боје потеза према светлини.
 	Black Outline	Црни обрис
 	BLANK DOCUMENT PRESETS	ПРЕДЛОШЦИ PRAZNIH DOKUMENATA
 	Bleed	Напуст
@@ -743,11 +743,11 @@ swatch	Black	Црна
 	Blob Brush Tool	Алат четкица мрља
 swatch	Blue	Плава
 	Blur Mode	Начин замућења
-@msg	BMP files are RGB or grayscale: colorModel rgb or gray	BMP датотеке су RGB или нијансе сиве: цолормодел ргб или gray
-axis	Both	Обје
+@msg	BMP files are RGB or grayscale: colorModel rgb or gray	BMP датотеке су RGB или нијансе сиве: colorModel rgb или gray
+axis	Both	Обе
 	Bottom in Front	Дно напред
-	Bottom Left:	Доље лево:
-	Bottom Right:	Доље десно:
+	Bottom Left:	Доле лево:
+	Bottom Right:	Доле десно:
 	Bottom to Top	Одоздо према горе
 	Bottom-Justified Tab	Табулатор поравнат на дно
 	Bottom-to-Bottom Leading	Проред од дна до дна
@@ -767,7 +767,7 @@ swatch	Bright Green	Јарко зелена
 swatch	Bright Red	Јарко црвена
 swatch	Bright Violet	Јарко љубичаста
 swatch	Bright Yellow	Јарко жута
-@msg	brightness must be dark|mediumDark|mediumLight|light	бригхтнесс мора бити дарк|медиумдарк|медиумлигхт|лигхт
+@msg	brightness must be dark|mediumDark|mediumLight|light	brightness мора бити dark|mediumDark|mediumLight|light
 	Brightness:	Светлина:
 	Brights	Јарке
 swatch	Brights	Јарке
@@ -788,11 +788,11 @@ swatch	Brown	Смеђа
 	Brush Libraries (on the roadmap)	Библиотеке четкица (планирано)
 	Brush Options…	Опције четкице…
 	Brush Scale Options	Опције скале четкице
-@msg	brushes move only within their type	четкице се помјерају само унутар своје врсте
+@msg	brushes move only within their type	четкице се померају само унутар своје врсте
 	Built-in Libraries	Уграђене библиотеке
 	Built-in presets are read-only: New… starts an editable copy.	Уграђени предлошци су само за читање: Ново… започиње копију која се може уређивати.
-	Built-in presets don't change: New makes a copy you can edit.	Уграђени предлошци се не мијењају: Ново прави копију коју можете уређивати.
-	Built-in presets don't change: New… starts an editable copy.	Уграђени предлошци се не мијењају: Ново… започиње копију која се може уређивати.
+	Built-in presets don't change: New makes a copy you can edit.	Уграђени предлошци се не мењају: Ново прави копију коју можете уређивати.
+	Built-in presets don't change: New… starts an editable copy.	Уграђени предлошци се не мењају: Ново… започиње копију која се може уређивати.
 	Bulge…	Испупчење…
 	Burasagari	Бурасагари
 	Business Card 3.5 × 2 in	Визиткарта 3,5 × 2 ин
@@ -804,7 +804,7 @@ swatch	Brown	Смеђа
 	By Layer	По слоју
 	By Object	По објекту
 	By Size or Row	По величини или реду
-	Byte Order:	Редослијед бајтова:
+	Byte Order:	Редослед бајтова:
 	Calligraphic	Калиграфско
 	Calligraphic Brush	Калиграфска четкица
 	Calligraphic Brush Options	Опције калиграфске четкице
@@ -829,7 +829,7 @@ swatch	Brown	Смеђа
 3d	Cap	Завршетак
 	Cap Height	Висина великих слова
 	Cap:	Завршетак:
-	Capture Data Set	Забиљежи скуп података
+	Capture Data Set	Забележи скуп података
 	Center Artwork	Центрирај цртеж
 	Center on Artboard	Центрирај на радној плочи
 	Center-Justified Tab	Табулатор поравнат по средини
@@ -838,12 +838,12 @@ swatch	Brown	Смеђа
 	Change to Artboard Rulers	Пребаци на равнала радне плоче
 	Change to Global Rulers	Пребаци на глобална равнала
 	Change to Left-to-Right Layout	Пребаци на распоред с лева надесно
-	Change to Right-to-Left Layout	Пребаци на распоред с десна налијево
-	Changed since the last Refresh.	Промењено од посљедњег освјежавања.
-	Changes allowed:	Дозвољене промјене:
-	Changes made since it was last saved will be lost.	Промјене направљене од посљедњег чувања бит ће изгубљене.
-	Changes the reference app's preferences	Мијења поставке референтне апликације
-	Changing these settings changes how raster effects look when exported, flattened or expanded.	Промјена ових поставки мијења изглед растерских ефеката при извозу, спљоштавању или проширивању.
+	Change to Right-to-Left Layout	Пребаци на распоред с десна налево
+	Changed since the last Refresh.	Промењено од последњег освежавања.
+	Changes allowed:	Дозвољене промене:
+	Changes made since it was last saved will be lost.	Промене направљене од последњег чувања бит ће изгубљене.
+	Changes the reference app's preferences	Мења поставке референтне апликације
+	Changing these settings changes how raster effects look when exported, flattened or expanded.	Промена ових поставки мења изглед растерских ефеката при извозу, спљоштавању или проширивању.
 	Channel 1	Канал 1
 	Channel 2	Канал 2
 	Channel 3	Канал 3
@@ -867,7 +867,7 @@ swatch	Brown	Смеђа
 	Checked	Означено
 	Chevron	Шеврон
 swatch	Chocolate	Чоколадна
-@msg	choice must be "merge" or "add", not `{choice}`	цхоице мора бити "мерге" или "адд", а не `{choice}`
+@msg	choice must be "merge" or "add", not `{choice}`	choice мора бити "merge" или "add", а не `{choice}`
 @msg	Choose a circle or a perfect arc	Изаберите круг или савршен лук
 @msg	choose a destination folder	изаберите одредишни фолдер
 @msg	choose a direction to divide in	изаберите смер дељења
@@ -879,10 +879,10 @@ swatch	Chocolate	Чоколадна
 @msg	choose a source folder	изаберите изворни фолдер
 	Choose the file to relink each linked file to. Files with the size and contents saved with the link come first.	Изаберите датотеку с којом поново повезати сваку повезану датотеку. Датотеке с величином и садржајем сачуваним уз везу долазе прве.
 @msg	choose the font files to add	изаберите датотеке фонтова за додавање
-@msg	Choose two different points	Изаберите двије различите тачке
+@msg	Choose two different points	Изаберите две различите тачке
 @msg	Choose two non-parallel straight segments	Изаберите два непаралелна равна сегмента
 @msg	Choose two nonzero angle arms	Изаберите два крака угла различита од нуле
-	Chop Design	Исјецкај дизајн
+	Chop Design	Исецкај дизајн
 	Chrome…	Хром…
 	Circle (open)	Круг (отворени)
 	Classic Defaults	Класичне подразумеване поставке
@@ -896,23 +896,23 @@ swatch	Chocolate	Чоколадна
 	Click or drag	Кликните или превуците
 	Click the art with the Gradient tool to add or select points.	Кликните цртеж алатом за градијент да додате или одаберете тачке.
 	Click the first point	Кликните прву тачку
-	Click the ramp or a type button to apply a gradient.	Кликните рампу или дугме врсте да примијените градијент.
-	Click to add a tab stop, drag to move it, drag it off the ruler to delete it	Кликните да додате табулатор, превуците да га помјерите, превуците га с равнала да га избришете
-	Click to apply to the selected type	Кликните да примијените на изабрани текст
-	Click to choose a swatch, Shift-click to mix a colour	Кликните да одаберете узорак боје, Схифт-клик да мијешате боју
+	Click the ramp or a type button to apply a gradient.	Кликните рампу или дугме врсте да примените градијент.
+	Click to add a tab stop, drag to move it, drag it off the ruler to delete it	Кликните да додате табулатор, превуците да га померите, превуците га с равнала да га избришете
+	Click to apply to the selected type	Кликните да примените на изабрани текст
+	Click to choose a swatch, Shift-click to mix a colour	Кликните да одаберете узорак боје, Схифт-клик да мешате боју
 	Click to edit the mask; Alt-click to view only the mask; Shift-click to disable or enable it	Кликните да уредите маску; Алт-клик да видите само маску; Схифт-клик да је онемогућите или омогућите
-	Click to place each file at 100%, or drag to size it; arrow keys switch files, Esc skips one.	Кликните да поставите сваку датотеку на 100% или превуците да одредите величину; типке са стрелицама мијењају датотеке, Есц прескаче једну.
+	Click to place each file at 100%, or drag to size it; arrow keys switch files, Esc skips one.	Кликните да поставите сваку датотеку на 100% или превуците да одредите величину; типке са стрелицама мењају датотеке, Есц прескаче једну.
 	Click to select, double-click to edit	Кликните за избор, двоструки клик за уређивање
-	Click to toggle visibility	Кликните за промјену видљивости
+	Click to toggle visibility	Кликните за промену видљивости
 	Click to zoom in, Alt-click to zoom out, drag to pan, double-click to fit	Кликните за увећање, Алт-клик за умањење, превуците за померање, двоструки клик за уклапање
 	Click, then press the key this code stands for (Esc cancels)	Кликните, затим притисните типку коју овај код представља (Есц отказује)
 	Client-side (.html)	На страни клијента (.html)
 	Clip	Одсеци
-	Clip Complex Regions	Исијеци сложена подручја
-	Clip Group	Група исијецања
-	Clip to Art	Исијеци према цртежу
-	Clip to Artboard	Исијеци према радној плочи
-	Clip to Bounding Box	Исијеци према граничном оквиру
+	Clip Complex Regions	Исеци сложена подручја
+	Clip Group	Група исецања
+	Clip to Art	Исеци према цртежу
+	Clip to Artboard	Исеци према радној плочи
+	Clip to Bounding Box	Исеци према граничном оквиру
 	Clipboard as PDF	Међуспремник као PDF
 	Clipboard as PNG	Међуспремник као PNG
 	Clipboard as SVG	Међуспремник као SVG
@@ -920,7 +920,7 @@ swatch	Chocolate	Чоколадна
 	Clipboard Formats	Формати међуспремника
 	Clipboard Handling	Руковање међуспремником
 @msg	clipboard is empty	међуспремник је празан
-	Clipping Masks	Маске исијецања
+	Clipping Masks	Маске исецања
 	Clockwise	У смеру казаљке на сату
 	Close Gaps With Paths	Затвори празнине путањама
 	Close Library	Затвори библиотеку
@@ -974,17 +974,17 @@ swatch	Coffee	Кафа
 	Colored Pencil…	Дрвене бојице…
 	Coloring Controls	Контроле бојења
 	Colorization	Бојење
-	Colorization Tips	Савјети за бојење
-@msg	colorTable.{what}: `{h}` is not a colour such as "#ff8800"	цолортабле.{what}: `{h}` није боја попут "#фф8800"
-@msg	colorTable.{what}: at most {MAX_TABLE} colours	цолортабле.{what}: највише {MAX_TABLE} боја
-@msg	column docks a set as a dock column, with no anchor or icon	цолумн усидрава скуп као колону сидришта, без сидра или иконе
+	Colorization Tips	Савети за бојење
+@msg	colorTable.{what}: `{h}` is not a colour such as "#ff8800"	colorTable.{what}: `{h}` није боја попут "#ff8800"
+@msg	colorTable.{what}: at most {MAX_TABLE} colours	colorTable.{what}: највише {MAX_TABLE} боја
+@msg	column docks a set as a dock column, with no anchor or icon	column усидрава скуп као колону сидришта, без сидра или иконе
 	Column Graph Tool	Алат за ступчасти графикон
-@msg	column must be true or a number from 1	цолумн мора бити труе или број од 1
+@msg	column must be true or a number from 1	column мора бити true или број од 1
 	Column Type:	Врста колоне:
 	Column Width:	Ширина колоне:
 	Column…	Колона…
-	Combine Slices	Комбинуј исјечке
-@msg	Combine Slices: the slices have no bounds	Комбинуј исјечке: исјечци немају границе
+	Combine Slices	Комбинуј исечке
+@msg	Combine Slices: the slices have no bounds	Комбинуј исечке: исечци немају границе
 	Coming soon — tracked in the parity plan	Ускоро — прати се у плану усклађености
 @msg	command `{0}` is not available right now: {1}	наредба `{0}` тренутно није доступна: {1}
 	Command Click to Select Objects Behind	Цомманд-клик за избор објеката иза
@@ -1011,7 +1011,7 @@ swatch	Coffee	Кафа
 	Compression › Color › Above Ppi	Компресија › Боја › Изнад ppi
 	Compression:	Компресија:
 	Concave	Конкавно
-	Concentric Dividers:	Концентрични раздјелници:
+	Concentric Dividers:	Концентрични разделници:
 	Condition identifier:	Идентификатор услова:
 	Conflict {n} of {count}	Конфликт {n} од {count}
 	Connect	Повежи
@@ -1024,7 +1024,7 @@ swatch	Coffee	Кафа
 	Construction Guides	Конструкцијске вођице
 	Continue in Background	Настави у позадини
 	Control	Контрола
-@msg	control must be fillStroke, coloring, drawMode or screenMode	цонтрол мора бити филлстроке, цолоринг, drawMode или сцреенмоде
+@msg	control must be fillStroke, coloring, drawMode or screenMode	control мора бити fillStroke, coloring, drawMode или screenMode
 	Conté Crayon…	Конте крејон…
 	Convert All Spot Colors to Process	Претвори све спот боје у процесне
 	Convert All Strokes to Outlines	Претвори све потезе у обрисе
@@ -1053,7 +1053,7 @@ swatch	Coffee	Кафа
 	Convex	Конвексно
 	Copied the CSS of {rules} object(s)	Копиран CSS објеката: {rules}
 @msg	Copied the CSS of {rules} object(s)	Копиран CSS објеката: {rules}
-@msg	Copied the script report	Извјештај скрипте копиран
+@msg	Copied the script report	Извештај скрипте копиран
 swatch	Copper	Бакарна
 	Copy (make a transformed copy)	Копија (направи трансформисану копију)
 	Copy All Objects	Копирај све објекте
@@ -1066,13 +1066,13 @@ swatch	Copper	Бакарна
 	Copy in Perspective	Копирај у перспективи
 	Copy into the document's folder	Копирај у фолдер документа
 	Copy Links	Копирај везе
-	Copy only fonts you own or are licensed to install.	Копирајте само фонтове које посједујете или имате лиценцу за инсталирање.
-	Copy Report	Копирај извјештај
+	Copy only fonts you own or are licensed to install.	Копирајте само фонтове које поседујете или имате лиценцу за инсталирање.
+	Copy Report	Копирај извештај
 	Copy Selected Style	Копирај изабрани стил
 	Copy to User Defined	Копирај у кориснички дефинисано
 	Copy Width Point	Копирај тачку ширине
 	Copyright Info URL:	URL информација о ауторским правима:
-	Copyright Notice:	Обавјештење о ауторским правима:
+	Copyright Notice:	Обавештење о ауторским правима:
 	Copyright Status:	Статус ауторских права:
 	Copyright Symbol	Симбол ауторских права
 	Corner Point Angle Threshold:	Праг угла угаоне тачке:
@@ -1084,8 +1084,8 @@ swatch	Copper	Бакарна
 @msg	could not decode image: {0}	није могуће декодирати слику: {0}
 	Couldn't copy to the system clipboard: {e}	Није могуће копирати у системски међуспремник: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Није могуће копирати у системски међуспремник: {e}
-	Couldn't paste from the clipboard: {e}	Није могуће залијепити из међуспремника: {e}
-@msg	Couldn't paste from the clipboard: {e}	Није могуће залијепити из међуспремника: {e}
+	Couldn't paste from the clipboard: {e}	Није могуће залепити из међуспремника: {e}
+@msg	Couldn't paste from the clipboard: {e}	Није могуће залепити из међуспремника: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Није могуће поставити {name}: документ на који је испуштен је затворен
 @msg	Couldn't place {name}: {e}	Није могуће поставити {name}: {e}
 @msg	Couldn't read {name}: {e}	Није могуће прочитати {name}: {e}
@@ -1099,7 +1099,7 @@ swatch	Copper	Бакарна
 	Create Document	Направи документ
 	Create from Guides	Креирај из вођица
 @msg	Create from Guides: the document has no artboard	Креирај из вођица: документ нема радну плочу
-@msg	Create from Guides: the guides make more than {MAX_PIECES} slices	Креирај из вођица: вођице праве више од {MAX_PIECES} исјечака
+@msg	Create from Guides: the guides make more than {MAX_PIECES} slices	Креирај из вођица: вођице праве више од {MAX_PIECES} исечака
 	Create from Selection	Креирај из избора
 @msg	Create from Selection: the selection has no area	Креирај из избора: избор нема површину
 	Create From:	Креирај из:
@@ -1119,10 +1119,10 @@ swatch	Copper	Бакарна
 	Create PDF layers from layers and sublayers	Креирај PDF слојеве из слојева и подслојева
 	Create PDF layers from top-level layers	Креирај PDF слојеве из слојева највишег нивоа
 	Create PDF-Compatible File	Креирај датотеку компатибилну с PDF-ом
-	Create Report	Креирај извјештај
-	Create Slice	Креирај исјечак
-	Create Slice from Selection	Креирај исјечак из избора
-	Create Slices from Guides	Креирај исјечке из вођица
+	Create Report	Креирај извештај
+	Create Slice	Креирај исечак
+	Create Slice from Selection	Креирај исечак из избора
+	Create Slices from Guides	Креирај исечке из вођица
 	Create Sub-folders	Креирај подфолдере
 	Create Text	Креирај текст
 	Create Trim Marks	Креирај ознаке за обрезивање
@@ -1145,8 +1145,8 @@ swatch	Copper	Бакарна
 	Curvature Tool	Алат закривљеност
 	Custom Scale	Прилагођена скала
 	Cut Artboard	Изрежи радну плочу
-	Cut Path	Пресијеци путању
-	Cut Path at Selected Anchor Points	Пресијеци путању на изабраним сидреним тачкама
+	Cut Path	Пресеци путању
+	Cut Path at Selected Anchor Points	Пресеци путању на изабраним сидреним тачкама
 	Cutout…	Изрезак…
 swatch	Cyan	Цијан
 swatch	Cyan Green	Цијан-зелена
@@ -1156,7 +1156,7 @@ swatch	Cyan Green	Цијан-зелена
 	Dash Pattern	Узорак цртица
 	Dashed Line	Испрекидана линија
 	Data Recovery	Опоравак података
-@msg	Data Recovery has nowhere to keep copies: set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Опоравак података нема гдје чувати копије: поставите Поставке → Руковање датотекама → Опоравак података → Фолдер (recoveryFolder)
+@msg	Data Recovery has nowhere to keep copies: set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Опоравак података нема где чувати копије: поставите Поставке → Руковање датотекама → Опоравак података → Фолдер (recoveryFolder)
 	Data Set	Скуп података
 @msg	data the program reads is damaged or cut short, or the program asks for a position in a file that has none	подаци које програм чита су оштећени или скраћени, или програм тражи позицију у датотеци која је нема
 	Data…	Подаци…
@@ -1164,7 +1164,7 @@ swatch	Cyan Green	Цијан-зелена
 	Date (YYYYMMDD)	Датум (GGGGMMDD)
 	Decimal-Justified Tab	Табулатор поравнат по децималном знаку
 	Decimal:	Децимални знак:
-@msg	decimals must be {_1}–{_2} (got {_3})	децималс мора бити {_1}–{_2} (добивено {_3})
+@msg	decimals must be {_1}–{_2} (got {_3})	decimals мора бити {_1}–{_2} (добивено {_3})
 	Decrease Font Size by Five Steps	Смањи величину фонта за пет корака
 	Default Actions	Подразумеване акције
 	Default Figure	Подразумеване бројке
@@ -1179,7 +1179,7 @@ swatch	Cyan Green	Цијан-зелена
 	Define Perspective Grid	Дефиниши мрежу перспективе
 	Define Perspective Grid…	Дефиниши мрежу перспективе…
 	Delete All	Избриши све
-	Delete All Slices	Избриши све исјечке
+	Delete All Slices	Избриши све исечке
 	Delete Anchor Point	Избриши сидрену тачку
 	Delete Anchor Points	Избриши сидрене тачке
 	Delete Artboard	Избриши радну плочу
@@ -1210,8 +1210,8 @@ swatch	Cyan Green	Цијан-зелена
 	Delete Save for Web Preset	Избриши предложак Сачувај за web
 	Delete Selected Item	Избриши изабрану ставку
 	Delete Selection	Избриши избор
-	Delete Slice	Избриши исјечак
-	Delete Slices	Избриши исјечке
+	Delete Slice	Избриши исечак
+	Delete Slices	Избриши исечке
 	Delete Spine Point	Избриши тачку кичме
 	Delete Stop	Избриши тачку
 	Delete Swatch	Избриши узорак боје
@@ -1254,7 +1254,7 @@ swatch	Cyan Green	Цијан-зелена
 	Dimension Tool	Алат за котирање
 	Dimension Tool Options	Опције алата за котирање
 	Direct Selection	Директни избор
-@msg	direct-select anchor points to cut at (not the end points of open paths)	директно изаберите сидрене тачке за пресијецање (не крајње тачке отворених путања)
+@msg	direct-select anchor points to cut at (not the end points of open paths)	директно изаберите сидрене тачке за пресецање (не крајње тачке отворених путања)
 	Direction Handles	Ручке смера
 	Directives	Директиве
 	Disable Auto Add/Delete	Онемогући аутоматско додавање/брисање
@@ -1280,17 +1280,17 @@ swatch	Cyan Green	Цијан-зелена
 	Distribute Spacing:	Распореди размак:
 	Dither:	Дитхеринг:
 	Divide Horizontally Into	Подели хоризонтално на
-@msg	divide into 1 to {MAX_PIECES} slices	подијелите на 1 до {MAX_PIECES} исјечака
+@msg	divide into 1 to {MAX_PIECES} slices	поделите на 1 до {MAX_PIECES} исечака
 	Divide Objects Below	Подели објекте испод
 @msg	Divide Objects Below: select a path	Подели објекте испод: изаберите путању
 @msg	Divide Objects Below: select exactly one path	Подели објекте испод: изаберите тачно једну путању
-	Divide Slices	Подели исјечке
-	Divide Slices…	Подели исјечке…
+	Divide Slices	Подели исечке
+	Divide Slices…	Подели исечке…
 	Divide Vertically Into	Подели вертикално на
-	Do Not Move	Не помјерај
+	Do Not Move	Не померај
 	Do Not Scale	Не скалирај
-	Do you want to save the changes you made to “{name}”?	Желите ли сачувати промјене које сте направили у „{name}”?
-@msg	docking action contains an unknown panel or an excessive split path	акција сидрења садржи непознат панел или прекомјерну путању подјеле
+	Do you want to save the changes you made to “{name}”?	Желите ли сачувати промене које сте направили у „{name}”?
+@msg	docking action contains an unknown panel or an excessive split path	акција сидрења садржи непознат панел или прекомерну путању поделе
 	Document Color Mode	Начин боја документа
 	Document Info	Информације о документу
 	Document Ink Options	Опције тинти документа
@@ -1307,7 +1307,7 @@ swatch	Cyan Green	Цијан-зелена
 	Document Setup…	Поставке документа…
 	Document Swatches	Узорци боја документа
 	Document Title:	Наслов документа:
-	Documents you create appear here.	Документи које креирате појављују се овдје.
+	Documents you create appear here.	Документи које креирате појављују се овде.
 	Don't include profiles	Не укључуј профиле
 	Don't Relink	Немој поново повезати
 	Don't Show Center	Не приказуј средиште
@@ -1324,7 +1324,7 @@ swatch	Cyan Green	Цијан-зелена
 	Double-click to edit the characters' paint	Двоструки клик за уређивање боје знакова
 	Double-click to insert	Двоструки клик за уметање
 	Double-click to target the contents	Двоструки клик за циљање садржаја
-	Down (right reading)	Доље (читљиво здесна)
+	Down (right reading)	Доле (читљиво здесна)
 	Download:	Преузимање:
 @msg	Downloaded {_1} file(s)	Преузето датотека: {_1}
 	Downloaded {what}	Преузето: {what}
@@ -1332,21 +1332,21 @@ swatch	Cyan Green	Цијан-зелена
 	Downloaded {} file(s)	Преузето датотека: {}
 	Drag	Превуците
 	Drag a handle	Превуците ручку
-	Drag an item here, or right-click one, to put it in this group.	Превуците ставку овдје или десно кликните на њу да је ставите у ову групу.
-	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Превуците цртеж овдје или га изаберите и кликните +. Држите Алт за један ресурс од више објеката.
-	Drag art or swatches here, or use + to add the selection's colors and text styles.	Превуците цртеж или узорке боја овдје или користите + да додате боје и стилове текста из избора.
-	Drag art, colors and text styles here to reuse them across documents. Libraries are stored on this machine — no account required.	Превуците цртеж, боје и стилове текста овдје да их поново користите у другим документима. Библиотеке се чувају на овом рачунару — рачун није потребан.
-	Drag onto art to apply this appearance	Превуците на цртеж да примијените овај изглед
+	Drag an item here, or right-click one, to put it in this group.	Превуците ставку овде или десно кликните на њу да је ставите у ову групу.
+	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Превуците цртеж овде или га изаберите и кликните +. Држите Алт за један ресурс од више објеката.
+	Drag art or swatches here, or use + to add the selection's colors and text styles.	Превуците цртеж или узорке боја овде или користите + да додате боје и стилове текста из избора.
+	Drag art, colors and text styles here to reuse them across documents. Libraries are stored on this machine — no account required.	Превуците цртеж, боје и стилове текста овде да их поново користите у другим документима. Библиотеке се чувају на овом рачунару — рачун није потребан.
+	Drag onto art to apply this appearance	Превуците на цртеж да примените овај изглед
 	Drag out from a circle or arc for its radius, inwards for its diameter.	Превуците од круга или лука према ван за полупречник, према унутра за пречник.
-	Drag out from a corner, or click two straight lines, then click to place.	Превуците од угла или кликните двије равне линије, затим кликните за постављање.
-	Drag out from a segment, or click two points, then click to place.	Превуците од сегмента или кликните двије тачке, затим кликните за постављање.
+	Drag out from a corner, or click two straight lines, then click to place.	Превуците од угла или кликните две равне линије, затим кликните за постављање.
+	Drag out from a segment, or click two points, then click to place.	Превуците од сегмента или кликните две тачке, затим кликните за постављање.
 	Drag rings to rotate. Shift snaps to 15°.	Превуците прстенове за ротацију. Схифт хвата на 15°.
-	Drag the art to move it on the paper	Превуците цртеж да га помјерите на папиру
+	Drag the art to move it on the paper	Превуците цртеж да га померите на папиру
 	Drag the light, or its rings. Shift snaps to 15°.	Превуците светло или његове прстенове. Схифт хвата на 15°.
 	Drag to float as a toolbar	Превуците да одвојите као траку с алатима
 	Drag to float the panel group	Превуците да одвојите групу панела
 	Drag to float the toolbar	Превуците да одвојите траку с алатима
-	Drag to move	Превуците за помјерање
+	Drag to move	Превуците за померање
 	Drag to move out of the set	Превуците да изместите из скупа
 	Drag to the window's left edge to dock	Превуците до леве ивице прозора да усидрите
 	Drag values or labels. Double-click a value to type.	Превуците вредности или ознаке. Двоструки клик на вредност за упис.
@@ -1361,7 +1361,7 @@ swatch	Cyan Green	Цијан-зелена
 	Drawing Mode	Начин цртања
 	Drop	Кап
 	Drop Artwork	Испусти цртеж
-	Drop here to take it out of its group	Испустите овдје да га извадите из групе
+	Drop here to take it out of its group	Испустите овде да га извадите из групе
 	Dry Brush…	Сухи кист…
 	Duotone Gradients	Дуотон градијенти
 	Duplicate and Offset 10 pt	Дуплицирај и помери за 10 pt
@@ -1376,7 +1376,7 @@ swatch	Cyan Green	Цијан-зелена
 	Duplicate Rows	Дуплицирај редове
 	Duplicate Selected Item	Дуплицирај изабрану ставку
 	Duplicate Selection	Дуплицирај избор
-	Duplicate Slice	Дуплицирај исјечак
+	Duplicate Slice	Дуплицирај исечак
 	Duplicate Swatch	Дуплицирај узорак боје
 	Duplicate Symbol	Дуплицирај симбол
 	Duplicate {kind} Style	Дуплицирај {kind} стил
@@ -1395,7 +1395,7 @@ swatch	Cyan Green	Цијан-зелена
 	Ease Out In	Ублажи излаз и улаз
 	East Asian Type	Источноазијски текст
 	Edit Artboards	Уреди радне плоче
-	Edit Clipping Path	Уреди путању исијецања
+	Edit Clipping Path	Уреди путању исецања
 	Edit Color Group	Уреди групу боја
 	Edit Colors	Уреди боје
 	Edit Custom Dictionary…	Уреди прилагођени речник…
@@ -1418,7 +1418,7 @@ swatch	Cyan Green	Цијан-зелена
 	Edit Selection	Уреди избор
 	Edit Selection…	Уреди избор…
 	Edit Symbol	Уреди симбол
-	Edit the applied effect, or add another one?	Уредити примијењени ефекат или додати још један?
+	Edit the applied effect, or add another one?	Уредити примењени ефекат или додати још један?
 	Edit the selected point's colour in the Color panel	Уредите боју изабране тачке у панелу Боја
 	Edit the stop	Уреди тачку
 	Edit Theme	Уреди тему
@@ -1492,7 +1492,7 @@ swatch	Emerald	Смарагдна
 	Esc	Есц
 swatch	Espresso	Еспрессо
 	Essentials Classic	Основе класично
-	Even	Равномјерно
+	Even	Равномерно
 	Event:	Догађај:
 	Every (minutes)	Сваких (минута)
 @msg	every numbered name for it is taken in the Fonts folder	сви нумерисани називи за њега су заузети у фолдеру Фонтови
@@ -1572,7 +1572,7 @@ swatch	Espresso	Еспрессо
 @msg	Exported {path}	Извезено: {path}
 	Exported {what}	Извезено: {what}
 @msg	Exported {what}	Извезено: {what}
-@msg	Exported {what} with {_1} note(s): {first}	Извезено {what} с биљешкама ({_1}): {first}
+@msg	Exported {what} with {_1} note(s): {first}	Извезено {what} с белешкама ({_1}): {first}
 	Exported {what} with {} note(s): {first}	Извезено {what} уз напомене ({}): {first}
 @msg	Exporting {_1}	Извоз {_1}
 	Exporting {}	Извоз {}
@@ -1586,7 +1586,7 @@ swatch	Espresso	Еспрессо
 	Feet	Стопе
 	Feet & Inches	Стопе и инчи
 	Fewer <tspan> Elements	Мање елемената <тспан>
-	Fidelity:	Вјерност:
+	Fidelity:	Верост:
 	Figure Space	Размак ширине цифре
 	Figure:	Бројке:
 	File Dimensions	Димензије датотеке
@@ -1627,7 +1627,7 @@ swatch	Espresso	Еспрессо
 	Fine noise hides banding in the gradient fill	Фини шум скрива траке у градијентној испуни
 	First Artboard	Прва радна плоча
 	First Baseline	Прва основна линија
-@msg	First measured segment no longer exists	Први измјерени сегмент више не постоји
+@msg	First measured segment no longer exists	Први измерени сегмент више не постоји
 	First Page	Прва страница
 	First-line Left Indent	Лева увлака првог реда
 	Fisheye…	Рибље око…
@@ -1666,7 +1666,7 @@ file-filter	Flattener presets	Предлошци спљоштавања
 	Flip Along	Преокрени дуж
 	Flip Along Horizontal Axis	Преокрени дуж хоризонталне осе
 	Flip Along Vertical Axis	Преокрени дуж вертикалне осе
-	Flip Row Order	Обрни редослијед редова
+	Flip Row Order	Обрни редослед редова
 	Flip:	Преокрени:
 	Float Tool Group	Одвоји групу алата
 	Focal Fill	Фокална испуна
@@ -1690,7 +1690,7 @@ file-filter	Flattener presets	Предлошци спљоштавања
 	Fork	Рачвање
 	Format Settings	Поставке формата
 	Formats:	Формати:
-	Fractional Widths	Дјелимичне ширине
+	Fractional Widths	Делимичне ширине
 	Free Distort	Слободно изобличење
 	Free Distort…	Слободно изобличење…
 	Free Transform Tool	Алат за слободну трансформацију
@@ -1723,10 +1723,10 @@ file-filter	Flattener presets	Предлошци спљоштавања
 	GIF, 128 colours	GIF, 128 боја
 @msg	give a fraction `t` from 0 to 1	наведите разломак `t` од 0 до 1
 @msg	give both `start` and `end` [x, y] (or neither)	наведите и `start` и `end` [x, y] (или ниједно)
-@msg	give corners of the path: anchors between two straight sides	наведите углове путање: сидра између двије равне стране
-@msg	give corners of the path: anchors where its sides meet at an angle	наведите углове путање: сидра гдје се њене стране састају под углом
-@msg	give horizontal or vertical	наведите хоризонтал или вертицал
-@msg	give only one of onto, below and above	наведите само једно од онто, below и абове
+@msg	give corners of the path: anchors between two straight sides	наведите углове путање: сидра између две равне стране
+@msg	give corners of the path: anchors where its sides meet at an angle	наведите углове путање: сидра где се њене стране састају под углом
+@msg	give horizontal or vertical	наведите horizontal или vertical
+@msg	give only one of onto, below and above	наведите само једно од onto, below и above
 @msg	give the path `id`	наведите `id` путање
 @msg	give the path `id` and the width point `index`	наведите `id` путање и `index` тачке ширине
 	Glass…	Стакло…
@@ -1745,13 +1745,13 @@ file-filter	Flattener presets	Предлошци спљоштавања
 	Gradient across stroke	Градијент преко потеза
 	Gradient along stroke	Градијент дуж потеза
 	Gradient and Mesh Resolution:	Резолуција градијената и мрежа:
-	Gradient Fill: click to apply, drag onto art	Градијентна испуна: кликните за примјену, превуците на цртеж
+	Gradient Fill: click to apply, drag onto art	Градијентна испуна: кликните за примену, превуците на цртеж
 	Gradient Finishes	Градијентне завршнице
 	Gradient Mesh	Градијентна мрежа
 	Gradient swatches	Градијентни узорци боја
 	Gradient Vector	Вектор градијента
 	Gradient within stroke	Градијент унутар потеза
-@msg	gradient “{name}” isn't defined in the file: a plain colour stands in for it	градијент „{name}” није дефинисан у датотеци: умјесто њега користи се обична боја
+@msg	gradient “{name}” isn't defined in the file: a plain colour stands in for it	градијент „{name}” није дефинисан у датотеци: уместо њега користи се обична боја
 	Grain…	Зрно…
 	Graph	Графикон
 	Graph Column	Колона графикона
@@ -1786,7 +1786,7 @@ swatch	Green	Зелена
 	Grid Repeat	Понављање у мрежи
 	Gridline every:	Линија мреже сваких:
 	Grids In Back	Мреже позади
-@msg	group must be true or false	гроуп мора бити труе или фалсе
+@msg	group must be true or false	group мора бити true или false
 	Group Selection	Избор групе
 	Group Selection Tool	Алат за избор групе
 	Growth:	Раст:
@@ -1802,13 +1802,13 @@ swatch	Green	Зелена
 	Halftone Pattern…	Узорак полутонова…
 	Halo	Ореол
 	Hand-Drawn	Ручно цртано
-@msg	handle must be in or out	хандле мора бити ин или оут
+@msg	handle must be in or out	handle мора бити in или out
 	Handles	Ручке
 	Harmony Rules	Правила хармоније
 	Harmony Rules:	Правила хармоније:
 	Harmony Sets	Скупови хармоније
-	HDTV 1080p	HDTV 1080п
-	HDTV 720p	HDTV 720п
+	HDTV 1080p	HDTV 1080p
+	HDTV 720p	HDTV 720p
 	Heavy Ink	Тешка тинта
 	Help › Search Commands…	Помоћ › Претражи наредбе…
 	Hex by Column	Хексагонално по колони
@@ -1827,11 +1827,11 @@ swatch	Green	Зелена
 	Hide Guides	Сакриј вођице
 	Hide Hidden Characters	Сакриј скривене знакове
 	Hide Live Paint Gaps	Сакриј празнине живог бојења
-	Hide Note	Сакриј биљешку
+	Hide Note	Сакриј белешку
 	Hide Options	Сакриј опције
 	Hide Print Tiling	Сакриј поплочавање штампе
 	Hide Rulers	Сакриј равнала
-	Hide Slices	Сакриј исјечке
+	Hide Slices	Сакриј исечке
 	Hide Template	Сакриј предложак
 	Hide Text Threads	Сакриј нити текста
 	Hide Thumbnail	Сакриј сличицу
@@ -1842,7 +1842,7 @@ swatch	Green	Зелена
 	High Contrast	Високи контраст
 	High Contrast 2	Високи контраст 2
 	High Contrast 3	Високи контраст 3
-	High Fidelity Photo	Фотографија високе вјерности
+	High Fidelity Photo	Фотографија високе верости
 	High Performance (discrete)	Високе перформансе (дискретна)
 	High Quality Print	Штампа високог квалитет
 	Highlight Alternate Glyphs	Истакни алтернативне глифове
@@ -1863,11 +1863,11 @@ effect	Horizontal	Хоризонтално
 	Horizontal Align Center	Хоризонтално поравнање по средини
 	Horizontal Align Left	Хоризонтално поравнање лево
 	Horizontal Align Right	Хоризонтално поравнање десно
-	Horizontal Distribute Center	Хоризонтална расподјела по средини
-	Horizontal Distribute Left	Хоризонтална расподјела лево
-	Horizontal Distribute Right	Хоризонтална расподјела десно
-	Horizontal Distribute Space	Хоризонтална расподјела размака
-	Horizontal Dividers:	Хоризонтални раздјелници:
+	Horizontal Distribute Center	Хоризонтална расподела по средини
+	Horizontal Distribute Left	Хоризонтална расподела лево
+	Horizontal Distribute Right	Хоризонтална расподела десно
+	Horizontal Distribute Space	Хоризонтална расподела размака
+	Horizontal Dividers:	Хоризонтални разделници:
 	Horizontal Grid:	Хоризонтална мрежа:
 	Horizontal Guide	Хоризонтална вођица
 	Horizontal Plane	Хоризонтална раван
@@ -1883,10 +1883,10 @@ effect	Horizontal	Хоризонтално
 	ICC Profile	ICC профил
 	ICF Bottom/Left	ICF дно/лево
 	ICF Top/Right	ICF врх/десно
-@msg	icon must be true or false	ицон мора бити труе или фалсе
-@msg	icon only docks a panel in the icon column, with no anchor	ицон само усидрава панел у колону икона, без сидра
+@msg	icon must be true or false	icon мора бити true или false
+@msg	icon only docks a panel in the icon column, with no anchor	icon само усидрава панел у колону икона, без сидра
 	Identify Objects By	Идентификуј објекте по
-@msg	ids must contain 1–10000 object ids	идс мора садржавати 1–10000 ID-ова објеката
+@msg	ids must contain 1–10000 object ids	ids мора садржавати 1–10000 ID-ова објеката
 	If a drawing tablet's pen doesn't draw, choose an X11 (XWayland) option.	Ако оловка графичког таблета не црта, изаберите X11 (XWayland) опцију.
 	Ignore Artboards (all the art as one page)	Занемари радне плоче (сав цртеж као једна страница)
 	Ignore Color	Занемари боју
@@ -1906,7 +1906,7 @@ effect	Horizontal	Хоризонтално
 	Image:	Слика:
 	Images Only	Само слике
 	Images:	Слике:
-	Images: link to the file instead of only embedding it.	Слике: повежи с датотеком умјесто само уграђивања.
+	Images: link to the file instead of only embedding it.	Слике: повежи с датотеком уместо само уграђивања.
 	Import Data Sets…	Увези скупове података…
 	Import Data…	Увези податке…
 	Import Keyboard Shortcuts…	Увези пречице на тастатури…
@@ -1947,8 +1947,8 @@ effect	Horizontal	Хоризонтално
 	Includes	Укључује
 	Includes itself	Укључује сам себе
 	Increase Font Size by Five Steps	Повећај величину фонта за пет корака
-@msg	index must be a number or first, previous, next or last	index мора бити број или фирст, превиоус, next или ласт
-@msg	index must be a number or first, previous, next or last, not `{other}`	index мора бити број или фирст, превиоус, next или ласт, а не `{other}`
+@msg	index must be a number or first, previous, next or last	index мора бити број или first, previous, next или last
+@msg	index must be a number or first, previous, next or last, not `{other}`	index мора бити број или first, previous, next или last, а не `{other}`
 @msg	index must be ≥ 0	index мора бити ≥ 0
 swatch	Indigo	Индиго
 	Inflate…	Напухни…
@@ -1966,9 +1966,9 @@ swatch	Indigo	Индиго
 	Inspect Object	Прегледај објекат
 @msg	Installed plug-in {_1}	Инсталиран додатак {_1}
 	Installed plug-in {}	Инсталиран додатак {}
-@msg	installing from a path is not available on the web; pass the module as `dataBase64`	инсталирање с путање није доступно на webu; прослиједите модул као `dataBase64`
+@msg	installing from a path is not available on the web; pass the module as `dataBase64`	инсталирање с путање није доступно на webu; проследите модул као `dataBase64`
 	Intensity:	Интензитет:
-	Intent:	Намјера:
+	Intent:	Намера:
 	Internal CSS	Интерни CSS
 @msg	internal error in `{cmd}`: {msg} (the document was left as it was before; please report this bug)	интерна грешка у `{cmd}`: {msg} (документ је остао какав је био; молимо пријавите ову грешку)
 @msg	Internal error: {msg} (please report this bug)	Интерна грешка: {msg} (молимо пријавите ову грешку)
@@ -2011,8 +2011,8 @@ swatch	Indigo	Индиго
 @msg	it has {_1}, which VectorCraft doesn't read from it yet	садржи {_1}, што VectorCraft још не чита из ње
 @msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	користи `{at}`, што PostScript читач Вецторцрафта не познаје
 @msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	користи `{at}`, што PostScript читач Вецторцрафта не познаје, у {procs}
-@msg	its editing data doesn't say where its art is	њени подаци за уређивање не говоре гдје јој је цртеж
-@msg	its editing data doesn't say where its artboard is	њени подаци за уређивање не говоре гдје јој је радна плоча
+@msg	its editing data doesn't say where its art is	њени подаци за уређивање не говоре где јој је цртеж
+@msg	its editing data doesn't say where its artboard is	њени подаци за уређивање не говоре где јој је радна плоча
 @msg	its editing data has no layers	њени подаци за уређивање немају слојеве
 @msg	its editing data is damaged	њени подаци за уређивање су оштећени
 @msg	its editing data is for a different page	њени подаци за уређивање су за другу страницу
@@ -2020,37 +2020,37 @@ swatch	Indigo	Индиго
 @msg	its editing data is for a {w} × {h} pt page, the file's {pw} × {ph} pt page at {scale}	њени подаци за уређивање су за страницу од {w} × {h} pt, страница датотеке од {pw} × {ph} pt при {scale}
 	Its graphics, colors and text styles are deleted from this machine.	Њене графике, боје и стилови текста бришу се с овог рачунара.
 @msg	its layers use {_1}, which aren't read yet	њени слојеви користе {_1}, који се још не читају
-@msg	its objects are nested too deeply	њени објекти су превише дубоко угнијежђени
+@msg	its objects are nested too deeply	њени објекти су превише дубоко угнежђени
 @msg	its page has text, and its layers have no text objects to put it in	њена страница има текст, а њени слојеви немају текстуалне објекте у које би га ставили
-@msg	its preview was placed instead, at screen resolution	умјесто ње постављен је њен преглед, у резолуцији екрана
+@msg	its preview was placed instead, at screen resolution	уместо ње постављен је њен преглед, у резолуцији екрана
 @msg	its section ending with `%{end}` doesn't end	њен одељак који завршава с `%{end}` не завршава
 @msg	its type is to come in as outlines, which only its page has	њен текст треба стићи као обриси, које има само њена страница
-@msg	its Windows metafile preview was opened instead, which may simplify the art	умјесто ње отворен је њен Windows метафиле преглед, што може поједноставити цртеж
-@msg	its zlib compression is damaged	њена злиб компресија је оштећена
-@msg	its Zstandard compression is damaged	њена Зстандард компресија је оштећена
+@msg	its Windows metafile preview was opened instead, which may simplify the art	уместо ње отворен је њен Windows metafile преглед, што може поједноставити цртеж
+@msg	its zlib compression is damaged	њена zlib компресија је оштећена
+@msg	its Zstandard compression is damaged	њена Zstandard компресија је оштећена
 mark-style	Japanese	Јапански
 	JavaScript Files	JavaScript датотеке
 	JavaScript:	JavaScript:
 @msg	join needs open paths	спајање захтева отворене путање
 	Join Our Discord	Придружите се нашем Дисцорду
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Придружите се ArtCraft заједници на Дисцорду (дисцорд.gg/артцрафт)
+	Join the ArtCraft community on Discord (discord.gg/artcraft)	Придружите се ArtCraft заједници на Дисцорду (discord.gg/артцрафт)
 	Join the lines of each paragraph	Споји редове сваког пасуса
 	Join Tool	Алат за спајање
 	Joins	Спојеви
 	Joins:	Спојеви:
 	Justification…	Поравнање…
 	Justify all lines	Обострано поравнај све редове
-	Justify with last line aligned center	Обострано с посљедњим редом по средини
-	Justify with last line aligned left	Обострано с посљедњим редом лево
-	Justify with last line aligned right	Обострано с посљедњим редом десно
-	Keep a link to an image file instead of only embedding it	Задржи везу на сликовну датотеку умјесто само уграђивања
-	Keep both sides the same width	Задржи обје стране исте ширине
+	Justify with last line aligned center	Обострано с последњим редом по средини
+	Justify with last line aligned left	Обострано с последњим редом лево
+	Justify with last line aligned right	Обострано с последњим редом десно
+	Keep a link to an image file instead of only embedding it	Задржи везу на сликовну датотеку уместо само уграђивања
+	Keep both sides the same width	Задржи обе стране исте ширине
 	Keep Formatting	Задржи обликовање
-	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Чувајте графике, боје и стилове текста овдје да их користите у било којем документу. Библиотеке се чувају на овом рачунару — рачун није потребан.
+	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Чувајте графике, боје и стилове текста овде да их користите у било којем документу. Библиотеке се чувају на овом рачунару — рачун није потребан.
 	Keep Original	Задржи оригинал
 	Keep Plain Text	Задржи обичан текст
 	Keep selected	Задржи изабрано
-	Keep the pasted color as a new swatch with a numbered name.	Задржи залијепљену боју као нови узорак боје с нумерисаним називом.
+	Keep the pasted color as a new swatch with a numbered name.	Задржи залепљену боју као нови узорак боје с нумерисаним називом.
 	Keep this row's colors (exclude)	Задржи боје овог реда (искључи)
 	Keep visible surfaces only when expanding	При проширивању задржи само видљиве површине
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Документ остаје уређив: VectorCraft поново отвара PDF без губитака. За датотеке које ћете поново уређивати.
@@ -2069,7 +2069,7 @@ mark-style	Japanese	Јапански
 	Lab Spot Colors:	Lab спот боје:
 	Lab Values	Lab вредности
 	Landscape (flipped)	Положено (преокренуто)
-@msg	lang must be one of {_1}	ланг мора бити једно од {_1}
+@msg	lang must be one of {_1}	lang мора бити једно од {_1}
 	Language Level 2	Језички ниво 2
 	Language Level 3	Језички ниво 3
 	Large Gaps	Велике празнине
@@ -2078,11 +2078,11 @@ mark-style	Japanese	Јапански
 	Large Thumbnail View	Приказ великих сличица
 @msg	larger than 256 MB	веће од 256 MB
 	Largest:	Највеће:
-	Last Artboard	Посљедња радна плоча
-	Last Effect: {name}	Посљедњи ефекат: {name}
-	Last Effect: {}	Посљедњи ефекат: {}
-	Last Effect…	Посљедњи ефекат…
-	Last Page	Посљедња страница
+	Last Artboard	Последња радна плоча
+	Last Effect: {name}	Последњи ефекат: {name}
+	Last Effect: {}	Последњи ефекат: {}
+	Last Effect…	Последњи ефекат…
+	Last Page	Последња страница
 	Latin	Латиница
 	Latin Extended	Проширена латиница
 	Latin-1 Supplement	Латин-1 додатак
@@ -2090,7 +2090,7 @@ mark-style	Japanese	Јапански
 	Layer Options	Опције слоја
 	Layer Options…	Опције слоја…
 @msg	layers can't be wrap objects	слојеви не могу бити објекти омотавања
-	Layout Order:	Редослијед распореда:
+	Layout Order:	Редослед распореда:
 	Leader:	Водећи знак:
 	Leaf	Лист
 	Left Complement	Леви комплемент
@@ -2100,15 +2100,15 @@ mark-style	Japanese	Јапански
 	Left Plane	Лева раван
 	Left-Justified Tab	Табулатор поравнат лево
 	Left-to-Right Paragraph Direction	Смер пасуса с лева надесно
-	Legacy (version 7)	Наслијеђено (верзија 7)
-	Legacy .ai Options	Опције наслијеђеног .ai
-	Legacy vector clipboard	Наслијеђени векторски међуспремник
-	Legacy vector clipboard (no transparency)	Наслијеђени векторски међуспремник (без прозирности)
-	Legends in Wedges	Легенде у исјечцима
+	Legacy (version 7)	Наслеђено (верзија 7)
+	Legacy .ai Options	Опције наслеђеног .ai
+	Legacy vector clipboard	Наслеђени векторски међуспремник
+	Legacy vector clipboard (no transparency)	Наслеђени векторски међуспремник (без прозирности)
+	Legends in Wedges	Легенде у исечцима
 	Length X-Axis:	Дужина X-осе:
 	Length Y-Axis:	Дужина Y-осе:
 	Letter Spacing:	Размак слова:
-	Letterhead A4	Меморандум А4
+	Letterhead A4	Меморандум A4
 	Letterhead Letter	Меморандум Леттер
 	letters	слова
 	LF (macOS, Linux)	LF (macOS, Linux)
@@ -2120,7 +2120,7 @@ mark-style	Japanese	Јапански
 3d	Light	Светло
 lighting	Light	Светло
 	Light behind the object	Светло иза објекта
-	Light/Dark Balance	Баланс свијетлог/тамног
+	Light/Dark Balance	Баланс светлог/тамног
 swatch	Lime	Лимета
 	Limit Color Guide to Library	Ограничи водич за боје на библиотеку
 	Limit colors to swatch library	Ограничи боје на библиотеку узорака боја
@@ -2163,7 +2163,7 @@ swatch	Lime	Лимета
 	List Patterns	Излистај узорке
 	List Plug-ins	Излистај додатке
 	List Preferences	Излистај поставке
-	List Slices	Излистај исјечке
+	List Slices	Излистај исечке
 	List Variables	Излистај варијабле
 	List Workspaces	Излистај радне просторе
 	Live Paint	Живо бојење
@@ -2204,7 +2204,7 @@ swatch	Lime	Лимета
 	Longest:	Најдуже:
 	Lossless (lossy WebP isn't available yet)	Без губитака (WebP с губицима још није доступан)
 	Lossy:	С губицима:
-	Low Fidelity Photo	Фотографија ниске вјерности
+	Low Fidelity Photo	Фотографија ниске верости
 	Low Resolution	Ниска резолуција
 	Low resolution (150 ppi)	Ниска резолуција (150 ppi)
 	LZW Compression	LZW компресија
@@ -2218,7 +2218,7 @@ swatch	Magenta	Магента
 	Make all bleed settings the same	Изједначи све поставке напуста
 	Make and Expand	Направи и прошири
 	Make Blend	Направи стапање
-	Make Clipping Mask	Направи маску исијецања
+	Make Clipping Mask	Направи маску исецања
 	Make Compound Path	Направи сложену путању
 	Make Compound Shape	Направи сложени облик
 	Make Dynamic	Учини динамичким
@@ -2234,7 +2234,7 @@ swatch	Magenta	Магента
 	Make Pattern	Направи узорак
 	Make Pixel Perfect	Учини савршеним по пикселима
 	Make Sides Equal	Изједначи странице
-	Make Slice	Направи исјечак
+	Make Slice	Направи исечак
 	Make Text Dynamic	Учини текст динамичким
 	Make Text Wrap	Направи омотавање текста
 	Make the bleed values differ	Нека вредности напуста буду различите
@@ -2243,7 +2243,7 @@ swatch	Magenta	Магента
 	Make with Mesh…	Направи мрежом…
 	Make with Top Object	Направи горњим објектом
 	Make with Warp…	Направи искривљењем…
-	Make/Release Clipping Mask	Направи/ослободи маску исијецања
+	Make/Release Clipping Mask	Направи/ослободи маску исецања
 	Manage Workspaces	Управљај радним просторима
 	Manage Workspaces…	Управљај радним просторима…
 	Manually	Ручно
@@ -2254,21 +2254,21 @@ swatch	Magenta	Магента
 	Marks and Bleed	Ознаке и напуст
 	Marks and Bleeds	Ознаке и напусти
 @msg	mask art ends outside a mask dictionary	цртеж маске завршава изван речника маске
-	Match User Interface Brightness	Усклади са свјетлином корисничког интерфејса
+	Match User Interface Brightness	Усклади са светлином корисничког интерфејса
 	Materials…	Материјали…
 	Matte:	Подлога:
 	Max. Radius	Макс. полупречник
 	Maximize Editability	Максимизирај могућност уређивања
 	Maximum Editability	Максимална могућност уређивања
 	Measure Tool	Алат за мерење
-@msg	Measured anchor no longer exists	Измјерено сидро више не постоји
-@msg	Measured segment no longer exists	Измјерени сегмент више не постоји
+@msg	Measured anchor no longer exists	Измерено сидро више не постоји
+@msg	Measured segment no longer exists	Измерени сегмент више не постоји
 	Measurement Labels	Ознаке мерења
 	Media	Медиј
 	Medium (150 ppi)	Средње (150 ppi)
 	Medium Dark	Средње тамно
 	Medium Gaps	Средње празнине
-	Medium Light	Средње свијетло
+	Medium Light	Средње светло
 	Medium Resolution	Средња резолуција
 	Medium Thumbnail View	Приказ средњих сличица
 	Menu Commands	Наредбе менија
@@ -2288,14 +2288,14 @@ swatch	Magenta	Магента
 	Meters	Метри
 	Minify	Минифицирај
 	Minimal	Минимално
-	Minimum must not exceed Desired, nor Desired Maximum.	Минимум не смије премашити Жељено, нити Жељено максимум.
+	Minimum must not exceed Desired, nor Desired Maximum.	Минимум не сме премашити Жељено, нити Жељено максимум.
 	Minus Back	Минус позади
 	Minus Front	Минус напред
 	Mirror & Cut	Зрцали и режи
 	Mirror & Cut Tool	Алат зрцали и режи
 	Mirror Repeat	Зрцално понављање
 @msg	missing `folder`	недостаје `folder`
-@msg	missing `id` (see plugin.list)	недостаје `id` (види плугин.list)
+@msg	missing `id` (see plugin.list)	недостаје `id` (види plugin.list)
 @msg	missing `name`	недостаје `name`
 @msg	missing `tool`	недостаје `tool`
 	Missing Fonts Dialog	Дијалог недостајућих фонтова
@@ -2307,9 +2307,9 @@ swatch	Magenta	Магента
 	Miter Join	Шиљасти спој
 	Miter Limit	Ограничење шиљастог споја
 	Miter Limit:	Ограничење шиљастог споја:
-	Mixed Appearances	Мјешовити изгледи
-	Mixed line endings	Мјешовити завршеци редова
-	Mixed Objects	Мјешовити објекти
+	Mixed Appearances	Мешовити изгледи
+	Mixed line endings	Мешовити завршеци редова
+	Mixed Objects	Мешовити објекти
 	Modified since it was read: {path}	Измењено након читања: {path}
 	Modified:	Измењено:
 	Mojikumi	Мојикуми
@@ -2322,39 +2322,39 @@ swatch	Magenta	Магента
 	More Pathfinder options	Више опција Патхфиндера
 	More Settings	Више поставки
 	Mosaic Tiles…	Мозаик плочице…
-	Move All Objects	Помјери све објекте
-	Move Anchor Point	Помјери сидрену тачку
-	Move Anchors	Помјери сидра
-	Move Appearance	Премјести изглед
-	Move Artboard	Помјери радну плочу
-	Move Artboard Up/Down	Помери радну плочу горе/доље
-	Move Artwork with Artboard	Помјерај цртеж с радном плочом
-	Move Brush	Премјести четкицу
-	Move Direction Handle	Помјери ручку смера
-	Move Effect	Премјести ефекат
-	Move Envelope Mesh Point	Помјери тачку мреже омотнице
-	Move Envelope Point	Помјери тачку омотнице
-	Move Graphic Style	Премјести графички стил
-	Move Guide to Layer	Премјести вођицу у слој
-	Move in Perspective	Помјери у перспективи
-	Move Library Group	Премјести групу библиотеке
-	Move Library Item to Group	Премјести ставку библиотеке у групу
-	Move Locked and Hidden Artwork with Artboard	Помјерај закључани и скривени цртеж с радном плочом
-	Move Mesh Point	Помјери тачку мреже
-	Move Plane	Помјери раван
-	Move Plane and Copy Objects	Помјери раван и копирај објекте
-	Move Plane and Objects	Помјери раван и објекте
-	Move Plane to Match Object	Помјери раван да одговара објекту
-@msg	move requires a destination panel	мове захтева одредишни панел
-@msg	move requires an existing destination panel	мове захтева постојећи одредишни панел
-	Move Rows	Премјести редове
-	Move Slice	Помјери исјечак
-	Move Slices	Помјери исјечке
-	Move Spine Point	Помјери тачку кичме
-	Move Swatch	Премјести узорак боје
-	Move to Group	Премјести у групу
-	Move Type on a Path	Помјери текст на путањи
-	Move…	Помјери…
+	Move All Objects	Помери све објекте
+	Move Anchor Point	Помери сидрену тачку
+	Move Anchors	Помери сидра
+	Move Appearance	Премести изглед
+	Move Artboard	Помери радну плочу
+	Move Artboard Up/Down	Помери радну плочу горе/доле
+	Move Artwork with Artboard	Померај цртеж с радном плочом
+	Move Brush	Премести четкицу
+	Move Direction Handle	Помери ручку смера
+	Move Effect	Премести ефекат
+	Move Envelope Mesh Point	Помери тачку мреже омотнице
+	Move Envelope Point	Помери тачку омотнице
+	Move Graphic Style	Премести графички стил
+	Move Guide to Layer	Премести вођицу у слој
+	Move in Perspective	Помери у перспективи
+	Move Library Group	Премести групу библиотеке
+	Move Library Item to Group	Премести ставку библиотеке у групу
+	Move Locked and Hidden Artwork with Artboard	Померај закључани и скривени цртеж с радном плочом
+	Move Mesh Point	Помери тачку мреже
+	Move Plane	Помери раван
+	Move Plane and Copy Objects	Помери раван и копирај објекте
+	Move Plane and Objects	Помери раван и објекте
+	Move Plane to Match Object	Помери раван да одговара објекту
+@msg	move requires a destination panel	move захтева одредишни панел
+@msg	move requires an existing destination panel	move захтева постојећи одредишни панел
+	Move Rows	Премести редове
+	Move Slice	Помери исечак
+	Move Slices	Помери исечке
+	Move Spine Point	Помери тачку кичме
+	Move Swatch	Премести узорак боје
+	Move to Group	Премести у групу
+	Move Type on a Path	Помери текст на путањи
+	Move…	Помери…
 	Movie Clip	Филмски клип
 @msg	Multichannel PSD files can't be read: save it in RGB, CMYK or Grayscale mode	Вишеканалне PSD датотеке се не могу читати: сачувајте је у RGB, CMYK или начину нијанси сиве
 	Multiple objects	Више објеката
@@ -2362,7 +2362,7 @@ swatch	Magenta	Магента
 	Muted	Пригушено
 	My Themes	Моје теме
 	N pt per	Н pt по
-	N slices …, evenly spaced	Н исјечака …, равномјерно распоређених
+	N slices …, evenly spaced	Н исечака …, равномерно распоређених
 	Name 40%	Назив 40%
 @msg	name is empty	назив је празан
 @msg	name the file	именујте датотеку
@@ -2386,7 +2386,7 @@ swatch	Magenta	Магента
 	Nesting too deep to follow	Угњежђивање је превише дубоко за праћење
 	Neutral Gradients	Неутрални градијенти
 	New Art Appearance	Изглед новог цртежа
-	New Art Brush from Selection	Нова умјетничка четкица из избора
+	New Art Brush from Selection	Нова уметничка четкица из избора
 	New Art Has Basic Appearance	Нови цртеж има основни изглед
 	New Artboard	Нова радна плоча
 	New Artboard Options…	Опције нове радне плоче…
@@ -2407,7 +2407,7 @@ swatch	Magenta	Магента
 	New Layer Options…	Опције новог слоја…
 	New Library Group	Нова група библиотеке
 	New Name	Нови назив
-	New Opacity Masks Are Clipping	Нове маске непрозирности исијецају
+	New Opacity Masks Are Clipping	Нове маске непрозирности исецају
 	New Opacity Masks Are Inverted	Нове маске непрозирности су обрнуте
 	New Paragraph Style	Нови стил пасуса
 	New Pattern Brush from Selection	Нова четкица узорка из избора
@@ -2434,7 +2434,7 @@ swatch	Magenta	Магента
 @msg	no active document	нема активног документа
 @msg	no active perspective plane	нема активне равни перспективе
 @msg	no anchor points selected	нису изабране сидрене тачке
-@msg	no app to open files here	овдје нема апликације за отварање датотека
+@msg	no app to open files here	овде нема апликације за отварање датотека
 @msg	no artboard	нема радне плоче
 @msg	no artboard {i} (0-based; the document has {_1})	нема радне плоче {i} (од 0; документ има {_1})
 @msg	no artboard {i} (0-based; the document has {count})	нема радне плоче {i} (од 0; документ има {count})
@@ -2449,7 +2449,7 @@ swatch	Magenta	Магента
 @msg	no brush selected	није изабрана четкица
 	No brushes	Нема четкица
 @msg	no catalog	нема каталога
-@msg	no changes since the last save	нема промјена од посљедњег чувања
+@msg	no changes since the last save	нема промена од последњег чувања
 @msg	no clock to keep a heartbeat by	нема сата за откуцаје
 	No colors to recolor (preserved colors are left out).	Нема боја за поновно бојење (сачуване боје су изостављене).
 @msg	no colour group `{g}`	нема групе боја `{g}`
@@ -2467,13 +2467,13 @@ swatch	Magenta	Магента
 @msg	no document open	ниједан документ није отворен
 	No document open.	Ниједан документ није отворен.
 	No downsampling	Без смањивања узорковања
-@msg	no effect applied yet	још није примијењен ниједан ефекат
+@msg	no effect applied yet	још није примењен ниједан ефекат
 @msg	no effect at index {k}	нема ефекта на индексу {k}
 @msg	no end record	нема завршног записа
 	No equivalent	Нема еквивалента
-@msg	no file manager here	овдје нема управитеља датотека
+@msg	no file manager here	овде нема управитеља датотека
 @msg	no file reader	нема читача датотека
-@msg	no file system here	овдје нема датотечног система
+@msg	no file system here	овде нема датотечног система
 @msg	no file writer	нема записивача датотека
 @msg	no files to place	нема датотека за постављање
 	No filter plug-ins installed	Нису инсталирани додаци филтера
@@ -2512,7 +2512,7 @@ swatch	Magenta	Магента
 @msg	no print preset named `{base}`	нема предлошка штампања под називом `{base}`
 @msg	no print preset named `{name}`	нема предлошка штампања под називом `{name}`
 @msg	no print service	нема услуге штампања
-	No printer settings to open here	Овдје нема поставки штампача за отварање
+	No printer settings to open here	Овде нема поставки штампача за отварање
 @msg	no revert command	нема наредбе за враћање
 @msg	no saved PDF preset named `{name}` (built-in presets are read-only: start a new one from them)	нема сачуваног PDF предлошка под називом `{name}` (уграђени предлошци су само за читање: започните нови од њих)
 @msg	no saved presets	нема сачуваних предложака
@@ -2526,10 +2526,10 @@ swatch	Magenta	Магента
 	No saved views (View → New View…)	Нема сачуваних погледа (Приказ → Нови поглед…)
 @msg	No saved views (View → New View…)	Нема сачуваних погледа (Приказ → Нови поглед…)
 @msg	no segment {segment} on line {line}	нема сегмента {segment} на реду {line}
-@msg	no selected slice in the image: select slices, or save all of them	нема изабраног исјечка на слици: изаберите исјечке или сачувајте све
+@msg	no selected slice in the image: select slices, or save all of them	нема изабраног исечка на слици: изаберите исечке или сачувајте све
 @msg	no selection bounds	нема граница избора
-@msg	no slice selected	није изабран исјечак
-	No Slices	Без исјечака
+@msg	no slice selected	није изабран исечак
+	No Slices	Без исечака
 @msg	no such action	нема такве акције
 @msg	no such anchor	нема таквог сидра
 @msg	no such artboard	нема такве радне плоче
@@ -2556,7 +2556,7 @@ swatch	Magenta	Магента
 @msg	no target object has an opacity mask: select one or give `id`	ниједан циљни објекат нема маску непрозирности: изаберите један или наведите `id`
 	No text selected	Није изабран текст
 @msg	no threaded text selected	није изабран повезани текст
-@msg	no user library folder here	овдје нема фолдера корисничке библиотеке
+@msg	no user library folder here	овде нема фолдера корисничке библиотеке
 @msg	no user workspace `{from}`	нема корисничког радног простора `{from}`
 	no variable to rename	нема варијабле за преименовање
 @msg	node {_1} is not text	чвор {_1} није текст
@@ -2587,7 +2587,7 @@ swatch	Magenta	Магента
 	Not read	Није прочитано
 	Not read: a limit was reached	Није прочитано: достигнуто је ограничење
 	Not valid UTF-8: unreadable bytes were replaced	Није важећи UTF-8: нечитљиви бајтови су замијењени
-	Note Paper…	Папир за биљешке…
+	Note Paper…	Папир за белешке…
 	Note:	Напомена:
 @msg	nothing encoded	ништа није кодирано
 @msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for	ништа из скупа података {name} није примењено: ниједан објекат није везан за варијаблу за коју има вредност
@@ -2621,11 +2621,11 @@ swatch	Magenta	Магента
 	Object Properties	Својства објекта
 	Object Selection by Path Only	Избор објеката само путањом
 	Object types: {names}	Врсте објеката: {names}
-@msg	object {0} cannot have children	објекат {0} не може имати дјецу
+@msg	object {0} cannot have children	објекат {0} не може имати децу
 @msg	object {id} is not a path	објекат {id} није путања
 @msg	object {id} is not a selected top-level object	објекат {id} није изабрани објекат највишег нивоа
 	Objects	Објекти
-@msg	objects can't be nested more than 32 deep	објекти не могу бити угнијежђени дубље од 32 нивоа
+@msg	objects can't be nested more than 32 deep	објекти не могу бити угнежђени дубље од 32 нивоа
 @msg	objects inside a blend, envelope, repeat or Intertwine group can't be attached to a path	објекти унутар стапања, омотнице, понављања или Intertwine групе не могу се приложити путањи
 	Objects on Path	Објекти на путањи
 	Objects on Path Options	Опције објеката на путањи
@@ -2650,10 +2650,10 @@ swatch	Ocean	Океан
 	Offset Path…	Одмак путање…
 	Offset X	Померај X
 	Ogee	Огее
-	On Both Sides	С обје стране
+	On Both Sides	С обе стране
 	On Copy	При копирању
 	On Left Side	С леве стране
-	On Paste	При лијепљењу
+	On Paste	При лепљењу
 	On Right Side	С десне стране
 	On Screen	На екрану
 	On: one locked object showing the document, updated when it changes.	Укључено: један закључани објекат који приказује документ, ажуриран кад се он промени.
@@ -2668,9 +2668,9 @@ swatch	Ocean	Океан
 	One Point Perspective Preset 4	Предложак перспективе с једном тачком 4
 	One Point Perspective Preset 5	Предложак перспективе с једном тачком 5
 @msg	only a dock group above or below others collapses, not one beside another	скупља се само група сидришта изнад или испод других, а не она поред друге
-@msg	only http, https and mailto URLs open in the browser, not “{url}”	у прегледнику се отварају само хттп, хттпс и маилто URL-ови, а не „{url}”
-@msg	onto must name a floating panel	онто мора навести плутајући панел
-@msg	onto must name a panel floating in another group	онто мора навести панел који плута у другој групи
+@msg	only http, https and mailto URLs open in the browser, not “{url}”	у прегледнику се отварају само http, https и mailto URL-ови, а не „{url}”
+@msg	onto must name a floating panel	onto мора навести плутајући панел
+@msg	onto must name a panel floating in another group	onto мора навести панел који плута у другој групи
 	Opacity & Mask Define Knockout Shape	Непрозирност и маска одређују облик избијања
 	Opacity Mask Info	Информације о маски непрозирности
 	Opacity Mask Options	Опције маске непрозирности
@@ -2731,7 +2731,7 @@ swatch	Ocean	Океан
 @msg	Opened with {_1} note(s): {_2}	Отворено уз напомене ({_1}): {_2}
 	Opened with {} note(s): {}	Отворено уз напомене ({}): {}
 @msg	Opened {url}	Отворено: {url}
-	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	При отварању изостављено је оно што VectorCraft још не може прочитати ({what}), па се замјеном то трајно губи. Сачувајте под другим називом да то задржите.
+	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	При отварању изостављено је оно што VectorCraft још не може прочитати ({what}), па се заменом то трајно губи. Сачувајте под другим називом да то задржите.
 	Opens files in other apps	Отвара датотеке у другим апликацијама
 	Opens network connections	Отвара мрежне везе
 	Optical Margin Alignment	Оптичко поравнање маргина
@@ -2741,7 +2741,7 @@ swatch	Ocean	Океан
 	or more spaces with a tab	или више размака табулатором
 swatch	Orange	Наранџаста
 swatch	Orange Red	Наранџасто-црвена
-	Order:	Редослијед:
+	Order:	Редослед:
 	Original: click to restore	Оригинал: кликните за враћање
 	Other Layers	Остали слојеви
 	Other Libraries	Остале библиотеке
@@ -2766,8 +2766,8 @@ imageTrace	Outline	Обрис
 	Output All Blacks as Rich Black	Излаз свих црних као богата црна
 	Output Black	Излазна црна
 	Output condition:	Излазни услов:
-	Output Intent	Излазна намјена
-	Output intent profile:	Профил излазне намјене:
+	Output Intent	Излазна намена
+	Output intent profile:	Профил излазне намене:
 	Output White	Излазна бела
 	Output › Mode	Излаз › Начин
 	Outside the document	Изван документа
@@ -2813,10 +2813,10 @@ imageTrace	Outline	Обрис
 	Paintbrush Tool	Алат кист
 	Palette Knife…	Шпахтла…
 	Palette:	Палета:
-@msg	panel floats; collapse its group with window.panel.float {panel, collapsed}	панел је одвојен; скупите његову групу помоћу window.panel.float {panel, collapsed}
+@msg	panel floats; collapse its group with window.panel.float {panel, collapsed}	panel је одвојен; скупите његову групу помоћу window.panel.float {panel, collapsed}
 @msg	panel group is empty	група панела је празна
-@msg	panel is not in a dock group	панел није у групи сидришта
-@msg	panel must name a registered panel	панел мора навести регистровани панел
+@msg	panel is not in a dock group	panel није у групи сидришта
+@msg	panel must name a registered panel	panel мора навести регистровани панел
 	Panels Except Tools and Control	Панели осим алата и контроле
 	Paragraph Style	Стил пасуса
 	Paragraph Style Options	Опције стила пасуса
@@ -2824,15 +2824,15 @@ imageTrace	Outline	Обрис
 	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Дио Артцрафта. MIT OR Апацхе-2.0. Фонтови: Соурце Санс 3, Интер, Јетбраинс Моно (OFL). Иконе: Луциде (ISC) + VectorCraft.
 	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Дио Артцрафта. MIT OR Апацхе-2.0. Фонтови: Соурце Санс 3, Интер, Јетбраинс Моно, Ното Санс SC (OFL). Иконе: Луциде (ISC) + VectorCraft.
 @msg	part of the program isn't valid PostScript text	дио програма није важећи PostScript текст
-	Paste Design	Залијепи дизајн
-	Paste in Back	Залијепи позади
-	Paste in Front	Залијепи испред
-	Paste Offset	Померај лијепљења
-	Paste on All Artboards	Залијепи на све радне плоче
-	Paste Remembers Layers	Лијепљење памти слојеве
-@msg	paste unavailable	лијепљење није доступно
-	Paste without Formatting	Залијепи без обликовања
-	Pasted	Залијепљено
+	Paste Design	Залепи дизајн
+	Paste in Back	Залепи позади
+	Paste in Front	Залепи испред
+	Paste Offset	Померај лепљења
+	Paste on All Artboards	Залепи на све радне плоче
+	Paste Remembers Layers	Лепљење памти слојеве
+@msg	paste unavailable	лепљење није доступно
+	Paste without Formatting	Залепи без обликовања
+	Pasted	Залепљено
 	Pastels	Пастели
 	Patchwork…	Крпице…
 	Path Eraser	Гумица за путање
@@ -2844,7 +2844,7 @@ imageTrace	Outline	Обрис
 @id	pathfinder.add	Уједини
 	Pathfinders:	Патхфиндери:
 @msg	paths contain invalid coordinates	путање садрже неважеће координате
-@msg	paths: give at least one file	патхс: наведите барем једну датотеку
+@msg	paths: give at least one file	paths: наведите барем једну датотеку
 	Paths: {paths}    Anchors: {anchors}    Colors: {colors}	Путање: {paths}    Сидра: {anchors}    Боје: {colors}
 	Pattern Brush	Четкица узорка
 	Pattern Brush Options	Опције четкице узорка
@@ -2853,7 +2853,7 @@ imageTrace	Outline	Обрис
 	Pattern Options	Опције узорка
 	Pattern options are available in pattern editing mode.	Опције узорка су доступне у начину уређивања узорка.
 	Pattern Swatches	Узорци боја с узорком
-@msg	patterns nested too deeply are filled with mid-grey	превише дубоко угнијежђени узорци испуњавају се средње сивом
+@msg	patterns nested too deeply are filled with mid-grey	превише дубоко угнежђени узорци испуњавају се средње сивом
 	PDF	PDF
 	PDF 1.3 files have no transparency: the preset flattens it.	PDF 1.3 датотеке немају прозирност: предложак је спљоштава.
 	PDF 1.7	PDF 1.7
@@ -2870,14 +2870,14 @@ file-filter	PDF presets	PDF предлошци
 @msg	PDF writer error: {0}	грешка PDF записивача: {0}
 	PDF-compatible	Компатибилно с PDF-ом
 file-filter	PDF-compatible .ai	.ai компатибилан с PDF-ом
-	PDF/A files carry their own output intent.	PDF/А датотеке носе властиту излазну намјену.
-	PDF/X-1a files are CMYK: every colour is converted to the destination (blank: the output intent's CMYK profile), untagged.	PDF/X-1а датотеке су CMYK: свака боја се претвара у одредиште (празно: CMYK профил излазне намјене), без ознаке.
-	PDF/X-1a:2001	PDF/X-1а:2001
+	PDF/A files carry their own output intent.	PDF/А датотеке носе властиту излазну намену.
+	PDF/X-1a files are CMYK: every colour is converted to the destination (blank: the output intent's CMYK profile), untagged.	PDF/X-1a датотеке су CMYK: свака боја се претвара у одредиште (празно: CMYK профил излазне намене), без ознаке.
+	PDF/X-1a:2001	PDF/X-1a:2001
 	PDF/X-3:2002	PDF/X-3:2002
 	PDF/X-4:2010	PDF/X-4:2010
 	Pentagram	Пентаграм
-	per slice	по исјечку
-@msg	percent must be above 0 and at most 6400, not {p}	перцент мора бити изнад 0 и највише 6400, а не {p}
+	per slice	по исечку
+@msg	percent must be above 0 and at most 6400, not {p}	percent мора бити изнад 0 и највише 6400, а не {p}
 	Perceptual Scales	Перцептивне скале
 	Performance & Storage	Перформансе и складиштење
 	Permissions	Дозволе
@@ -2902,7 +2902,7 @@ file-filter	PDF-compatible .ai	.ai компатибилан с PDF-ом
 	Phone 393×852	Телефон 393×852
 	Phone 412×915	Телефон 412×915
 	Phone 430×932	Телефон 430×932
-	Photo Low Fidelity	Фотографија ниске вјерности
+	Photo Low Fidelity	Фотографија ниске верости
 	Photocopy…	Фотокопија…
 @msg	pick a colour, gradient or pattern to save as a swatch	изаберите боју, градијент или узорак за чување као узорак боје
 	Pick Color From:	Узми боју из:
@@ -2925,7 +2925,7 @@ swatch	Pink	Ружичаста
 	Placement Options…	Опције постављања…
 	Placement:	Постављање:
 	Place…	Постави…
-@msg	plane must be left, right or ground	плане мора бити лефт, ригхт или гроунд
+@msg	plane must be left, right or ground	plane мора бити left, right или ground
 	Plaster…	Гипс…
 	Plastic Wrap…	Пластична фолија…
 	Plates	Плоче
@@ -2936,7 +2936,7 @@ swatch	Pink	Ружичаста
 @msg	plug-in exceeded its {0}	додатак је премашио своје {0}
 @msg	plug-in failed: {0}	додатак није успео: {0}
 	Plug-in Info	Информације о додатку
-@msg	plug-in manifest: {0}	манифест додатка: {0}
+@msg	plug-in manifest: {0}	manifest додатка: {0}
 @msg	plug-in output: {0}	излаз додатка: {0}
 @msg	plug-in parameters: {0}	параметри додатка: {0}
 @msg	plug-in trapped: {0}	додатак је заустављен: {0}
@@ -2970,7 +2970,7 @@ effect	Points	Тачке
 	Preserve CMYK Numbers	Очувај CMYK бројеве
 	Preserve Editing Capabilities	Очувај могућности уређивања
 	Preserve editing capabilities	Очувај могућности уређивања
-	Preserve Lightness	Очувај свјетлоћу
+	Preserve Lightness	Очувај светлоћу
 	Preserve Overprints and Spot Colors	Очувај претиске и спот боје
 	Preserve Paths	Очувај путање
 	Preserve Shape Using:	Очувај облик помоћу:
@@ -2982,15 +2982,15 @@ effect	Points	Тачке
 	Preset name:	Назив предлошка:
 	Preset {number}	Предложак {number}
 	Preset {}	Предложак {}
-	Presets you save with the Save Preset button appear here.	Предлошци које сачувате дугметом Сачувај предложак појављују се овдје.
-	Press 	Притисните 
+	Presets you save with the Save Preset button appear here.	Предлошци које сачувате дугметом Сачувај предложак појављују се овде.
+	Press 	Притисните
 	Press a key…	Притисните типку…
 	Press Quality	Штампарски квалитет
 	Preview (1 inch on the page)	Преглед (1 инч на страници)
 	Preview All Layers	Прегледај све слојеве
 	Preview in Browser	Прегледај у прегледнику
-	Preview in Browser needs the desktop app (the web downloads files instead)	Прегледај у прегледнику захтева десктоп апликацију (web умјесто тога преузима датотеке)
-@msg	Preview in Browser needs the desktop app (the web downloads files instead)	Прегледај у прегледнику захтева десктоп апликацију (web умјесто тога преузима датотеке)
+	Preview in Browser needs the desktop app (the web downloads files instead)	Прегледај у прегледнику захтева десктоп апликацију (web уместо тога преузима датотеке)
+@msg	Preview in Browser needs the desktop app (the web downloads files instead)	Прегледај у прегледнику захтева десктоп апликацију (web уместо тога преузима датотеке)
 	Preview Mode	Начин прегледа
 	Preview the document as it is now	Прегледај документ какав је сада
 	Previous Artboard	Претходна радна плоча
@@ -3020,7 +3020,7 @@ file-filter	Print presets	Предлошци штампања
 	Printing / Exporting	Штампање / извоз
 	Printing allowed:	Дозвољено штампање:
 	Printing and Proofing	Штампање и пробни испис
-@msg	printing isn't available here	штампање овдје није доступно
+@msg	printing isn't available here	штампање овде није доступно
 	Problems	Проблеми
 	Process Color	Процесна боја
 	Profile Cover 1500×500	Насловница профила 1500×500
@@ -3043,7 +3043,7 @@ swatch	Purple	Љубичаста
 	Quit VectorCraft	Затвори VectorCraft
 	Radar Graph Tool	Алат за радарски графикон
 gradient-kind	Radial	Радијално
-	Radial Dividers:	Радијални раздјелници:
+	Radial Dividers:	Радијални разделници:
 	Radial Glows	Радијални сјајеви
 	Radial Repeat	Радијално понављање
 swatch	Radial White, Black	Радијално бела, црна
@@ -3054,7 +3054,7 @@ swatch	Radial White, Black	Радијално бела, црна
 	Rainbow	Дуга
 	Ramp:	Рампа:
 	Randomize Colors	Насумичне боје
-	Randomly change color order	Насумично промени редослијед боја
+	Randomly change color order	Насумично промени редослед боја
 	Randomly change saturation and brightness	Насумично промени засићење и светлину
 @msg	range `{s}` is empty	распон `{s}` је празан
 @msg	range `{s}`: `{part}` names no number	распон `{s}`: `{part}` не наводи број
@@ -3068,10 +3068,10 @@ swatch	Radial White, Black	Радијално бела, црна
 	Rasterized Complex Regions	Растеризирана сложена подручја
 	Rasterize…	Растеризирај…
 	Rasters	Растери
-	Rating:	Оцјена:
+	Rating:	Оцена:
 	Read Shortcut Set File	Прочитај датотеку скупа пречица
 	Reads or sets environment variables	Чита или поставља варијабле окружења
-	Real World:	Стварни свијет:
+	Real World:	Стварни свет:
 	Real-time Drawing and Editing	Цртање и уређивање у стварном времену
 	Rearrange All	Преуреди све
 	Rearrange All Artboards	Преуреди све радне плоче
@@ -3132,7 +3132,7 @@ swatch	Red	Црвена
 	Reflect X	Одрази X
 	Reflect Y	Одрази Y
 	Reflect…	Одрази…
-	Refresh Font List	Освјежи листу фонтова
+	Refresh Font List	Освежи листу фонтова
 	Registered Trademark Symbol	Симбол регистроване марке
 	Registration marks	Регистрацијске ознаке
 	Registration:	Регистрација:
@@ -3153,7 +3153,7 @@ effect	Regular	Обично
 	Release Repeat	Ослободи понављање
 	Release Selection	Ослободи избор
 	Release Shaper Group	Ослободи групу обликовача
-	Release Slice	Ослободи исјечак
+	Release Slice	Ослободи исечак
 	Release Text Wrap	Ослободи омотавање текста
 	Release Threaded Text	Ослободи повезани текст
 	Release to Layers (Build)	Ослободи у слојеве (градња)
@@ -3172,7 +3172,7 @@ effect	Regular	Обично
 	Relinked {} image(s)	Поново повезано слика: {}
 	Relink…	Поново повежи…
 	Reload Plug-ins	Поново учитај додатке
-@msg	Reload the page to go on (changes not saved yet may be lost).	Поново учитајте страницу да наставите (још несачуване промјене могу бити изгубљене).
+@msg	Reload the page to go on (changes not saved yet may be lost).	Поново учитајте страницу да наставите (још несачуване промене могу бити изгубљене).
 	Remember Import Matches	Запамти упаривања увоза
 	Remember My Choices	Запамти моје изборе
 	Remove Anchor Points	Уклони сидрене тачке
@@ -3204,28 +3204,28 @@ effect	Regular	Обично
 	Rename Workspace	Преименуј радни простор
 diagnostics	render	исцртавање
 	Render Threads (-1 = Automatic)	Нити исцртавања (-1 = аутоматски)
-	Rendering intent:	Намјера исцртавања:
-	Reorder	Промени редослијед
-	Reorder Appearance	Промени редослијед изгледа
-	Reorder Appearance Item	Промени редослијед ставке изгледа
-	Reorder Artboards	Промени редослијед радних плоча
+	Rendering intent:	Намера исцртавања:
+	Reorder	Промени редослед
+	Reorder Appearance	Промени редослед изгледа
+	Reorder Appearance Item	Промени редослед ставке изгледа
+	Reorder Artboards	Промени редослед радних плоча
 	Repeat Objects	Понови објекте
 	Repeat Options	Опције понављања
 	Repeat Pathfinder	Понови Патхфиндер
 	Repeat Tab	Понављајући табулатор
 	Repeat {name}	Понови {name}
 	Repeating	Понављање
-	Replace it with another file, or ignore it: its images keep showing the preview saved with the document.	Замијените је другом датотеком или је занемарите: њене слике и даље приказују преглед сачуван с документом.
+	Replace it with another file, or ignore it: its images keep showing the preview saved with the document.	Замените је другом датотеком или је занемарите: њене слике и даље приказују преглед сачуван с документом.
 	Replace Spine	Замени кичму
 @msg	Replace Spine: select a blend and a path	Замени кичму: изаберите стапање и путању
 	Replace Symbol	Замени симбол
 	Replace With Font	Замени фонтом
 	Replace “{name}”, the file this document was opened from?	Заменити „{name}”, датотеку из које је овај документ отворен?
 	Replaces the saved preset of that name.	Замјењује сачувани предложак тог назива.
-	Report copied	Извјештај копиран
-	Require a password to open the document	Захтијевај лозинку за отварање документа
-	Reset all 3D settings to their defaults.	Врати све 3Д поставке на подразумеване вредности.
-	Reset all Revolve settings to their defaults.	Врати све поставке ротационог тијела на подразумеване вредности.
+	Report copied	Извештај копиран
+	Require a password to open the document	Захтевај лозинку за отварање документа
+	Reset all 3D settings to their defaults.	Врати све 3D поставке на подразумеване вредности.
+	Reset all Revolve settings to their defaults.	Врати све поставке ротационог тела на подразумеване вредности.
 	Reset Automation	Врати аутоматизацију на почетно
 	Reset Bar Position	Врати положај траке на почетно
 	Reset Bounding Box	Врати гранични оквир на почетно
@@ -3264,7 +3264,7 @@ diagnostics	render	исцртавање
 	Reshape Type Area	Преобликуј подручје текста
 	Resize	Промени величину
 	Resize Artboard	Промени величину радне плоче
-	Resize Slice	Промени величину исјечка
+	Resize Slice	Промени величину исечка
 	Resize Type Area	Промени величину подручја текста
 @msg	resolutions must be between 1 and 2400 ppi	резолуције морају бити између 1 и 2400 ppi
 	Responsive	Респонзивно
@@ -3279,7 +3279,7 @@ diagnostics	render	исцртавање
 	Reticulation…	Ретикулација…
 	Reverse Front to Back	Обрни од напред према назад
 	Reverse Gradient	Обрни градијент
-	Reverse Order	Обрни редослијед
+	Reverse Order	Обрни редослед
 	Reverse Path Direction	Обрни смер путање
 	Reverse Path Direction Off	Обрни смер путање искључено
 	Reverse Path Direction On	Обрни смер путање укључено
@@ -3287,17 +3287,17 @@ diagnostics	render	исцртавање
 	Reverse Triangle	Обрнути троугао
 	Revert to the saved version of “{name}”?	Вратити на сачувану верзију документа „{name}”?
 	Revolve angle	Угао ротације
-	Revolve…	Ротационо тијело…
+	Revolve…	Ротационо тело…
 	Ridges per segment:	Гребена по сегменту:
 	Right Complement	Десни комплемент
 	Right Grid:	Десна мрежа:
 	Right in Front	Десно напред
 	Right Indent	Десна увлака
 	Right Plane	Десна раван
-	Right to Left	С десна налијево
-	Right-click an item to move it into this group.	Десно кликните ставку да је премјестите у ову групу.
+	Right to Left	С десна налево
+	Right-click an item to move it into this group.	Десно кликните ставку да је преместите у ову групу.
 	Right-Justified Tab	Табулатор поравнат десно
-	Right-to-Left Paragraph Direction	Смер пасуса с десна налијево
+	Right-to-Left Paragraph Direction	Смер пасуса с десна налево
 	Rings	Прстенови
 	Rise…	Успон…
 	Roman Baseline	Латинична основна линија
@@ -3339,13 +3339,13 @@ swatch	Rust	Хрђа
 	Same size	Иста величина
 	Sample Color	Узми узорак боје
 	Sample Color from Screen	Узми узорак боје с екрана
-swatch	Sand	Пијесак
+swatch	Sand	Песак
 	Sans Serif / Gothic	Без серифа / готика
 	Saturate…	Засити…
 	Save and Close	Сачувај и затвори
 	Save as PDF…	Сачувај као PDF…
 	Save as preset:	Сачувај као предложак:
-	Save changes to {name}	Сачувај промјене у {name}
+	Save changes to {name}	Сачувај промене у {name}
 	Save color group to Swatch panel	Сачувај групу боја у панел Узорци боја
 	Save Colors as Swatches	Сачувај боје као узорке боја
 	Save Document	Сачувај документ
@@ -3386,8 +3386,8 @@ swatch	Sand	Пијесак
 	Save To:	Сачувај у:
 	Save Transparency Flattener Preset	Сачувај предложак спљоштавања прозирности
 	Save Transparency Flattener Preset…	Сачувај предложак спљоштавања прозирности…
-@msg	Save writes {_1}, not {_2}: use document.export for other formats	Сачувај записује {_1}, а не {_2}: за друге формате користите доцумент.export
-@msg	Save writes {_1}, not {_2}: use file.saveAsTemplate to write it	Сачувај записује {_1}, а не {_2}: за записивање користите филе.савеастемплате
+@msg	Save writes {_1}, not {_2}: use document.export for other formats	Сачувај записује {_1}, а не {_2}: за друге формате користите document.export
+@msg	Save writes {_1}, not {_2}: use file.saveAsTemplate to write it	Сачувај записује {_1}, а не {_2}: за записивање користите file.saveAsTemplate
 	SAVED	САЧУВАНО
 @msg	saved panel layout is invalid; reset the workspace first	сачувани распоред панела је неважећи; прво вратите радни простор на почетно
 	Saved recovery data for {title}	Сачувани подаци за опоравак за {title}
@@ -3434,12 +3434,12 @@ swatch	Sand	Пијесак
 	Saved {n} files beside {path}	Сачувано датотека поред {path}: {n}
 @msg	Saved {n} files beside {path}	Сачувано датотека поред {path}: {n}
 @msg	Saved {path}	Сачувано: {path}
-@msg	Saved {path} with {_1} note(s): {first}	Сачувано {path} с биљешкама ({_1}): {first}
+@msg	Saved {path} with {_1} note(s): {first}	Сачувано {path} с белешкама ({_1}): {first}
 	Saved {path} with {} note(s): {first}	Сачувано {path} уз напомене ({}): {first}
 	Saves the current bars, toolbar and panel layout.	Чува тренутне траке, траку с алатима и распоред панела.
 	Saving	Чување
 @msg	Saving	Чување
-	Saving Poster.vectorcraft	Чување Постер.вецторцрафт
+	Saving Poster.vectorcraft	Чување Poster.vectorcraft
 @msg	Saving recovery data for {_1}	Чување података за опоравак за {_1}
 	Saving recovery data for {}	Чување података за опоравак за {}
 @msg	Saving {_1}	Чување {_1}
@@ -3450,14 +3450,14 @@ swatch	Sand	Пијесак
 	Scale Design	Скалирај дизајн
 	Scale in Perspective	Скалирај у перспективи
 	Scale Lineweights	Скалирај дебљине линија
-@msg	scale must be a number from {_1} to {_2}, not {_3}	сцале мора бити број од {_1} до {_2}, а не {_3}
-@msg	scale must be a number from {_1} to {_2}, not {s}	сцале мора бити број од {_1} до {_2}, а не {s}
+@msg	scale must be a number from {_1} to {_2}, not {_3}	scale мора бити број од {_1} до {_2}, а не {_3}
+@msg	scale must be a number from {_1} to {_2}, not {s}	scale мора бити број од {_1} до {_2}, а не {s}
 @msg	Scale must be drawing:real, for example 1:10	Скала мора бити цртеж:стварно, нпр. 1:10
 	Scale Proportionately	Скалирај пропорционално
-@msg	Scale ratio must be between 1:1000000 and 1000000:1	Омјер скале мора бити између 1:1000000 и 1000000:1
+@msg	Scale ratio must be between 1:1000000 and 1000000:1	Однос скале мора бити између 1:1000000 и 1000000:1
 	Scale Strokes & Effects	Скалирај потезе и ефекте
 	Scale Text Attributes	Скалирај атрибуте текста
-@msg	Scale Text Attributes: selected type has no scale to bake	Скалирај атрибуте текста: изабрани текст нема скалу за примјену
+@msg	Scale Text Attributes: selected type has no scale to bake	Скалирај атрибуте текста: изабрани текст нема скалу за примену
 	Scale Tints	Скалирај нијансе
 	Scale to Fit Artboard	Скалирај да стане у радну плочу
 	Scale Tool	Алат за скалирање
@@ -3481,7 +3481,7 @@ swatch	Sand	Пијесак
 	Screens	Екрани
 	Scribble…	Шкрабање…
 	Script / Brush	Рукописно / четкица
-	Scrub Numeric Fields by Dragging	Мијењај нумеричка поља превлачењем
+	Scrub Numeric Fields by Dragging	Мењај нумеричка поља превлачењем
 	Search All	Претражи све
 	Search commands and tools	Претражи наредбе и алате
 	Search commands and tools…	Претражи наредбе и алате…
@@ -3489,13 +3489,13 @@ swatch	Sand	Пијесак
 	Search Fonts Folder	Претражи фолдер фонтова
 @msg	searching a folder isn't available on the web	претраживање фолдера није доступно на webu
 	Searching…	Претрага…
-@msg	Second measured segment no longer exists	Други измјерени сегмент више не постоји
+@msg	Second measured segment no longer exists	Други измерени сегмент више не постоји
 	Secondary	Секундарно
 	Section Symbol	Симбол одељка
 @msg	select (or target) objects whose appearance isn't basic	изаберите (или циљајте) објекте чији изглед није основни
 @msg	select a blend	изаберите стапање
 @msg	select a blend or give `id`	изаберите стапање или наведите `id`
-@msg	select a clip group	изаберите групу исијецања
+@msg	select a clip group	изаберите групу исецања
 @msg	select a gradient mesh	изаберите градијентну мрежу
 @msg	select a linked image: an embedded one has no file	изаберите повезану слику: уграђена нема датотеку
 @msg	select a Live Paint group	изаберите групу живог бојења
@@ -3526,9 +3526,9 @@ swatch	Sand	Пијесак
 	Select art and choose Object › Pattern › Make.	Изаберите цртеж и изаберите Објекат › Узорак › Направи.
 	Select art and click New Symbol to make one.	Изаберите цртеж и кликните Нови симбол да га направите.
 	Select art and use New Brush to make one.	Изаберите цртеж и користите Нова четкица да је направите.
-	Select art to make a scatter, art or pattern brush.	Изаберите цртеж да направите распршену, умјетничку четкицу или четкицу узорка.
+	Select art to make a scatter, art or pattern brush.	Изаберите цртеж да направите распршену, уметничку четкицу или четкицу узорка.
 @msg	select artwork (or a colour group) to recolor	изаберите цртеж (или групу боја) за поновно бојење
-	Select artwork to apply effects	Изаберите цртеж за примјену ефеката
+	Select artwork to apply effects	Изаберите цртеж за примену ефеката
 @msg	select at least two objects	изаберите барем два објекта
 	Select Bound Object	Изабери везани објекат
 	Select by Color	Изабери по боји
@@ -3545,7 +3545,7 @@ swatch	Sand	Пијесак
 	Select Same Tint %	Изабери исти % нијансе
 	Select Segments	Изабери сегменте
 	Select Shaper Face	Изабери лице обликовача
-	Select Slices	Изабери исјечке
+	Select Slices	Изабери исечке
 @msg	select some type first	прво изаберите текст
 	Select Strokes	Изабери потезе
 	Select styled art and click New Graphic Style.	Изаберите стилизовани цртеж и кликните Нови графички стил.
@@ -3566,7 +3566,7 @@ swatch	Sand	Пијесак
 @msg	select type in perspective	изаберите текст у перспективи
 	Select Unused	Изабери некориштено
 	Selected Artwork	Изабрани цртеж
-	Selected Slices	Изабрани исјечци
+	Selected Slices	Изабрани исечци
 	Selected Styles Only	Само изабрани стилови
 	Selected Styles Only (0)	Само изабрани стилови (0)
 	Selected Swatches	Изабрани узорци боја
@@ -3583,7 +3583,7 @@ swatch	Sand	Пијесак
 	Separate colors into rows	Раздвоји боје у редове
 	Separate several keywords with commas.	Одвојите више кључних речи зарезима.
 	Separations	Сепарације
-	Separations list the document's inks here: one page per ink that prints.	Сепарације овдје наводе тинте документа: једна страница по тинти која се штампа.
+	Separations list the document's inks here: one page per ink that prints.	Сепарације овде наводе тинте документа: једна страница по тинти која се штампа.
 	Separations Preview	Преглед сепарација
 	Serialize Document	Серијализирај документ
 	Serif / Mincho	Сериф / Минцхо
@@ -3597,16 +3597,16 @@ swatch	Sand	Пијесак
 	Set Keyboard Shortcut	Постави пречицу на тастатури
 	Set Mesh Point Color	Постави боју тачке мреже
 	Set Preference	Постави поставку
-	Set Slice Rectangle	Постави правоугаоник исјечка
+	Set Slice Rectangle	Постави правоугаоник исечка
 	Set Tab Stops	Постави табулаторе
 	Set the selected color to the current color	Постави изабрану боју на тренутну боју
 	Setup…	Подешавање…
-	Shades	Сјене
+	Shades	Сене
 	Shades of Gray	Нијансе сиве
-@msg	shadings of an unknown type were left out	изостављена су сјенчења непознате врсте
-@msg	shadings of more than 4096 patches or triangles were left out	изостављена су сјенчења с више од 4096 закрпа или троуглова
-@msg	shadings whose functions are of an unknown type are filled with their middle colour	сјенчења чије су функције непознате врсте испуњавају се њиховом средњом бојом
-	Shadows and Glows	Сјене и сјајеви
+@msg	shadings of an unknown type were left out	изостављена су сенчења непознате врсте
+@msg	shadings of more than 4096 patches or triangles were left out	изостављена су сенчења с више од 4096 закрпа или троуглова
+@msg	shadings whose functions are of an unknown type are filled with their middle colour	сенчења чије су функције непознате врсте испуњавају се њиховом средњом бојом
+	Shadows and Glows	Сене и сјајеви
 	Shape Builder	Градитељ облика
 	Shape Builder Delete	Брисање градитељем облика
 	Shape Builder Regions	Регије градитеља облика
@@ -3625,7 +3625,7 @@ swatch	Sand	Пијесак
 	Shift+Click	Схифт+клик
 	Shift+Drag	Схифт+превлачење
 	Shift:	Схифт:
-	Shifts the tints of global and spot colors; other colors stay.	Помјера нијансе глобалних и спот боја; остале боје остају.
+	Shifts the tints of global and spot colors; other colors stay.	Помера нијансе глобалних и спот боја; остале боје остају.
 	Short	Кратко
 @msg	shortcut for `{k}` must be a string	пречица за `{k}` мора бити низ знакова
 	Show Active Plane Widget	Прикажи widget активне равни
@@ -3665,7 +3665,7 @@ swatch	Sand	Пијесак
 	Show Live Paint Gaps	Прикажи празнине живог бојења
 	Show Missing	Прикажи недостајуће
 	Show Modified	Прикажи измењене
-	Show Note	Прикажи биљешку
+	Show Note	Прикажи белешку
 	Show Options	Прикажи опције
 	Show Original Path	Прикажи оригиналну путању
 	Show Package	Прикажи пакет
@@ -3676,8 +3676,8 @@ swatch	Sand	Пијесак
 	Show Print Tiling	Прикажи поплочавање штампе
 	Show Properties Panel	Прикажи панел својстава
 	Show Rulers (⌘R)	Прикажи равнала (⌘Р)
-	Show Slice Numbers	Прикажи бројеве исјечака
-	Show Slices	Прикажи исјечке
+	Show Slice Numbers	Прикажи бројеве исечака
+	Show Slices	Прикажи исечке
 	Show Swatch Bounds	Прикажи границе узорка боје
 	Show Swatch Kinds	Прикажи врсте узорака боја
 	Show Template	Прикажи предложак
@@ -3687,7 +3687,7 @@ swatch	Sand	Пијесак
 	Show Thumbnail View	Прикажи приказ сличица
 	Show Thumbnails	Прикажи сличице
 	Show Tile Edge	Прикажи ивицу плочице
-	Show Tints/Shades	Прикажи нијансе/сјене
+	Show Tints/Shades	Прикажи нијансе/сене
 	Show Tool Group Labels	Прикажи ознаке група алата
 	Show Transparency Grid	Прикажи мрежу прозирности
 	Show Video Rulers	Прикажи видео равнала
@@ -3707,7 +3707,7 @@ swatch	Sand	Пијесак
 	Simplify…	Поједностави…
 	Simulate	Симулирај
 	Simulate Colored Paper	Симулирај обојени папир
-	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Симулирај штампа претиске онако како их приказује Преглед претиска; сепарације их увијек задржавају. Предложак спљоштава прозирност пре штампања (PostScript датотеке је увијек спљоштавају).
+	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Симулирај штампа претиске онако како их приказује Преглед претиска; сепарације их увек задржавају. Предложак спљоштава прозирност пре штампања (PostScript датотеке је увек спљоштавају).
 	Single Corner Radius	Јединствени полупречник угла
 	Single Left Quotation Mark	Једноструки леви наводник
 	Single Quotes:	Једноструки наводници:
@@ -3724,11 +3724,11 @@ swatch	Sand	Пијесак
 	Skip Blank Artboards	Прескочи празне радне плоче
 	Sky Gradients	Градијенти неба
 	Slash	Коса црта
-	Slice Selection Tool	Алат за избор исјечка
-	Slice Type:	Врста исјечка:
-	slices across, evenly spaced	исјечака попријеко, равномјерно распоређених
-	slices down, evenly spaced	исјечака надоље, равномјерно распоређених
-	Slices:	Исјечци:
+	Slice Selection Tool	Алат за избор исечка
+	Slice Type:	Врста исечка:
+	slices across, evenly spaced	исечака попреко, равномерно распоређених
+	slices down, evenly spaced	исечака надоле, равномерно распоређених
+	Slices:	Исечци:
 	Sliding	Клизно
 	Slope:	Нагиб:
 	Small Caps (on the roadmap)	Мала велика слова (у плану)
@@ -3746,12 +3746,12 @@ swatch	Sand	Пијесак
 	Smudge Stick…	Штапић за размазивање…
 	Snap Curves To Lines	Хватај криве на линије
 	Snap Options	Опције хватања
-	Snap to Glyph	Прилијепи уз глиф
-	Snap to Perpendicular	Прилијепи вертикално
-	Snap to Pixel	Прилијепи уз пиксел
-	Snap to Point	Прилијепи уз тачку
-	Snap to Tangent	Прилијепи уз тангенту
-	Snap to Unit	Прилијепи уз јединицу
+	Snap to Glyph	Прилепи уз глиф
+	Snap to Perpendicular	Прилепи вертикално
+	Snap to Pixel	Прилепи уз пиксел
+	Snap to Point	Прилепи уз тачку
+	Snap to Tangent	Прилепи уз тангенту
+	Snap to Unit	Прилепи уз јединицу
 	Snapping	Хватање
 	Snapping Tolerance	Толеранција хватања
 	Social	Друштвене мреже
@@ -3761,7 +3761,7 @@ swatch	Sand	Пијесак
 	Social Story 1080×1920	Прича за друштвене мреже 1080×1920
 	Social Tall Post 1000×1500	Висока објава за друштвене мреже 1000×1500
 effect	Soft	Меко
-	Soft Mix	Меко мијешање
+	Soft Mix	Меко мешање
 3d	Solid	Пуно
 	Some lists were cut short at their limit.	Неке листе су скраћене на свом ограничењу.
 	Sort by Hue	Сортирај по нијанси
@@ -3778,11 +3778,11 @@ effect	Soft	Меко
 	Space After Paragraph	Размак након пасуса
 	Space Before Paragraph	Размак пре пасуса
 	Spacing Guides	Вођице размака
-@msg	span must be "object" or "selection", got {v}	спан мора бити "објецт" или "селецтион", добивено {v}
-@msg	span: "selection" places a `gradient`, not a swatch	спан: "селецтион" поставља `gradient`, а не узорак боје
-@msg	span: "selection" places a gradient: give `gradient`	спан: "селецтион" поставља градијент: наведите `gradient`
+@msg	span must be "object" or "selection", got {v}	span мора бити "object" или "selection", добивено {v}
+@msg	span: "selection" places a `gradient`, not a swatch	span: "selection" поставља `gradient`, а не узорак боје
+@msg	span: "selection" places a gradient: give `gradient`	span: "selection" поставља градијент: наведите `gradient`
 @msg	span: "selection" places a linear or radial gradient, not a freeform one	span: "selection" поставља линеарни или радијални прелив, а не слободни
-@msg	span: "selection" places the gradient itself: leave out `start` and `end` (they already place it in document coordinates)	спан: "селецтион" поставља сам градијент: изоставите `start` и `end` (они га већ постављају у координатама документа)
+@msg	span: "selection" places the gradient itself: leave out `start` and `end` (they already place it in document coordinates)	span: "selection" поставља сам градијент: изоставите `start` и `end` (они га већ постављају у координатама документа)
 	Spatter…	Прскање…
 	Specified Distance	Наведена удаљеност
 	Specified Steps	Наведени кораци
@@ -3815,7 +3815,7 @@ effect	Soft	Меко
 	Standard Legend	Стандардна легенда
 	Standard Vertical Roman Alignment	Стандардно вертикално латинично поравнање
 	Standard:	Стандардно:
-	Star Tool	Алат звијезда
+	Star Tool	Алат звезда
 	Start arrowhead	Почетни врх стрелице
 	Start from VectorCraft Defaults	Почни од подразумеваних поставки Вецторцрафта
 	Start Global Edit	Започни глобално уређивање
@@ -3823,7 +3823,7 @@ effect	Soft	Меко
 	Start:	Почетак:
 	Step	Корак
 	Step Type	Врста корака
-	Step up or down	Корак горе или доље
+	Step up or down	Корак горе или доле
 	Steps:	Кораци:
 	Stiffness:	Крутост:
 	Stop Editing Opacity Mask	Заустави уређивање маске непрозирности
@@ -3873,7 +3873,7 @@ file-filter	SVG Compressed	Компримирани SVG
 	Swap the selected object for the file, keeping its place and transform	Замени изабрани објекат датотеком, задржавајући његово место и трансформацију
 	Swatch Conflict	Конфликт узорака боја
 	Swatch Conflicts	Конфликти узорака боја
-	Swatch exchange files keep solid colors only.	Датотеке за размјену узорака боја задржавају само пуне боје.
+	Swatch exchange files keep solid colors only.	Датотеке за размену узорака боја задржавају само пуне боје.
 	Swatch Libraries	Библиотеке узорака боја
 file-filter	Swatch libraries	Библиотеке узорака боја
 	Swatch Libraries Menu	Мени библиотека узорака боја
@@ -3894,10 +3894,10 @@ file-filter	Swatch libraries	Библиотеке узорака боја
 	Symbol Scruncher	Сабијач симбола
 	Symbol Scruncher Tool	Алат сабијач симбола
 	Symbol Set Density:	Густоћа скупа симбола:
-	Symbol Shifter	Помјерач симбола
-	Symbol Shifter Tool	Алат помјерач симбола
-	Symbol Sizer	Мијењач величине симбола
-	Symbol Sizer Tool	Алат мијењач величине симбола
+	Symbol Shifter	Померач симбола
+	Symbol Shifter Tool	Алат померач симбола
+	Symbol Sizer	Мењач величине симбола
+	Symbol Sizer Tool	Алат мењач величине симбола
 	Symbol Spinner	Окретач симбола
 	Symbol Spinner Tool	Алат окретач симбола
 	Symbol Sprayer	Распршивач симбола
@@ -3921,7 +3921,7 @@ file-filter	Swatch libraries	Библиотеке узорака боја
 	Tablet 834×1194	Таблет 834×1194
 	Tag (open)	Ознака (отворена)
 swatch	Tan	Жутосмеђа
-@msg	Targa files are RGB: colorModel rgb	Тарга датотеке су RGB: цолормодел ргб
+@msg	Targa files are RGB: colorModel rgb	Targa датотеке су RGB: colorModel rgb
 	Target Contents	Циљај садржај
 	Tate-chu-yoko	Тате-цху-yoko
 swatch	Teal	Тиркизна
@@ -3949,12 +3949,12 @@ file-filter	Templates	Предлошци
 	Texture Image	Слика текстуре
 	Texturizer…	Текстуризатор…
 @msg	that document is no longer open	тај документ више није отворен
-@msg	The 3D surface is too complex; simplify the shape	3Д површина је превише сложена; поједноставите облик
+@msg	The 3D surface is too complex; simplify the shape	3D површина је превише сложена; поједноставите облик
 @msg	the action has no steps	акција нема корака
-	The active document changed while the screen color sampler was open	Активни документ се промијенио док је био отворен узоркивач боја с екрана
+	The active document changed while the screen color sampler was open	Активни документ се променио док је био отворен узоркивач боја с екрана
 @msg	the art could not be sampled	цртеж није могуће узорковати
 @msg	the art has no bounds	цртеж нема границе
-@msg	the art is too light for any dots	цртеж је превише свијетао за било какве тачке
+@msg	the art is too light for any dots	цртеж је превише светао за било какве тачке
 	The art keeps its own colors.	Цртеж задржава своје боје.
 @msg	the art on them differs from the page's in {_1}% of it	цртеж на њима разликује се од цртежа странице у {_1}%
 @msg	the art on them differs from the page's in {_1}% of it: they come from its editing data all the same	цртеж на њима разликује се од цртежа странице у {_1}%: ипак долазе из њених података за уређивање
@@ -3973,7 +3973,7 @@ file-filter	Templates	Предлошци
 @msg	the document has no artboards	документ нема радне плоче
 	The document has no colour swatches.	Документ нема узорака боја.
 @msg	the document has no patterns	документ нема узорака
-@msg	the document has no slices	документ нема исјечака
+@msg	the document has no slices	документ нема исечака
 @msg	the document has no symbols	документ нема симбола
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	документ је превелик за компримирано чување ({0}): сачувајте га с искљученим Користи компресију
 	The document was closed while its file dialog was open	Документ је затворен док је његов дијалог за датотеке био отворен
@@ -3986,13 +3986,13 @@ file-filter	Templates	Предлошци
 @msg	the export region is not finite	подручје извоза није коначно
 @msg	the export returned unreadable data	извоз је вратио нечитљиве податке
 @msg	the export wrote no file	извоз није записао датотеку
-@msg	the file holds only a placeholder page, not its art (it was saved without PDF compatibility): save it again with PDF compatibility on, or as PDF or SVG	датотека садржи само замјенску страницу, а не свој цртеж (сачувана је без PDF компатибилности): поново је сачувајте с укљученом PDF компатибилношћу или као PDF или SVG
+@msg	the file holds only a placeholder page, not its art (it was saved without PDF compatibility): save it again with PDF compatibility on, or as PDF or SVG	датотека садржи само заменску страницу, а не свој цртеж (сачувана је без PDF компатибилности): поново је сачувајте с укљученом PDF компатибилношћу или као PDF или SVG
 	The file is too large to read in full, so only its first part is listed.	Датотека је превелика за потпуно читање, па је наведен само њен први дио.
 @msg	the file stopped being read (please report this bug)	читање датотеке је престало (молимо пријавите ову грешку)
-@msg	the file was read up to an error ({why}): what follows it was left out	датотека је прочитана до грешке ({why}): оно што слиједи је изостављено
+@msg	the file was read up to an error ({why}): what follows it was left out	датотека је прочитана до грешке ({why}): оно што следи је изостављено
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	Датотека записује типке и модификаторе као кодове. Проверите предложена значења и одговорите на кодове који још нису познати.
 @msg	the file's layers weren't read ({_1}): it comes in as its page, in one layer	слојеви датотеке нису прочитани ({_1}): стиже као своја страница, у једном слоју
-@msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	слојеви датотеке нису прочитани из њених података за уређивање ({_1}): долазе из њеног PDF дијела
+@msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	слојеви датотеке нису прочитани из њених података за уређивање ({_1}): долазе из њеног PDF дела
 @msg	the file's preview header points outside the file	заглавље прегледа датотеке показује изван датотеке
 @msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them	променљиве и скупови података датотеке нису прочитани (променљиве: {variables}, скупови података: {data_sets}): панел Променљиве их не приказује
 @msg	the files come to more than 1 GB: add fewer at a time	датотеке заједно прелазе 1 GB: додајте их мање одједном
@@ -4002,15 +4002,15 @@ file-filter	Templates	Предлошци
 @msg	the guide is on a hidden or locked layer	вођица је на скривеном или закључаном слоју
 @msg	the image can't be read as a texture	слика се не може читати као текстура
 @msg	the image has no usable size or position	слика нема употребљиву величину или положај
-@msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	Слика има {_1} × {_2} пиксела, више од {LARGE_TRACE_SIDE} по страни: прати се, али спорије. Предложак ниже вјерности или мања копија слике прате се брже.
+@msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	Слика има {_1} × {_2} пиксела, више од {LARGE_TRACE_SIDE} по страни: прати се, али спорије. Предложак ниже верости или мања копија слике прате се брже.
 @msg	the image is {width} × {height} pixels, more than Image Trace takes ({max} megapixels)	слика има {width} × {height} пиксела, више него што праћење слике прима ({max} мегапиксела)
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	Слика је праћена при {_1} × {_2} пиксела, смањена с {_3} × {_4} (највише {_5} мегапиксела).
 @msg	the image's pixels can't be read	пиксели слике се не могу прочитати
 @msg	the image's pixels don't match its size	пиксели слике не одговарају њеној величини
-	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	Кључна боја постаје боја потеза. Остале боје помјерају нијансу за исти износ и задржавају засићење и светлину.
-@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Посљедње покретање Вецторцрафта завршило је на {name} пре него што се појавио прозор, па је покренут на {summary}. Да поново покушате тај графички процесор, промените Поставке › Перформансе › Графички процесор или покрените с постављеним WGPU_BACKEND
-@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Посљедње покретање Вецторцрафта завршило је док је излиставао графичке процесоре, па је покренут на {summary} само с OpenGL-ом. Да поново покушате друге графичке позадинске системе, промените Поставке › Перформансе › Графички процесор или покрените с постављеним WGPU_BACKEND
-@msg	the layer has no objects to clip by	слој нема објеката за исијецање
+	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	Кључна боја постаје боја потеза. Остале боје померају нијансу за исти износ и задржавају засићење и светлину.
+@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Последње покретање Вецторцрафта завршило је на {name} пре него што се појавио прозор, па је покренут на {summary}. Да поново покушате тај графички процесор, промените Поставке › Перформансе › Графички процесор или покрените с постављеним WGPU_BACKEND
+@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Последње покретање Вецторцрафта завршило је док је излиставао графичке процесоре, па је покренут на {summary} само с OpenGL-ом. Да поново покушате друге графичке позадинске системе, промените Поставке › Перформансе › Графички процесор или покрените с постављеним WGPU_BACKEND
+@msg	the layer has no objects to clip by	слој нема објеката за исецање
 @msg	the layer or group is locked	слој или група је закључан
 @msg	the layer to flatten into is hidden	слој у који се спљоштава је скривен
 	The name in the save panel was “{typed}”; VectorCraft added the file type's extension. Replacing the file overwrites its contents.	Назив у панелу за чување био је „{typed}”; VectorCraft је додао екстензију врсте датотеке. Замена датотеке преписује њен садржај.
@@ -4023,8 +4023,8 @@ file-filter	Templates	Предлошци
 @msg	the object isn't on a perspective plane	објекат није на равни перспективе
 @msg	the object would cross the horizon of the perspective plane	објекат би прешао хоризонт равни перспективе
 @msg	the objects would leave the grid	објекти би напустили мрежу
-@msg	the operator looks for a mark on the stack and finds none	оператор тражи ознаку на стогу и не налази је
-@msg	the operator needs more values than the stack holds	оператор треба више вредности него што стог садржи
+@msg	the operator looks for a mark on the stack and finds none	operator тражи ознаку на стогу и не налази је
+@msg	the operator needs more values than the stack holds	operator треба више вредности него што стог садржи
 @msg	the package came back damaged	пакет се вратио оштећен
 	The page as it prints	Страница како се штампа
 @msg	the path has no point to continue from	путања нема тачку од које би се наставило
@@ -4060,19 +4060,19 @@ file-filter	Templates	Предлошци
 @msg	the selected stroke's profile is already listed as {_1}	профил изабраног потеза већ је наведен као {_1}
 @msg	the selection has no URL (or they differ)	избор нема URL (или се разликују)
 @msg	the selection isn't in perspective	избор није у перспективи
-@msg	The shape is too complex for a 3D effect	Облик је превише сложен за 3Д ефекат
+@msg	The shape is too complex for a 3D effect	Облик је превише сложен за 3D ефекат
 @msg	the Simplify slider is not open	клизач Поједностави није отворен
 @msg	the spine has no segments	кичма нема сегмената
 @msg	the stroke has no weight	потез нема дебљину
-@msg	the SVG's elements are nested more than {0} deep	елементи SVG-а угнијежђени су дубље од {0} нивоа
+@msg	the SVG's elements are nested more than {0} deep	елементи SVG-а угнежђени су дубље од {0} нивоа
 	The system's settings of this printer	Системске поставке овог штампача
 @msg	the target layer is locked or hidden	циљни слој је закључан или скривен
 @msg	the thumbnail image is malformed	слика сличице је неисправна
-@msg	the top object must be a path, compound path or text object to use as a clipping mask	горњи објекат мора бити путања, сложена путања или текстуални објекат да би се користио као маска исијецања
+@msg	the top object must be a path, compound path or text object to use as a clipping mask	горњи објекат мора бити путања, сложена путања или текстуални објекат да би се користио као маска исецања
 @msg	the WMF header is damaged	WMF заглавље је оштећено
 @msg	the {tool} tool has no options	алат {tool} нема опција
 @msg	there are no objects to release	нема објеката за ослобађање
-@msg	there are no printer settings to open here	овдје нема поставки штампача за отварање
+@msg	there are no printer settings to open here	овде нема поставки штампача за отварање
 	These fonts aren't available. Their text shows in another font.	Ови фонтови нису доступни. Њихов текст се приказује другим фонтом.
 	Thin Space	Танки размак
 	Third Space	Трећина размака
@@ -4080,12 +4080,12 @@ file-filter	Templates	Предлошци
 	This document already has a swatch named “{name}” with another color.	Овај документ већ има узорак боје „{name}” с другом бојом.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	ова датотека је сачувана без PDF компатибилности, а њени подаци за уређивање се не могу прочитати ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	PostScript ове датотеке није могуће прочитати ({why}): {what}
-@msg	this format holds one artboard: export several as PDF or with document.exportForScreens	овај формат садржи једну радну плочу: извезите више њих као PDF или помоћу доцумент.exportForScreens
+@msg	this format holds one artboard: export several as PDF or with document.exportForScreens	овај формат садржи једну радну плочу: извезите више њих као PDF или помоћу document.exportForScreens
 @msg	this is a DWG drawing, which can't be read: save it from the CAD app as an ASCII DXF and open that	ово је DWG цртеж, који се не може читати: сачувајте га из CAD апликације као ASCII DXF и отворите тај
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), not a PDF: File › Open and File › Place read it as EPS	ово је PostScript датотека (.ai сачуван у старијем формату или без PDF компатибилности, или EPS датотека), а не PDF: Датотека › Отвори и Датотека › Постави читају је као EPS
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), which can't be opened yet: save it as PDF, PDF-compatible .ai or SVG	ово је PostScript датотека (.ai сачуван у старијем формату или без PDF компатибилности, или EPS датотека), која се још не може отворити: сачувајте је као PDF, .ai компатибилан с PDF-ом или SVG
 @msg	this is not a PostScript file	ово није PostScript датотека
-@msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	ово није логотип с равним бојама ({_1}% његових пуних подручја одговара неколицини равних боја), па би начин Равни логотип претворио његове градијенте у закрпе: умјесто тога користите начин Боја
+@msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	ово није логотип с равним бојама ({_1}% његових пуних подручја одговара неколицини равних боја), па би начин Равни логотип претворио његове градијенте у закрпе: уместо тога користите начин Боја
 @msg	this kind of brush has no options dialog yet	ова врста четкице још нема дијалог опција
 	This library is empty	Ова библиотека је празна
 	This library is empty.	Ова библиотека је празна.
@@ -4094,7 +4094,7 @@ file-filter	Templates	Предлошци
 @msg	This shortcut file is in a form VectorCraft can't read.	Ова датотека пречица је у облику који VectorCraft не може прочитати.
 	This system has no screen color sampler	Овај систем нема узоркивач боја с екрана
 @msg	this system has no screen color sampler	овај систем нема узоркивач боја с екрана
-@msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	ово праћење би направило више од {max} сидрених тачака, више него што документ може глатко приказати: повећајте Шум, смањите Путање или Боје или изаберите предложак ниже вјерности
+@msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	ово праћење би направило више од {max} сидрених тачака, више него што документ може глатко приказати: повећајте Шум, смањите Путање или Боје или изаберите предложак ниже верости
 	Thread Text	Повежи текст
 	Threaded Text	Повезани текст
 	Threads	Нити
@@ -4117,21 +4117,21 @@ file-filter	Templates	Предлошци
 	Tile Range:	Распон плочица:
 	Tile Type:	Врста плочице:
 	tile {number}	плочица {number}
-	Tiles are numbered across, then down; leave the range empty for every tile.	Плочице се нумеришу попријеко, затим надоље; оставите распон празан за све плочице.
+	Tiles are numbered across, then down; leave the range empty for every tile.	Плочице се нумеришу попреко, затим надоле; оставите распон празан за све плочице.
 	Time (hhmmss)	Време (ххммсс)
 	Tints	Нијансе
-	Tints and Shades	Нијансе и сјене
+	Tints and Shades	Нијансе и сене
 	Tip extends past the end point	Врх прелази преко крајње тачке
 	Tip on the end point	Врх на крајњој тачки
-	Tips	Савјети
+	Tips	Савети
 	Title Case	Свака Реч Великим Словом
 	to	до
 	Toggle Fill/Stroke Focus	Пребаци фокус испуне/потеза
 	Toggle Selection	Укључи/искључи избор
-	Toggle single/double column	Пребаци једну/двије колоне
+	Toggle single/double column	Пребаци једну/две колоне
 	Too large to check	Превелико за проверу
 @msg	too many library panels were opened in this session	у овој сесији отворено је превише панела библиотека
-@msg	tool (a tool id) is required	тоол (ID алата) је обавезан
+@msg	tool (a tool id) is required	tool (ID алата) је обавезан
 	Tool Option	Опција алата
 	Tool Options…	Опције алата…
 @msg	tool shortcuts must be a single key (optionally with Shift)	пречице алата морају бити једна типка (по жељи са Схифтом)
@@ -4140,15 +4140,15 @@ file-filter	Templates	Предлошци
 	Toolbar: Remove Tool	Трака с алатима: уклони алат
 	Toolbar: Reset	Трака с алатима: врати на почетно
 	Toolbar: Show Controls	Трака с алатима: прикажи контроле
-	Toolbar: Single/Double Column	Трака с алатима: једна/двије колоне
+	Toolbar: Single/Double Column	Трака с алатима: једна/две колоне
 	Tools take a single key (optionally with Shift)	Алати примају једну типку (по жељи са Схифтом)
 	Top in Front	Врх напред
 	Top Left:	Горе лево:
 	Top Right:	Горе десно:
-	Top to Bottom	Одозго према доље
+	Top to Bottom	Одозго према доле
 	Top-Justified Tab	Табулатор поравнат на врх
 	Top-to-Top Leading	Проред од врха до врха
-	Torn Edges…	Поцијепане ивице…
+	Torn Edges…	Поцепане ивице…
 	Total Width:	Укупна ширина:
 	Touch Type	Додирни текст
 	Touch Type Tool	Алат додирни текст
@@ -4205,13 +4205,13 @@ file-filter	Templates	Предлошци
 	Twirl Rate:	Брзина ковитлаца:
 	Twirl Tool	Алат ковитлац
 	Twist…	Увртање…
-	Two Point	Двије тачке
-	Two Point Perspective	Перспектива с двије тачке
-	Two Point Perspective Preset 1	Предложак перспективе с двије тачке 1
-	Two Point Perspective Preset 2	Предложак перспективе с двије тачке 2
-	Two Point Perspective Preset 3	Предложак перспективе с двије тачке 3
-	Two Point Perspective Preset 4	Предложак перспективе с двије тачке 4
-	Two Point Perspective Preset 5	Предложак перспективе с двије тачке 5
+	Two Point	Две тачке
+	Two Point Perspective	Перспектива с две тачке
+	Two Point Perspective Preset 1	Предложак перспективе с две тачке 1
+	Two Point Perspective Preset 2	Предложак перспективе с две тачке 2
+	Two Point Perspective Preset 3	Предложак перспективе с две тачке 3
+	Two Point Perspective Preset 4	Предложак перспективе с две тачке 4
+	Two Point Perspective Preset 5	Предложак перспективе с две тачке 5
 	Type becomes outlines, and strokes a CAD line can't draw become filled shapes.	Текст постаје обриси, а потези које CAD линија не може нацртати постају испуњени облици.
 	Type Object Selection by Path Only	Избор текстуалног објекта само путањом
 	Type on a Path	Текст на путањи
@@ -4244,7 +4244,7 @@ diagnostics	ui	интерфејс
 	Units:	Јединице:
 	Units: {units}	Јединице: {units}
 @msg	unknown command `{0}`	непозната наредба `{0}`
-@msg	unknown control `{name}`: fillStroke, coloring, drawMode or screenMode	непозната контрола `{name}`: филлстроке, цолоринг, drawMode или сцреенмоде
+@msg	unknown control `{name}`: fillStroke, coloring, drawMode or screenMode	непозната контрола `{name}`: fillStroke, coloring, drawMode или screenMode
 @msg	Unknown dimension mode	Непознат начин коте
 @msg	Unknown dimension option {k}	Непозната опција коте {k}
 @msg	Unknown dimension style	Непознат стил коте
@@ -4252,21 +4252,21 @@ diagnostics	ui	интерфејс
 @msg	unknown effect `{id}`	непознат ефекат `{id}`
 @msg	unknown format	непознат формат
 @msg	unknown format `{f}` (Save writes {_1})	непознат формат `{f}` (Сачувај записује {_1})
-@msg	unknown freeform mode `{m}` (points, lines)	непознат начин слободног облика `{m}` (поинтс, линес)
+@msg	unknown freeform mode `{m}` (points, lines)	непознат начин слободног облика `{m}` (points, lines)
 @msg	unknown gradient kind `{k}` (linear, radial, freeform)	непозната врста прелива `{k}` (linear, radial, freeform)
 @msg	unknown highlight `{h}`	непознато истицање `{h}`
 @msg	unknown option `{path}.{k}`	непозната опција `{path}.{k}`
-@msg	unknown overprints `{o}` (preserve, simulate or discard)	непознати претисци `{o}` (пресерве, симулате или дисцард)
+@msg	unknown overprints `{o}` (preserve, simulate or discard)	непознати претисци `{o}` (preserve, simulate или discard)
 @msg	unknown panel `{raw}`	непознат панел `{raw}`
 @msg	unknown parameter `{key}`; did you mean `{near}`?	непознат параметар `{key}`; да ли сте мислили `{near}`?
 @msg	unknown parameter `{key}`; the command takes no parameters	непознат параметар `{key}`; наредба не прима параметре
 @msg	unknown parameter `{key}`; the command takes: {keys}	непознат параметар `{key}`; наредба прима: {keys}
 @msg	unknown preference `{key}`	непозната поставка `{key}`
 @msg	unknown preset (one of {_1})	непознат предложак (један од {_1})
-@msg	unknown preset `{name}` (high, medium, low or a saved one: see flattener.presets.list)	непознат предложак `{name}` (хигх, медиум, low или сачувани: види флаттенер.пресетс.list)
-@msg	unknown preset `{name}` (see flattener.presets.list)	непознат предложак `{name}` (види флаттенер.пресетс.list)
-@msg	unknown preset `{name}` (see webExport.presets.list)	непознат предложак `{name}` (види webExport.пресетс.list)
-@msg	unknown side `{other}` (left|right|top|bottom)	непозната страна `{other}` (лефт|ригхт|топ|боттом)
+@msg	unknown preset `{name}` (high, medium, low or a saved one: see flattener.presets.list)	непознат предложак `{name}` (high, medium, low или сачувани: види flattener.presets.list)
+@msg	unknown preset `{name}` (see flattener.presets.list)	непознат предложак `{name}` (види flattener.presets.list)
+@msg	unknown preset `{name}` (see webExport.presets.list)	непознат предложак `{name}` (види webExport.presets.list)
+@msg	unknown side `{other}` (left|right|top|bottom)	непозната страна `{other}` (left|right|top|bottom)
 @msg	unknown snap option `{key}` (use {options})	непозната опција хватања `{key}` (користите {options})
 @msg	unknown tool `{tool}`	непознат алат `{tool}`
 @msg	unknown tool `{t}`	непознат алат `{t}`
@@ -4299,7 +4299,7 @@ diagnostics	ui	интерфејс
 @msg	Updated {_1} linked file(s) changed on disk	Ажурирано повезаних датотека промењених на диску: {_1}
 	Updated {} image(s)	Ажурирано слика: {}
 	URL:	URL:
-	Use 	Користите 
+	Use 	Користите
 	Use Artboards	Користи радне плоче
 	Use Black Point Compensation	Користи компензацију црне тачке
 	Use Compression	Користи компресију
@@ -4317,7 +4317,7 @@ diagnostics	ui	интерфејс
 	Use Registration Point for Symbol	Користи тачку регистрације за симбол
 	Use Square for Previews	Користи квадрат за прегледе
 	Use Text for Previews	Користи текст за прегледе
-	Use the document's swatch: pasted colors take its color.	Користи узорак боје документа: залијепљене боје преузимају његову боју.
+	Use the document's swatch: pasted colors take its color.	Користи узорак боје документа: залепљене боје преузимају његову боју.
 	Use the Selected Text's Font	Користи фонт изабраног текста
 	Use Typographer's Quotes	Користи типографске наводнике
 	User Defined	Кориснички дефинисано
@@ -4367,19 +4367,19 @@ diagnostics	ui	интерфејс
 	VectorCraft copies the fonts to {folder}.	VectorCraft копира фонтове у {folder}.
 	VectorCraft Default	VectorCraft подразумевано
 	VectorCraft Defaults	Подразумеване поставке Вецторцрафта
-	VectorCraft didn't quit normally last time. These documents had unsaved changes:	VectorCraft се прошли пут није нормално затворио. Ови документи су имали несачуване промјене:
+	VectorCraft didn't quit normally last time. These documents had unsaved changes:	VectorCraft се прошли пут није нормално затворио. Ови документи су имали несачуване промене:
 	VectorCraft documents: one locked object, updated when the file changes.	VectorCraft документи: један закључани објекат, ажуриран кад се датотека промени.
 @msg	VectorCraft doesn't search other apps' or the system's folders: {path}	VectorCraft не претражује фолдере других апликација ни системске фолдере: {path}
-@msg	VectorCraft doesn't search the Shared or Public folder in Users: {path}	VectorCraft не претражује фолдер Схаред или Публиц у Усерс: {path}
+@msg	VectorCraft doesn't search the Shared or Public folder in Users: {path}	VectorCraft не претражује фолдер Shared или Public у Users: {path}
 @msg	VectorCraft failed to start: {e}	VectorCraft се није успео покренути: {e}
 	VectorCraft Generic CMYK (SWOP-like)	VectorCraft генерички CMYK (сличан SWOP-у)
 	VectorCraft Help…	Помоћ за VectorCraft…
-	VectorCraft on getartcraft.com	VectorCraft на гетартцрафт.com
+	VectorCraft on getartcraft.com	VectorCraft на getartcraft.com
 	VectorCraft on GitHub	VectorCraft на Гитхубу
 	VectorCraft read this script without running it.	VectorCraft је прочитао ову скрипту без извршавања.
 	VectorCraft Swatches (.vcswatches)	VectorCraft узорци боја (.vcswatches)
 file-filter	VectorCraft Template	VectorCraft предложак
-@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	Фолдер Фонтови Вецторцрафта овдје није постављен: постављају га десктоп апликација и вецторцрафт-цли
+@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	Фолдер Фонтови Вецторцрафта овде није постављен: постављају га десктоп апликација и vectorcraft-cli
 	Vectors	Вектори
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	датотеке верзије {0} не могу се компримирати: компримиране датотеке отварају само верзија {COMPRESSED_SINCE} и новије
 	Version {version} — open-source vector illustration in pure Rust.	Верзија {version} — векторска илустрација отвореног кода у чистом Русту.
@@ -4388,16 +4388,16 @@ axis	Vertical	Вертикално
 effect	Vertical	Вертикално
 	Vertical %	Вертикално %
 	Vertical Align	Вертикално поравнање
-	Vertical Align Bottom	Вертикално поравнање доље
+	Vertical Align Bottom	Вертикално поравнање доле
 	Vertical Align Center	Вертикално поравнање по средини
 	Vertical Align Top	Вертикално поравнање горе
 	Vertical Area Type	Вертикални текст у подручју
 	Vertical Area Type Tool	Алат вертикални текст у подручју
-	Vertical Distribute Bottom	Вертикална расподјела доље
-	Vertical Distribute Center	Вертикална расподјела по средини
-	Vertical Distribute Space	Вертикална расподјела размака
-	Vertical Distribute Top	Вертикална расподјела горе
-	Vertical Dividers:	Вертикални раздјелници:
+	Vertical Distribute Bottom	Вертикална расподела доле
+	Vertical Distribute Center	Вертикална расподела по средини
+	Vertical Distribute Space	Вертикална расподела размака
+	Vertical Distribute Top	Вертикална расподела горе
+	Vertical Dividers:	Вертикални разделници:
 	Vertical Guide	Вертикална вођица
 	Vertical Scale %	Вертикална скала %
 	Vertical Type	Вертикални текст
@@ -4440,7 +4440,7 @@ swatch	Walnut	Орах
 	Web Snap:	Хватање web боја:
 	WebP	WebP
 	Welcome to VectorCraft	Добро дошли у VectorCraft
-	When pasting text	При лијепљењу текста
+	When pasting text	При лепљењу текста
 swatch	White	Бела
 swatch	White, Black	Бела, црна
 	Widget Position:	Положај widgeta:
@@ -4477,17 +4477,17 @@ axis	Y Axis	Y оса
 swatch	Yellow	Жута
 swatch	Yellow Green	Жуто-зелена
 	Your browser downloads the files (several as one .zip).	Ваш прегледник преузима датотеке (више њих као један .zip).
-@msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Ваше несачуване промјене чувају се у овом прегледнику: поново учитајте страницу да их вратите.
+@msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Ваше несачуване промене чувају се у овом прегледнику: поново учитајте страницу да их вратите.
 	Zig Zag…	Цик-цак…
 @msg	zipped 32-bit PSD image data with prediction can't be read	није могуће прочитати ZIP-компримоване 32-битне PSD податке слике са предвиђањем
-@msg	zone must be a string	зоне мора бити низ знакова
-@msg	zone must be tab, center, left, right, top or bottom	зоне мора бити таб, центер, лефт, ригхт, топ или боттом
+@msg	zone must be a string	zone мора бити низ знакова
+@msg	zone must be tab, center, left, right, top or bottom	zone мора бити tab, center, left, right, top или bottom
 	Zoom to Selection	Зумирај на избор
 	Zoom with Mouse Wheel	Зумирај точкићем миша
 @msg	{_1} failed: {e}	{_1} није успело: {e}
 @msg	{_1} files	{_1} датотеке
-@msg	{_1} files are written by file.saveAsTemplate	{_1} датотеке записује филе.савеастемплате
-@msg	{_1} files can be opened but not written (see document.formats)	{_1} датотеке могу се отворити, али не и записати (види доцумент.форматс)
+@msg	{_1} files are written by file.saveAsTemplate	{_1} датотеке записује file.saveAsTemplate
+@msg	{_1} files can be opened but not written (see document.formats)	{_1} датотеке могу се отворити, али не и записати (види document.formats)
 @msg	{_1} font families available	Доступно породица фонтова: {_1}
 @msg	{_1} has no {_2} style	{_1} нема стил {_2}
 @msg	{_1} is a live effect (Effect › Plug-ins)	{_1} је живи ефекат (Ефекат › Додаци)
@@ -4511,15 +4511,15 @@ swatch	Yellow Green	Жуто-зелена
 	{count} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	Број изостављених неименованих објеката: {count}; именујте их или укључите Неименовани објекти у менију панела.
 @msg	{C}: no effect at index {from}	{C}: нема ефекта на индексу {from}
 @msg	{depth}-bit PSD files in this colour mode can't be read	{depth}-битне PSD датотеке у овом начину боја не могу се прочитати
-	{effect} is already applied	{effect} је већ примијењен
+	{effect} is already applied	{effect} је већ примењен
 	{file}, line {line}	{file}, ред {line}
 	{folders} folder(s) and {files} file(s) searched	Претражено фасцикли: {folders}, датотека: {files}
 	{format} Options	Опције за {format}
 @msg	{id} opens another app: only the person at the keyboard can run it	{id} отвара другу апликацију: може је покренути само особа за тастатуром
 @msg	{key} must be [x, y] with finite coordinates	{key} мора бити [x, y] с коначним координатама
 @msg	{key} must be a finite coordinate	{key} мора бити коначна координата
-@msg	{key} must be an array of non-negative integer object ids	{key} мора бити низ ненегативних цјелобројних ID-ова објеката
-@msg	{key} must be Unix seconds (an integer) or null	{key} мора бити Unix секунде (цео број) или нулл
+@msg	{key} must be an array of non-negative integer object ids	{key} мора бити низ ненегативних целобројних ID-ова објеката
+@msg	{key} must be Unix seconds (an integer) or null	{key} мора бити Unix секунде (цео број) или null
 	{kind} Gradient	{kind} градијент
 	{kind} Style Options…	Опције {kind} стила…
 	{kind}, {model}	{kind}, {model}
@@ -4546,16 +4546,16 @@ swatch	Yellow Green	Жуто-зелена
 @plural	{n} object highlighted|{n} objects highlighted	Истакнут {n} објекат|Истакнута {n} објекта|Истакнуто {n} објеката
 	{n} objects selected	Изабрано објеката: {n}
 @plural	{n} Object|{n} Objects	{n} објекат|{n} објекта|{n} објеката
-@plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} дио датотеке није прочитан|{n} дијела датотеке нису прочитана|{n} делова датотеке није прочитано
+@plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} дио датотеке није прочитан|{n} дела датотеке нису прочитана|{n} делова датотеке није прочитано
 @plural	{n} PR|{n} PRs	{n} PR|{n} PR-а|{n} PR-ова
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} пречица је додијељена више пута|{n} пречице су додијељене више пута|{n} пречица је додијељено више пута
-@plural	{n} star|{n} stars	{n} звјездица|{n} звјездице|{n} звјездица
+@plural	{n} star|{n} stars	{n} звездица|{n} звездице|{n} звездица
 @plural	{n} stroke|{n} strokes	{n} потез|{n} потеза|{n} потеза
 	{pages} in all, {count} per copy	Укупно {pages}, {count} по копији
 	{page} of {count}	{page} од {count}
 @msg	{path} can't be found: relink it first	{path} није могуће пронаћи: прво га поново повежите
 @msg	{path} is not a folder	{path} није фолдер
-@msg	{path}: no file system here (pass dataBase64 to open; omit the path to get dataBase64)	{path}: овдје нема датотечног система (прослиједите датабасе64 за отварање; изоставите путању да добијете датабасе64)
+@msg	{path}: no file system here (pass dataBase64 to open; omit the path to get dataBase64)	{path}: овде нема датотечног система (проследите dataBase64 за отварање; изоставите путању да добијете dataBase64)
 @msg	{path}: not a file	{path}: није датотека
 @msg	{path}: {e}	{path}: {e}
 	{people} contributors · {commits} commits	Сарадника: {people} · цоммитова: {commits}
