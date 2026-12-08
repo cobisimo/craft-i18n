@@ -7,8 +7,8 @@
 #   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
-# Clean room: every entry was written from the plain meaning of the English text in ordinary
-# computing vocabulary. No other product's localisation, string table or translated UI was
+# Clean room: transliterated from locales/sr/pdfcraft.tsv
+# No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
 	About {app}	O programu {app}
@@ -693,7 +693,7 @@
 #	Change Title	
 #	Change {key}	
 #	Change {what}	
-	Changes allowed	Dozvoljene promjene
+	Changes allowed	Dozvoljene promene
 #	Changes here apply to all {n} selected comments	
 #	Changing the document	
 #	Character encoding	
@@ -1266,7 +1266,7 @@ key	Ctrl	Ctrl
 #	Drag the corners onto the document's edges, then choose Enhance page.	
 #	Drag the selection to move it. Esc clears the selection.	
 #	Drag to draw the area where the signature should appear.	
-	Drag to move	Prevucite za pomjeranje
+	Drag to move	Prevucite za pomeranje
 #	Drag to move; double-click to put it back	
 #	Drag to orbit. Right or middle drag pans. Scroll zooms. Click the model to measure.	
 #	Drag to reorder	
@@ -2169,7 +2169,7 @@ calendar date	May	maj
 #	Move tag earlier	
 #	Move tag later	
 #	Move the format bar	
-	Move to group	Premjesti u grupu
+	Move to group	Premesti u grupu
 	Move to new window	Premesti u novi prozor
 #	Move to window	
 #	Move unit down	
@@ -2498,7 +2498,7 @@ scroll speed	Normal	Normalno
 	Outline view	Strukturni prikaz
 #	Output appears here.	
 #	Output folder	
-	Output intent profile:	Profil izlazne namjene:
+	Output intent profile:	Profil izlazne namene:
 #	Output intent: {list}	
 #	Output intents with profiles don't all share one profile	
 #	Output preview	

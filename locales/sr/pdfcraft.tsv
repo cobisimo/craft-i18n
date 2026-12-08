@@ -693,7 +693,7 @@
 #	Change Title	
 #	Change {key}	
 #	Change {what}	
-	Changes allowed	Дозвољене промјене
+	Changes allowed	Дозвољене промене
 #	Changes here apply to all {n} selected comments	
 #	Changing the document	
 #	Character encoding	
@@ -1266,7 +1266,7 @@ key	Ctrl	Ctrl
 #	Drag the corners onto the document's edges, then choose Enhance page.	
 #	Drag the selection to move it. Esc clears the selection.	
 #	Drag to draw the area where the signature should appear.	
-	Drag to move	Превуците за помјерање
+	Drag to move	Превуците за померање
 #	Drag to move; double-click to put it back	
 #	Drag to orbit. Right or middle drag pans. Scroll zooms. Click the model to measure.	
 #	Drag to reorder	
@@ -2169,7 +2169,7 @@ calendar date	May	мај
 #	Move tag earlier	
 #	Move tag later	
 #	Move the format bar	
-	Move to group	Премјести у групу
+	Move to group	Премести у групу
 	Move to new window	Премести у нови прозор
 #	Move to window	
 #	Move unit down	
@@ -2498,7 +2498,7 @@ scroll speed	Normal	Нормално
 	Outline view	Структурни приказ
 #	Output appears here.	
 #	Output folder	
-	Output intent profile:	Профил излазне намјене:
+	Output intent profile:	Профил излазне намене:
 #	Output intent: {list}	
 #	Output intents with profiles don't all share one profile	
 #	Output preview	

@@ -146,13 +146,13 @@
 	50-300mm Zoom	50-300 mm зум
 	59.94 fps Drop-Frame	59,94 fps с прескакањем сличица
 	59.94 fps Non Drop-Frame	59,94 fps без прескакања сличица
-	A boxed label with a round pointer; move the label and the pointer follows.	Уоквирена ознака с округлим показивачем; помјерите ознаку и показивач је слиједи.
+	A boxed label with a round pointer; move the label and the pointer follows.	Уоквирена ознака с округлим показивачем; померите ознаку и показивач је следи.
 	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	Нелинеарни видео уређивач у чистом Русту, написан од нуле. Дио породице ArtCraft.
-	A cut sequence with transitions, effects and music	Монтирана секвенца с пријелазима, ефектима и музиком
+	A cut sequence with transitions, effects and music	Монтирана секвенца с прелазима, ефектима и музиком
 	A file dialog is already open	Дијалог за датотеке је већ отворен
-	A news-style line that crawls in from the right and leaves at the left.	Линија у стилу вијести која улази здесна и излази лево.
+	A news-style line that crawls in from the right and leaves at the left.	Линија у стилу вести која улази здесна и излази лево.
 	A rounded tag that fits its text, with a status dot.	Заобљена ознака која се прилагођава тексту, с тачком статуса.
-	A title on a rounded card with a soft shadow.	Наслов на заобљеној картици с меком сјеном.
+	A title on a rounded card with a soft shadow.	Наслов на заобљеној картици с меком сеном.
 	AAC Audio	AAC звук
 	AAC Audio 48 kHz 320 kbps	AAC звук 48 kHz 320 кбпс
 	AAF Export Settings	Поставке извоза AAF
@@ -197,7 +197,7 @@
 	Added to the export queue	Додано у ред извоза
 	Additional Scale	Додатна скала
 	Additive Dissolve	Адитивно претапање
-	Additive Dissolve (Legacy)	Адитивно претапање (наслијеђено)
+	Additive Dissolve (Legacy)	Адитивно претапање (наслеђено)
 	Adjust Gain by:	Подеси појачање за:
 	Adjustment Layer…	Слој подешавања…
 	After {name}	Након {name}
@@ -229,9 +229,9 @@
 	Alpha Blurriness	Замућеност алфе
 	Alpha Channel	Алфа канал
 	Alpha Glow	Алфа сјај
-	Always Deinterlace	Увијек уклони преплитање
-	Always import embedded CEA-708 closed captions with wide aspect.	Увијек увози уграђене CEA-708 титлове са широким омјером.
-	Always override audio tags	Увијек замени аудио ознаке
+	Always Deinterlace	Увек уклони преплитање
+	Always import embedded CEA-708 closed captions with wide aspect.	Увек увози уграђене CEA-708 титлове са широким односом.
+	Always override audio tags	Увек замени аудио ознаке
 	Ambience Intensity	Интензитет амбијента
 	Ambience Light Color	Боја амбијенталног светла
 	Amount of Noise	Количина шума
@@ -252,7 +252,7 @@
 	Anchor Point	Сидрена тачка
 	Anchor to In Point	Усидри на улазну тачку
 	Anchor to Out Point	Усидри на излазну тачку
-	Animate zoom, scrolling and menus	Анимирај зумирање, помјерање и меније
+	Animate zoom, scrolling and menus	Анимирај зумирање, померање и меније
 	Animated GIF	Анимирани GIF
 	Animated GIF 640×360	Анимирани GIF 640×360
 	Anti-aliasing Quality	Квалитет заглађивања ивица
@@ -282,12 +282,12 @@
 	APV	APV
 	APV 422-10	APV 422-10
 	APV 422-12	APV 422-12
-	Are you sure you want to discard your changes to '{file}'?	Јесте ли сигурни да желите одбацити промјене у '{file}'?
+	Are you sure you want to discard your changes to '{file}'?	Јесте ли сигурни да желите одбацити промене у '{file}'?
 	ASC CDL	ASC CDL
-	Aspect	Омјер
+	Aspect	Однос
 	Assembly	Склапање
-	Assign an audio type to the selection:	Додијелите врсту звука избору:
-	Assign {key} to {command}	Додијели {key} наредби {command}
+	Assign an audio type to the selection:	Доделите врсту звука избору:
+	Assign {key} to {command}	Додели {key} наредби {command}
 	Asymmetry	Асиметрија
 	At playback end, return to beginning when restarting playback	На крају репродукције, врати на почетак при поновном покретању
 	At Startup	При покретању
@@ -298,7 +298,7 @@
 	Attempt to force hardware to document sample rate	Покушај присилити хардвер на брзину узорковања документа
 	Audio analysis:	Анализа звука:
 	Audio Attributes	Аудио атрибути
-	Audio Bitrate	Аудио брзина пријеноса
+	Audio Bitrate	Аудио брзина преноса
 	Audio Channels…	Аудио канали…
 	Audio Clip Mixer	Миксер аудио клипова
 	Audio Codec	Аудио кодек
@@ -366,7 +366,7 @@
 	Automatically delete cache files older than	Аутоматски бриши кеш датотеке старије од
 	Automatically delete oldest cache files when cache exceeds	Аутоматски бриши најстарије кеш датотеке кад кеш премаши
 	Automatically Hide Dependent Clips	Аутоматски сакриј зависне клипове
-	Automatically refresh growing files	Аутоматски освјежавај датотеке које расту
+	Automatically refresh growing files	Аутоматски освежавај датотеке које расту
 	Automatically resume playback for growing files in Source Monitor	Аутоматски настави репродукцију датотека које расту у изворном монитору
 	Automatically Save Every	Аутоматски сачувај сваких
 	Automatically save projects	Аутоматски чувај пројекте
@@ -374,7 +374,7 @@
 	Automation Keyframe Optimization	Оптимизација кључних сличица аутоматизације
 	AV1	AV1
 	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1 захтева хардверски енкодер; на овом рачунару није пронађен ниједан, а FilmCraft још нема софтверски AV1 енкодер.
-	Average Data Rate	Просјечна брзина података
+	Average Data Rate	Просечна брзина података
 	Avid DNxHR	Авид DNxHR
 	Avid DNxHR HQ	Авид DNxHR HQ
 	Avid DNxHR LB	Авид DNxHR LB
@@ -416,7 +416,7 @@
 	Bin: {name}	Корпа: {name}
 	Binauralizer - Ambisonics	Бинаурализатор - Амбисоницс
 	Bins	Корпе
-	Bitrate Encoding	Кодирање брзине пријеноса
+	Bitrate Encoding	Кодирање брзине преноса
 	Bits per Sample:	Бита по узорку:
 	Black and white with crushed blacks and strong contrast	Црно-бело са згњеченим црним тоновима и јаким контрастом
 	Black Input Level	Улазни ниво црне
@@ -460,10 +460,10 @@
 	Branching	Гранање
 	Breakout to Mono	Раздвоји у моно
 	Breakout to mono	Раздвоји у моно
-	Bright	Свијетло
-	Bright Air	Свијетли зрак
-	Bright Studio	Свијетли студио
-	Brightens inside a feathered circular mask	Посвјетљује унутар омекшане кружне маске
+	Bright	Светло
+	Bright Air	Светли зрак
+	Bright Studio	Светли студио
+	Brightens inside a feathered circular mask	Посветљује унутар омекшане кружне маске
 	Brightness & Contrast	Светлина и контраст
 	British Stack	Британски распоред
 	Broadcast	Емитовање
@@ -472,7 +472,7 @@
 	Brush Opacity	Непрозирност четкице
 	Brush Position	Положај четкице
 	Brush Spacing (secs)	Размак четкице (сек.)
-	Bubbles	Мјехурићи
+	Bubbles	Мехурићи
 	Bulge Smoother	Заглађивач испупчења
 	Bump Height	Висина избочине
 	Burn Alpha	Пржи алфу
@@ -525,7 +525,7 @@
 	Center Point (Latitude)	Средишња тачка (географска ширина)
 	Center Point (Longitude)	Средишња тачка (географска дужина)
 	Center Right	Средина десно
-	Center Split	Подјела по средини
+	Center Split	Подела по средини
 	Center Vertically	Центрирај вертикално
 	Centred credits that roll up from below the frame and leave at the top.	Центриране заслуге које се крећу одоздо из кадра и излазе на врху.
 	Cents	Центи
@@ -533,7 +533,7 @@
 	Ch. {n}	Кан. {n}
 	Change Mask	Промени маску
 	Change to Color	Промени у боју
-	Changes are copied in the background a moment after each edit. If FilmCraft quits unexpectedly, they are offered the next time it starts.	Промјене се копирају у позадини тренутак након сваке измјене. Ако се FilmCraft неочекивано затвори, нуде се при следећем покретању.
+	Changes are copied in the background a moment after each edit. If FilmCraft quits unexpectedly, they are offered the next time it starts.	Промене се копирају у позадини тренутак након сваке измене. Ако се FilmCraft неочекивано затвори, нуде се при следећем покретању.
 	Channel Blur	Замућење канала
 	Channel Format:	Формат канала:
 	Channel Mix	Микс канала
@@ -571,7 +571,7 @@
 	Clear Selected Marker	Очисти изабрани маркер
 	Clear Transition	Очисти прелаз
 	Cleared {n} shortcut(s) of {command}	Очишћено пречица наредбе {command}: {n}
-	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	Кликните ћелију Пречица наредбе и притисните типке да је додијелите; + додаје још једну пречицу.
+	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	Кликните ћелију Пречица наредбе и притисните типке да је доделите; + додаје још једну пречицу.
 	Click a key on the keyboard to see its shortcuts	Кликните типку на тастатури да видите њене пречице
 	Click in the Program monitor to place mask points (drag for curves); click the first point or press Enter to close	Кликните у програмски монитор да поставите тачке маске (превуците за криве); кликните прву тачку или притисните Ентер за затварање
 	Click to select all clips to the left in all tracks. Shift-click for a single track.	Кликните да одаберете све клипове лево на свим тракама. Схифт-клик за једну траку.
@@ -599,10 +599,10 @@
 	Clip Volume	Јачина клипа
 	Clip {n}	Клип {n}
 	Clip: {name}	Клип: {name}
-	Clipping	Одсијецање
+	Clipping	Одсецање
 	Clips	Клипови
 	Clock Wipe	Сатни брисач
-	Clock Wipe (Legacy)	Сатни брисач (наслијеђено)
+	Clock Wipe (Legacy)	Сатни брисач (наслеђено)
 	Clockwise	У смеру казаљке на сату
 	Close All Other Projects	Затвори све остале пројекте
 	Close All Projects	Затвори све пројекте
@@ -641,7 +641,7 @@
 	Color/Black	Боја/црна
 	Color/Gray	Боја/сива
 	Colour Space	Простор боја
-	Column order	Редослијед колона
+	Column order	Редослед колона
 	Comments:	Коментари:
 	Comparison View	Приказ поређења
 	Complexity	Сложеност
@@ -653,11 +653,11 @@
 	Composite Using	Композитирај помоћу
 	Composite Video	Композитни видео
 	Compound Blur	Сложено замућење
-	Compression Before Clipping	Компресија пре одсијецања
+	Compression Before Clipping	Компресија пре одсецања
 	Compression Level	Ниво компресије
 	Compressor	Компресор
 	Configure…	Подеси…
-	Conflict: {key} is assigned to {commands} ({ctx})	Конфликт: {key} је додијељена наредбама {commands} ({ctx})
+	Conflict: {key} is assigned to {commands} ({ctx})	Конфликт: {key} је додељена наредбама {commands} ({ctx})
 	Consolidate and Transcode	Обједини и транскодирај
 	Consolidate Duplicates	Обједини дупликате
 	Constant Gain	Константно појачање
@@ -671,7 +671,7 @@
 	Cool Blue	Хладна плава
 	Cool, desaturated and punchy	Хладно, смањеног засићења и снажно
 	Copy and Create Proxies	Копирај и креирај проксије
-	Copy Paste Includes Sequence Markers	Копирање и лијепљење укључује маркере секвенце
+	Copy Paste Includes Sequence Markers	Копирање и лепљење укључује маркере секвенце
 	Core Width	Ширина језгра
 	Corner Pin	Прибадаче углова
 	Corner Radius	Полупречник угла
@@ -679,7 +679,7 @@
 	Countdown Sound Cues	Звучни знакови одбројавања
 	Counter-clockwise	Супротно од казаљке на сату
 	Crash Recovery	Опоравак након пада
-	Crawl Left	Пузање улијево
+	Crawl Left	Пузање улево
 	Crawl Right	Пузање удесно
 	Create 4-point polygon mask	Креирај маску многоугла с 4 тачке
 	Create a bin of subclips from each detected cut point	Креирај корпу подклипова из сваке откривене тачке реза
@@ -706,10 +706,10 @@
 	Crop Less <-> Smooth More	Мање изрезивања <-> више заглађивања
 	Cross Displacement	Унакрсни померај
 	Cross Dissolve	Унакрсно претапање
-	Cross Dissolve (Legacy)	Унакрсно претапање (наслијеђено)
+	Cross Dissolve (Legacy)	Унакрсно претапање (наслеђено)
 	Cross Processed	Унакрсно обрађено
 	Cross Zoom	Унакрсно зумирање
-	Cross Zoom (Legacy)	Унакрсно зумирање (наслијеђено)
+	Cross Zoom (Legacy)	Унакрсно зумирање (наслеђено)
 	Crossfade	Унакрсно утишавање
 	Crossovers	Скретнице
 	Crystals	Кристали
@@ -732,7 +732,7 @@
 	Cut to Camera 8	Пребаци на камеру 8
 	Cut to Camera 9	Пребаци на камеру 9
 	Cutoff	Гранична фреквенција
-	Cyan-teal shadows and warm highlights with a little more contrast	Цијан-тиркизне сјене и топли свијетли тонови с мало више контраста
+	Cyan-teal shadows and warm highlights with a little more contrast	Цијан-тиркизне сене и топли светли тонови с мало више контраста
 	Cycle (in Revolutions)	Циклус (у обртајима)
 	Cycle Evolution	Циклична еволуција
 	D1/DV NTSC (0.9091)	Д1/DV NTSC (0,9091)
@@ -742,7 +742,7 @@
 	Damping LF	Пригушење NF
 	Darkens outside a feathered oval mask	Затамњује изван омекшане овалне маске
 	Darkest	Најтамније
-	Date Modified	Датум измјене
+	Date Modified	Датум измене
 	Day for night: darker, cooler and less saturated	Дан за ноћ: тамније, хладније и мање засићено
 	days	дана
 	Decay	Опадање
@@ -820,18 +820,18 @@
 	Dialogue	Дијалог
 	Dimmed	Затамњено
 	Dip to Black	Утапање у црно
-	Dip to Black (Legacy)	Утапање у црно (наслијеђено)
+	Dip to Black (Legacy)	Утапање у црно (наслеђено)
 	Dip to Color	Утапање у боју
 	Dip to White	Утапање у бело
-	Dip to White (Legacy)	Утапање у бело (наслијеђено)
+	Dip to White (Legacy)	Утапање у бело (наслеђено)
 	Directional	Усмерено
 	Directional Blur	Усмерено замућење
-	Directional Blur (Legacy)	Усмерено замућење (наслијеђено)
+	Directional Blur (Legacy)	Усмерено замућење (наслеђено)
 	DirectX 12 only	Само DirectX 12
 	Disable video output when in the background	Онемогући видео излаз кад је у позадини
 	Disabled clips	Онемогућени клипови
 	Discard take	Одбаци снимак
-	Discard Unsaved Changes	Одбаци несачуване промјене
+	Discard Unsaved Changes	Одбаци несачуване промене
 	Disk space: original {original} · resulting {result} ({n} files)	Простор на диску: оригинално {original} · резултат {result} ({n} датотека)
 	Disk space: —	Простор на диску: —
 	Disperse	Распрши
@@ -853,23 +853,23 @@
 	Does Not Contain	Не садржи
 	Don't label speakers	Не означавај говорнике
 	Dot Color	Боја тачке
-	Double-click a sequence in the Project panel to open it here.	Двоструки клик на секвенцу у панелу Пројекат да је отворите овдје.
+	Double-click a sequence in the Project panel to open it here.	Двоструки клик на секвенцу у панелу Пројекат да је отворите овде.
 	Download Speech Model	Преузми модел говора
 	DPX	DPX
 	DPX Sequence	DPX секвенца
 	Draft decoding at reduced playback resolution (H.264: faster, some frames less filtered)	Пробно декодирање при смањеној резолуцији репродукције (Х.264: брже, неке сличице мање филтриране)
-	Drag a clip to slide it between its neighbours.	Превуците клип да га клижете између сусједних.
-	Drag a clip to slip its source in/out without moving it.	Превуците клип да помјерите његов изворни улаз/излаз без помјерања клипа.
+	Drag a clip to slide it between its neighbours.	Превуците клип да га клижете између суседних.
+	Drag a clip to slip its source in/out without moving it.	Превуците клип да померите његов изворни улаз/излаз без померања клипа.
 	Drag an edge to change the clip's speed so it fills the new duration.	Превуците ивицу да промените брзину клипа тако да испуни ново трајање.
-	Drag an edit point to ripple trim; later clips move to keep the gap closed.	Превуците тачку реза за риппле скраћивање; каснији клипови се помјерају да празнина остане затворена.
-	Drag an edit point to roll it: the out of one clip and the in of the next move together.	Превуците тачку реза за ролл: излаз једног клипа и улаз следећег помјерају се заједно.
+	Drag an edit point to ripple trim; later clips move to keep the gap closed.	Превуците тачку реза за риппле скраћивање; каснији клипови се померају да празнина остане затворена.
+	Drag an edit point to roll it: the out of one clip and the in of the next move together.	Превуците тачку реза за ролл: излаз једног клипа и улаз следећег померају се заједно.
 	Drag inward to round the corners	Превуците према унутра да заоблите углове
 	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	Превуците ивицу музичког клипа да га ремиксујете на ново трајање на музички одговарајућим тактовима.
-	Drag to scroll the timeline.	Превуците за помјерање временске линије.
-	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	Превлачење: помјери · Алт-клик: глатко/угао · Цмд-клик: избриши
-	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	Превлачење: помјери · Алт-клик: глатко/угао · Цтрл-клик: избриши
+	Drag to scroll the timeline.	Превуците за померање временске линије.
+	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	Превлачење: помери · Алт-клик: глатко/угао · Цмд-клик: избриши
+	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	Превлачење: помери · Алт-клик: глатко/угао · Цтрл-клик: избриши
 	Drive	Диск
-	Drop media here to create sequence.	Испустите медије овдје да креирате секвенцу.
+	Drop media here to create sequence.	Испустите медије овде да креирате секвенцу.
 	Dry	Сухо
 	Dry Out	Сухи излаз
 	Dry Up a Roomy Voice	Осуши глас из простране собе
@@ -953,7 +953,7 @@
 	Essential Graphics	Основна графика
 	Essential Sound	Основни звук
 	EssentialSound	Основни звук
-	Estimated file size: {size}	Процијењена величина датотеке: {size}
+	Estimated file size: {size}	Процењена величина датотеке: {size}
 	Events	Догађаји
 	Evolution	Еволуција
 	Evolution Options	Опције еволуције
@@ -961,7 +961,7 @@
 	Exciter Amount	Количина побуђивача
 	Exciter Mode	Начин побуђивача
 	Exclude Unused Clips	Искључи некориштене клипове
-	Existing XMP files written by other applications are left unchanged.	Постојеће XMP датотеке које су записале друге апликације остају непромијењене.
+	Existing XMP files written by other applications are left unchanged.	Постојеће XMP датотеке које су записале друге апликације остају непромењене.
 	Exit Trim Mode	Изађи из начина скраћивања
 	Expand All Tracks	Прошири све траке
 	Expander	Експандер
@@ -986,7 +986,7 @@
 	Extend Previous Edit To Playhead	Продужи претходни рез до главе за репродукцију
 	Extend Selected Edit to Playhead	Продужи изабрани рез до главе за репродукцију
 	Extend Selection Down	Прошири избор надоље
-	Extend Selection Left	Прошири избор улијево
+	Extend Selection Left	Прошири избор улево
 	Extend Selection Right	Прошири избор удесно
 	Extend Selection Up	Прошири избор нагоре
 	Extended Dynamic Range Monitoring	Праћење проширеног динамичког распона
@@ -998,8 +998,8 @@
 	Face Detection (protect skin tones)	Откривање лица (заштита тонова коже)
 	Fade In	Постепено појављивање
 	Fade Out	Постепено нестајање
-	Faded Matte	Изблиједјела подлога
-	Faded Print	Изблиједјела копија
+	Faded Matte	Избледела подлога
+	Faded Print	Избледела копија
 	Fades	Утишавања
 	Failed: {e}	Није успело: {e}
 	Falloff	Опадање
@@ -1019,7 +1019,7 @@
 	FFT Filter	FFT филтер
 	Field Options	Опције полуслика
 	Field Options…	Опције полуслика…
-	Field Order	Редослијед полуслика
+	Field Order	Редослед полуслика
 	File Extension	Екстензија датотеке
 	File Name & Location	Назив и локација датотеке
 	File Name:	Назив датотеке:
@@ -1035,10 +1035,10 @@
 	Fill the slots above first	Прво попуните места изнад
 	Fill Type	Врста испуне
 	Film Dissolve	Филмско претапање
-	Film Dissolve (Legacy)	Филмско претапање (наслијеђено)
+	Film Dissolve (Legacy)	Филмско претапање (наслеђено)
 	Film Emulation	Емулација филма
 	Film Roll	Филмска ролна
-	FilmCraft always composites in linear light	FilmCraft увијек композитира у линеарном свјетлу
+	FilmCraft always composites in linear light	FilmCraft увек композитира у линеарном светлу
 	FilmCraft Graphics Template	Графички предложак Филмцрафта
 	FilmCraft Help…	Помоћ за FilmCraft…
 	FilmCraft hit an error	FilmCraft је наишао на грешку
@@ -1046,8 +1046,8 @@
 	FilmCraft on getartcraft.com	FilmCraft на гетартцрафт.com
 	FilmCraft on GitHub	FilmCraft на Гитхубу
 	FilmCraft Project	FilmCraft пројекат
-	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	FilmCraft се неочекивано затворио док је „{name}” имао несачуване промјене.
-	FilmCraft was closed while “{name}” had unsaved changes.	FilmCraft је затворен док је „{name}” имао несачуване промјене.
+	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	FilmCraft се неочекивано затворио док је „{name}” имао несачуване промене.
+	FilmCraft was closed while “{name}” had unsaved changes.	FilmCraft је затворен док је „{name}” имао несачуване промене.
 	Filter and EQ	Филтер и EQ
 	Filter Frequency	Фреквенција филтера
 	Filter Resonance	Резонанција филтера
@@ -1113,11 +1113,11 @@
 	From Bin	Из корпе
 	From East	С истока
 	From file…	Из датотеке…
-	From North	Са сјевера
+	From North	Са севера
 	From Source Monitor	Из изворног монитора
 	From Source Monitor, Match Frame	Из изворног монитора, усклади сличицу
 	From South	С југа
-	From the Left	Слијева
+	From the Left	Слева
 	From the Right	Здесна
 	From West	Са запада
 	Front + LFE	Предњи + LFE
@@ -1131,7 +1131,7 @@
 	Gang to Program	Повежи с програмом
 	Gap Color	Боја празнине
 	Gaps	Празнине
-	Gaussian Blur (Legacy)	Гауссово замућење (наслијеђено)
+	Gaussian Blur (Legacy)	Гауссово замућење (наслеђено)
 	Gaussian Blur from 0 to 60 over the last second	Гауссово замућење од 0 до 60 током посљедње секунде
 	Gaussian Blur from 60 to 0 over the first second	Гауссово замућење од 60 до 0 током прве секунде
 	GB	GB
@@ -1173,7 +1173,7 @@
 	Go to Selected Clip Start	Иди на почетак изабраног клипа
 	Go to Sequence End	Иди на крај секвенце
 	Go to Sequence Start	Иди на почетак секвенце
-	Go to Split	Иди на подјелу
+	Go to Split	Иди на поделу
 	Golden Dusk	Златни сумрак
 	Golden Hour	Златни сат
 	GPU acceleration is unavailable; preview renders on the CPU	GPU убрзање није доступно; преглед се исцртава на CPU
@@ -1186,7 +1186,7 @@
 	Gradient Shape	Облик градијента
 	Gradient Start	Почетак градијента
 	Gradient Wipe	Градијентни брисач
-	Gradient Wipe (Legacy)	Градијентни брисач (наслијеђено)
+	Gradient Wipe (Legacy)	Градијентни брисач (наслеђено)
 	Graphic Equalizer (10 Bands)	Графички еквилајзер (10 опсега)
 	Graphic Equalizer (20 Bands)	Графички еквилајзер (20 опсега)
 	Graphic Equalizer (30 Bands)	Графички еквилајзер (30 опсега)
@@ -1218,12 +1218,12 @@
 	H.264 9:16 portrait for short-form social video, scaled to fill, 12 Mbps	Х.264 9:16 усправно за кратке видео снимке на друштвеним мрежама, скалирано да испуни, 12 Мбпс
 	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	Х.264 у величини и брзини сличица секвенце; 0,05 бита по пикселу
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	Х.264 у величини и брзини сличица секвенце; 0,1 бита по пикселу
-	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	Х.264 у величини и брзини сличица секвенце; брзина пријеноса се прилагођава величини кадра (0,2 бита по пикселу)
+	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	Х.264 у величини и брзини сличица секвенце; брзина преноса се прилагођава величини кадра (0,2 бита по пикселу)
 	H.265 (HEVC)	Х.265 (HEVC)
-	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	Х.265 (HEVC) захтева хардверски енкодер (NVENC на NVIDIA GPU-овима, VideoToolbox на macOS-у); на овом рачунару није пронађен ниједан, а FilmCraft још нема софтверски Х.265 енкодер. Умјесто тога изаберите Х.264 или Прорес.
+	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	Х.265 (HEVC) захтева хардверски енкодер (NVENC на NVIDIA GPU-овима, VideoToolbox на macOS-у); на овом рачунару није пронађен ниједан, а FilmCraft још нема софтверски Х.265 енкодер. Уместо тога изаберите Х.264 или Прорес.
 	Half Saturation	Пола засићења
 	Handle Frames:	Резервне сличице:
-	Hard Clip	Тврдо одсијецање
+	Hard Clip	Тврдо одсецање
 	Hard Limiter	Тврди лимитер
 	Hard Mono	Тврди моно
 	Hard Sun	Јако сунце
@@ -1244,7 +1244,7 @@
 	Hide All Caption Tracks	Сакриј све траке титлова
 	Hide Back Face	Сакриј стражње лице
 	Hide FilmCraft	Сакриј FilmCraft
-	High contrast with held highlights and deep shadows	Висок контраст са задржаним свијетлим тоновима и дубоким сјенама
+	High contrast with held highlights and deep shadows	Висок контраст са задржаним светлим тоновима и дубоким сенама
 	High Cutoff	Висока гранична фреквенција
 	High Frequency Cut	Рез високих фреквенција
 	High Frequency Damping	Пригушење високих фреквенција
@@ -1254,14 +1254,14 @@
 	High Shelf	Висока полица
 	High Shelf Gain	Појачање високе полице
 	High Tone	Високи тон
-	Highlight Blue Balance	Баланс плаве у свијетлим тоновима
-	Highlight Brightness	Светлина свијетлих тонова
-	Highlight Green Balance	Баланс зелене у свијетлим тоновима
-	Highlight Red Balance	Баланс црвене у свијетлим тоновима
-	Highlight Rolloff	Опадање свијетлих тонова
-	Highlight Threshold	Праг свијетлих тонова
-	Highlight Tint	Прелив свијетлих тонова
-	Highlights Lightness	Свјетлоћа свијетлих тонова
+	Highlight Blue Balance	Баланс плаве у светлим тоновима
+	Highlight Brightness	Светлина светлих тонова
+	Highlight Green Balance	Баланс зелене у светлим тоновима
+	Highlight Red Balance	Баланс црвене у светлим тоновима
+	Highlight Rolloff	Опадање светлих тонова
+	Highlight Threshold	Праг светлих тонова
+	Highlight Tint	Прелив светлих тонова
+	Highlights Lightness	Светлоћа светлих тонова
 	Highpass	Високопропусни
 	Hindi digits	Хинди цифре
 	HLS Vectorscope + Histogram	HLS векторскоп + хистограм
@@ -1341,7 +1341,7 @@
 	Input Boost	Појачање улаза
 	Input LUT	Улазни LUT
 	Insert (,)	Уметни (,)
-	Insert and overwrite sequences as nests or individual clips	Уметај и преписуј секвенце као угнијежђене или појединачне клипове
+	Insert and overwrite sequences as nests or individual clips	Уметај и преписуј секвенце као угнежђене или појединачне клипове
 	Insert Edit	Уметни рез
 	Insert Frame Hold Segment	Уметни сегмент задржавања сличице
 	Inset	Уметак
@@ -1376,7 +1376,7 @@
 	JPEG	JPEG
 	JPEG Sequence	JPEG секвенца
 	Kaleidoscope	Калеидоскоп
-	Keep a recovery copy of unsaved changes	Чувај копију за опоравак несачуваних промјена
+	Keep a recovery copy of unsaved changes	Чувај копију за опоравак несачуваних промена
 	Key	Кључ
 	Key Color	Боја кључа
 	Key Frame Distance	Удаљеност кључних сличица
@@ -1414,7 +1414,7 @@
 	Lift	Подизање
 	Lift (;)	Подигни (;)
 	Lift selected text	Подигни изабрани текст
-	Lift Shadows	Подигни сјене
+	Lift Shadows	Подигни сене
 	Lifted blacks, softer contrast, muted colour	Подигнуте црне, мекши контраст, пригушена боја
 	Ligatures	Лигатуре
 	Light 1	Светло 1
@@ -1434,11 +1434,11 @@
 	Limiter Release	Отпуштање лимитера
 	Limiter Threshold	Праг лимитера
 	Line Thickness	Дебљина линије
-	Linear keyframe thinning	Линеарно прорјеђивање кључних сличица
+	Linear keyframe thinning	Линеарно проређивање кључних сличица
 	Linear Ramp	Линеарна рампа
 	Linear to Log	Линеарно у лог
 	Linear Wipe	Линеарни брисач
-	Linear Wipe (Legacy)	Линеарни брисач (наслијеђено)
+	Linear Wipe (Legacy)	Линеарни брисач (наслеђено)
 	Link Channels	Повежи канале
 	Link Media	Повежи медије
 	Link Media…	Повежи медије…
@@ -1455,10 +1455,10 @@
 	Log to Linear	Лог у линеарно
 	Log to Log	Лог у лог
 	Logo Cutout	Изрез логотипа
-	Long Shadow	Дуга сјена
+	Long Shadow	Дуга сена
 	Look	Изглед
 	Look LUT	LUT изгледа
-	Look-Ahead Time	Време унапријед
+	Look-Ahead Time	Време унапред
 	Loop marked range	Понављај означени распон
 	Looping GIF, 640×360 at 15 fps	GIF у петљи, 640×360 при 15 fps
 	Loudness	Гласноћа
@@ -1496,7 +1496,7 @@
 	Luminance Threshold	Праг луминансе
 	LUT	LUT
 	Magnify	Увећај
-	Magnify (Legacy)	Увећај (наслијеђено)
+	Magnify (Legacy)	Увећај (наслеђено)
 	Main	Главно
 	Main (8-bit)	Маин (8-битно)
 	Main (8-bit; Main 10 for HDR sequences)	Маин (8-битно; Маин 10 за HDR секвенце)
@@ -1526,7 +1526,7 @@
 	Mark Out (Hover Scrub)	Означи излаз (преглед при преласку)
 	Mark Out (O)	Означи излаз (О)
 	Mark Selection	Означи избор
-	Mark Split	Означи подјелу
+	Mark Split	Означи поделу
 	Marker	Маркер
 	Markers	Маркери
 	Mask Only	Само маска
@@ -1541,9 +1541,9 @@
 	Match Playhead	Усклади главу за репродукцију
 	Match Source	Усклади с извором
 	Match Source ({seq_sr} Hz)	Усклади с извором ({seq_sr} Hz)
-	Match Source – Adaptive High Bitrate	Усклади с извором – прилагодљива висока брзина пријеноса
-	Match Source – Adaptive Low Bitrate	Усклади с извором – прилагодљива ниска брзина пријеноса
-	Match Source – Adaptive Medium Bitrate	Усклади с извором – прилагодљива средња брзина пријеноса
+	Match Source – Adaptive High Bitrate	Усклади с извором – прилагодљива висока брзина преноса
+	Match Source – Adaptive Low Bitrate	Усклади с извором – прилагодљива ниска брзина преноса
+	Match Source – Adaptive Medium Bitrate	Усклади с извором – прилагодљива средња брзина преноса
 	Match {n} of {total}	Подударање {n} од {total}
 	Match:	Подударање:
 	Matches	Подударања
@@ -1557,7 +1557,7 @@
 	Maximize or Restore Frame Under Cursor	Максимизирај или врати оквир испод курсора
 	Maximum Amplitude	Максимална амплитуда
 	Maximum Bit Depth	Максимална дубина бита
-	Maximum Bitrate	Максимална брзина пријеноса
+	Maximum Bitrate	Максимална брзина преноса
 	Maximum Block Size	Максимална величина блока
 	Maximum Blur	Максимално замућење
 	Maximum Project Versions	Максималан број верзија пројекта
@@ -1612,20 +1612,20 @@
 	Midtone Blue Balance	Баланс плаве у средњим тоновима
 	Midtone Green Balance	Баланс зелене у средњим тоновима
 	Midtone Red Balance	Баланс црвене у средњим тоновима
-	Midtones Lightness	Свјетлоћа средњих тонова
+	Midtones Lightness	Светлоћа средњих тонова
 	Milliseconds	Милисекунде
 	milliseconds	милисекунди
 	Minimize All Tracks	Минимизирај све траке
 	Minimum time	Минимално време
-	Minimum time interval thinning	Прорјеђивање по минималном временском интервалу
+	Minimum time interval thinning	Проређивање по минималном временском интервалу
 	Minor Radius	Мали полупречник
 	minute(s)	мин.
-	Mirror Alternate	Наизмјенично зрцаљење
+	Mirror Alternate	Наизменично зрцаљење
 	Missing font replacement	Замена недостајућег фонта
 	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Апацхе-2.0. Фонтови: Интер, Ното Сериф и Јетбраинс Моно (SIL OFL 1.1).
 	Miter join	Шиљасти спој
 	Mixdown video	Видео микса
-	Mixed Crystals	Мјешовити кристали
+	Mixed Crystals	Мешовити кристали
 	Mixer	Миксер
 	Modern High Gain	Модерно високо појачање
 	Modifier held / selected	Модификатор држан / изабран
@@ -1643,7 +1643,7 @@
 	More presets…	Више предложака…
 	More transport controls	Више контрола репродукције
 	Morph Cut	Морпх рез
-	Mosaic (Legacy)	Мозаик (наслијеђено)
+	Mosaic (Legacy)	Мозаик (наслеђено)
 	Mosaic In	Мозаик на улазу
 	Motion Camera	Камера у покрету
 	Motion Graphics Template…	Предложак анимиране графике…
@@ -1653,7 +1653,7 @@
 	Move All Audio Targets Up	Помери све аудио циљеве горе
 	Move All Video Targets Down	Помери све видео циљеве доље
 	Move All Video Targets Up	Помери све видео циљеве горе
-	Move clips to the lowest track possible	Помјери клипове на најнижу могућу траку
+	Move clips to the lowest track possible	Помери клипове на најнижу могућу траку
 	Move Selection Down	Помери избор доље
 	Move Selection End	Помери избор на крај
 	Move Selection Home	Помери избор на почетак
@@ -1662,7 +1662,7 @@
 	Move Selection Page Up	Помери избор страницу горе
 	Move Selection Right	Помери избор десно
 	Move Selection Up	Помери избор горе
-	Move source clips to Processed Clips bin	Премјести изворне клипове у корпу Обрађени клипови
+	Move source clips to Processed Clips bin	Премести изворне клипове у корпу Обрађени клипови
 	Movie	Филм
 	Movie (audio and video)	Филм (звук и видео)
 	Movies, audio and stills from disk	Филмови, звук и фотографије с диска
@@ -1702,7 +1702,7 @@
 	My Templates	Моји предлошци
 	Name and role on a coloured slab that widens with the name.	Име и улога на обојеној плочи која се шири с именом.
 	Name Color	Боја имена
-	Name over a thin rule that always matches the name's width.	Име изнад танке линије која увијек одговара ширини имена.
+	Name over a thin rule that always matches the name's width.	Име изнад танке линије која увек одговара ширини имена.
 	Name Overlay	Преклоп имена
 	Name Size	Величина имена
 	Navigate to End of Segment	Иди на крај сегмента
@@ -1713,8 +1713,8 @@
 	Navigate to Start of Segment	Иди на почетак сегмента
 	Neon Color	Неонска боја
 	Neon Wipe	Неонски брисач
-	Nested Sequence Name	Назив угнијежђене секвенце
-	Nest…	Угнијезди…
+	Nested Sequence Name	Назив угнежђене секвенце
+	Nest…	Угнезди…
 	Network	Мрежа
 	Neutral Mono	Неутрални моно
 	New Bin	Нова корпа
@@ -1758,13 +1758,13 @@
 	No matching text.	Нема одговарајућег текста.
 	No Motion	Без покрета
 	No multi-camera clip at the playhead	Нема клипа с више камера на глави за репродукцију
-	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Нема инсталираних додатака. Промјене ће ступити на снагу при следећем покретању Филмцрафта.
+	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Нема инсталираних додатака. Промене ће ступити на снагу при следећем покретању Филмцрафта.
 	No saved guide templates.	Нема сачуваних предложака вођица.
-	No Scroll	Без помјерања
+	No Scroll	Без померања
 	No templates match.	Ниједан предложак не одговара.
 	No text graphics in this sequence. Add text with the Type tool.	У овој секвенци нема текстуалних графика. Додајте текст алатом за текст.
 	Noise & Grain	Шум и зрно
-	Noise (Legacy)	Шум (наслијеђено)
+	Noise (Legacy)	Шум (наслеђено)
 	Noise Level	Ниво шума
 	Noise Reduction/Restoration	Смањење шума/рестаурација
 	Noise Type	Врста шума
@@ -1789,7 +1789,7 @@
 	Notch Width	Ширина зареза
 	Notes for this project: to-dos, instructions, frame numbers… Saved with the project.	Биљешке за овај пројекат: задаци, упутства, бројеви сличица… Чувају се с пројектом.
 	Nothing found with that name.	Ништа није пронађено с тим називом.
-	Nothing is assigned to this key	Овој типки ништа није додијељено
+	Nothing is assigned to this key	Овој типки ништа није додељено
 	Nudge Clip Selection Down	Помери избор клипова доље
 	Nudge Clip Selection Left Five Frames	Помери избор клипова лево за пет сличица
 	Nudge Clip Selection Left One Frame	Помери избор клипова лево за једну сличицу
@@ -1819,7 +1819,7 @@
 	Numbered PNG stills at the sequence's frame size	Нумерисане PNG фотографије у величини кадра секвенце
 	Numbered Targa stills (24-bit, uncompressed)	Нумерисане Тарга фотографије (24-битне, некомпримиране)
 	Numbered TIFF stills (RGB, 8-bit)	Нумерисане TIFF фотографије (RGB, 8-битне)
-	Obsolete	Застарјело
+	Obsolete	Застарело
 	Offline All	Све недоступно
 	Offline File…	Недоступна датотека…
 	Offset (Turbulence)	Померај (турбуленција)
@@ -1829,7 +1829,7 @@
 	OMF Export Settings	Поставке извоза OMF
 	OMF Title:	OMF наслов:
 	OMF…	OMF…
-	Omni	Свесмјерно
+	Omni	Свесмерно
 	On Original Image	На оригиналној слици
 	On Transparent	На прозирном
 	Opacity 0 → 100 % over the first second	Непрозирност 0 → 100 % током прве секунде
@@ -1858,11 +1858,11 @@
 	OpenEXR	OpenEXR
 	OpenEXR Sequence	OpenEXR секвенца
 	Opens in your web browser: {url}	Отвара се у вашем web прегледнику: {url}
-	Opens up the shadows	Отвара сјене
+	Opens up the shadows	Отвара сене
 	OpenTimelineIO…	Опентимелинеио…
 	Optical Flow	Оптички ток
-	Order	Редослијед
-	Ordering:	Редослијед:
+	Order	Редослед
+	Ordering:	Редослед:
 	out	излаз
 	Out Point	Излазна тачка
 	Out Points	Излазне тачке
@@ -1873,7 +1873,7 @@
 	Output Mapping	Мапирање излаза
 	Outro Duration	Трајање одјаве
 	Outside Color	Вањска боја
-	Overflow	Прелијевање
+	Overflow	Преливање
 	Override media colour space:	Замени простор боја медија:
 	Overshoot	Пребачај
 	Overwrite	Препиши
@@ -1881,13 +1881,13 @@
 	Overwrite Edit	Рез преписивањем
 	Overwrite with Current View	Препиши тренутним приказом
 	Page Peel	Љуштење странице
-	Page Scroll	Помјерање странице
+	Page Scroll	Померање странице
 	Page Turn	Окретање странице
 	Paint Bucket	Канта за боју
 	Paint On Black	Сликај на црном
 	Paint On Original Image	Сликај на оригиналној слици
 	Paint On Transparent	Сликај на прозирном
-	Paint On White	Сликај на бијелом
+	Paint On White	Сликај на белом
 	Paint Style	Стил сликања
 	Paint Surface	Површина за сликање
 	Pan (Y Axis)	Панорама (Y оса)
@@ -1903,9 +1903,9 @@
 	Paragraph Text	Текст пасуса
 	Parametric Equalizer	Параметарски еквилајзер
 	Passband Ripple	Таласање у пропусном опсегу
-	Paste Attributes	Залијепи атрибуте
-	Paste Attributes…	Залијепи атрибуте…
-	Paste Insert	Залијепи уметањем
+	Paste Attributes	Залепи атрибуте
+	Paste Attributes…	Залепи атрибуте…
+	Paste Insert	Залепи уметањем
 	Path Points	Тачке путање
 	Path: {path}	Путања: {path}
 	Pause Media Encoder queue during playback	Паузирај ред Медиа Енцодера током репродукције
@@ -1931,8 +1931,8 @@
 	Pinned Edges	Приквачене ивице
 	Pinning	Приквачивање
 	PiP 35% Upper Right	Слика у слици 35% горе десно
-	Pitch Shifter	Помјерач висине тона
-	Pixel Aspect Ratio:	Омјер страница пиксела:
+	Pitch Shifter	Померач висине тона
+	Pixel Aspect Ratio:	Однос страница пиксела:
 	Place files dropped onto the Timeline directly on the Timeline	Постави датотеке испуштене на временску линију директно на временску линију
 	Placement	Постављање
 	Placement:	Постављање:
@@ -2026,13 +2026,13 @@
 	ProjectPanel	Панел пројекта
 	Projects	Пројекти
 	Project…	Пројекат…
-	Protect Highlights	Заштити свијетле тонове
-	Proxies are made in the background and attached when done. Export always uses full-resolution media.	Проксији се праве у позадини и прилажу кад су готови. Извоз увијек користи медије пуне резолуције.
+	Protect Highlights	Заштити светле тонове
+	Proxies are made in the background and attached when done. Export always uses full-resolution media.	Проксији се праве у позадини и прилажу кад су готови. Извоз увек користи медије пуне резолуције.
 	Proxy	Прокси
 	Pull Motion	Покрет повлачења
-	Pulls highlights and whites down	Спушта свијетле тонове и беле
+	Pulls highlights and whites down	Спушта светле тонове и беле
 	Push	Гурање
-	Push (Legacy)	Гурање (наслијеђено)
+	Push (Legacy)	Гурање (наслеђено)
 	Q	Q
 	Quality (CRF)	Квалитет (CRF)
 	Queue ({n})	Ред ({n})
@@ -2055,13 +2055,13 @@
 	Quit FilmCraft	Затвори FilmCraft
 	Radial Ramp	Радијална рампа
 	Radial Wipe	Радијални брисач
-	Radial Wipe (Legacy)	Радијални брисач (наслијеђено)
+	Radial Wipe (Legacy)	Радијални брисач (наслеђено)
 	Radio Announcer	Радијски спикер
 	Radio Voice	Радијски глас
 	RAM reserved for other applications	RAM резервисан за друге апликације
 	Ramp	Рампа
 	Ramp Shape	Облик рампе
-	Random Seed	Насумично сјеме
+	Random Seed	Насумично семе
 	Rate Stretch Tool	Алат за растезање брзине
 	Ray	Зрака
 	Ray Color	Боја зрака
@@ -2078,9 +2078,9 @@
 	Record (voice-over on the record-enabled track)	Сними (нарацију на траци омогућеној за снимање)
 	Recorded {n} multi-camera cut(s)	Снимљено резова више камера: {n}
 	Recording voice-over…	Снимање нарације…
-	Recover Unsaved Changes	Опорави несачуване промјене
-	Recover unsaved changes from {when}?	Опоравити несачуване промјене од {when}?
-	Recover Unsaved Changes…	Опорави несачуване промјене…
+	Recover Unsaved Changes	Опорави несачуване промене
+	Recover unsaved changes from {when}?	Опоравити несачуване промене од {when}?
+	Recover Unsaved Changes…	Опорави несачуване промене…
 	Recovery copy: {dir}	Копија за опоравак: {dir}
 	Red Blurriness	Замућеност црвене
 	Red Curve	Црвена крива
@@ -2107,10 +2107,10 @@
 	Refraction	Рефракција
 	Reframe Offset	Померај преобликовања кадра
 	Reframe Zoom	Зумирање преобликовања кадра
-	Refresh Changed Media	Освјежи промењене медије
-	Refresh growing Files Every	Освјежавај датотеке које расту сваких
-	Refresh Project	Освјежи пројекат
-	Refresh Sort Order	Освјежи редослијед сортирања
+	Refresh Changed Media	Освежи промењене медије
+	Refresh growing Files Every	Освежавај датотеке које расту сваких
+	Refresh Project	Освежи пројекат
+	Refresh Sort Order	Освежи редослед сортирања
 	Rel	Отп.
 	Release	Отпуштање
 	Release Time	Време отпуштања
@@ -2121,7 +2121,7 @@
 	Remix Properties…	Својства ремикса…
 	Remix Tool	Алат за ремикс
 	Remixed to {seconds} s	Ремиксовано на {seconds} с
-	Remixing music to a target duration is not available yet. Trim the clip and add a crossfade instead.	Ремикс музике на циљно трајање још није доступан. Умјесто тога скратите клип и додајте унакрсно утишавање.
+	Remixing music to a target duration is not available yet. Trim the clip and add a crossfade instead.	Ремикс музике на циљно трајање још није доступан. Уместо тога скратите клип и додајте унакрсно утишавање.
 	Remove Attributes	Уклони атрибуте
 	Remove Attributes…	Уклони атрибуте…
 	Remove Audio from AV Clip	Уклони звук из AV клипа
@@ -2176,7 +2176,7 @@
 	Retro	Ретро
 	Reveal in Project	Прикажи у пројекту
 	Reveal Log Files…	Прикажи датотеке записника…
-	Reveal Nested Sequence	Прикажи угнијежђену секвенцу
+	Reveal Nested Sequence	Прикажи угнежђену секвенцу
 	Reveal Original Image	Откриј оригиналну слику
 	Reveal Project in Finder…	Прикажи пројекат у Финдеру…
 	Reveal Sequence in Project	Прикажи секвенцу у пројекту
@@ -2188,18 +2188,18 @@
 	Revert Remix	Врати ремикс
 	Revert to the preset's colors and names	Врати на боје и називе предлошка
 	RGB Curves	RGB криве
-	RGB Split	RGB подјела
+	RGB Split	RGB подела
 	RGB-White	RGB-бела
 	RGBA Channels	RGBA канали
 	Right - Left	Десно - лево
 	Right - Right	Десно - десно
 	Right Align Text	Поравнај текст десно
 	Right channel to device output	Десни канал на излаз уређаја
-	Right to left	С десна налијево
+	Right to left	С десна налево
 	Ripple Delete	Риппле брисање
 	Ripple Delete Head Frame	Риппле брисање почетне сличице
 	Ripple Edit Tool	Алат за риппле монтажу
-	Ripple Edit, Shifting Trailing Clips	Риппле монтажа, помјерање наредних клипова
+	Ripple Edit, Shifting Trailing Clips	Риппле монтажа, померање наредних клипова
 	Ripple Sequence Markers	Риппле маркери секвенце
 	Ripple trim adds edits to keep both sides of trim in sync	Риппле скраћивање додаје резове да обје стране скраћивања остану усклађене
 	Ripple Trim In	Риппле скраћивање улаза
@@ -2237,8 +2237,8 @@
 	Save Arrangement…	Сачувај распоред…
 	Save As New View Preset	Сачувај као нови предложак приказа
 	Save as New Workspace…	Сачувај као нови радни простор…
-	Save Changes to this Workspace	Сачувај промјене у овом радном простору
-	Save changes to “{project_name}” before closing?	Сачувати промјене у „{project_name}” пре затварања?
+	Save Changes to this Workspace	Сачувај промене у овом радном простору
+	Save changes to “{project_name}” before closing?	Сачувати промене у „{project_name}” пре затварања?
 	Save current settings as:	Сачувај тренутне поставке као:
 	Save Current View Preset	Сачувај тренутни предложак приказа
 	Save Guides as Template	Сачувај вођице као предложак
@@ -2257,7 +2257,7 @@
 	Scale From	Скалирај од
 	Scale Height	Скалирај висину
 	Scale Match	Усклађивање скале
-	Scale motion effects proportionally when changing frame size	Скалирај ефекте покрета пропорционално при промјени величине кадра
+	Scale motion effects proportionally when changing frame size	Скалирај ефекте покрета пропорционално при промени величине кадра
 	Scale To	Скалирај на
 	Scale To Fill	Скалирај да испуни
 	Scale To Fit	Скалирај да стане
@@ -2289,8 +2289,8 @@
 	Select All Matching	Изабери све одговарајуће
 	Select All Project Items	Изабери све ставке пројекта
 	Select an item to preview it	Изаберите ставку за преглед
-	Select audio clips to edit them here	Изаберите аудио клипове да их уредите овдје
-	Select audio clips, then click a preset to apply it.	Изаберите аудио клипове, затим кликните предложак да га примијените.
+	Select audio clips to edit them here	Изаберите аудио клипове да их уредите овде
+	Select audio clips, then click a preset to apply it.	Изаберите аудио клипове, затим кликните предложак да га примените.
 	Select Camera 1	Изабери камеру 1
 	Select Camera 2	Изабери камеру 2
 	Select Camera 3	Изабери камеру 3
@@ -2321,10 +2321,10 @@
 	Selected: {command}	Изабрано: {command}
 	Selection as FilmCraft Project…	Избор као FilmCraft пројекат…
 	Selection Follows Playhead	Избор прати главу за репродукцију
-	Selection Order	Редослијед избора
+	Selection Order	Редослед избора
 	Selection…	Избор…
 	Semi-tones	Полутонови
-	Send exports here with Send to Queue, then start the queue.	Пошаљите извозе овдје помоћу Пошаљи у ред, затим покрените ред.
+	Send exports here with Send to Queue, then start the queue.	Пошаљите извозе овде помоћу Пошаљи у ред, затим покрените ред.
 	Send to Queue	Пошаљи у ред
 	Send {n} Level	Ниво слања {n}
 	Sensitivity:	Осетљивост:
@@ -2358,15 +2358,15 @@
 	Set Transition Duration	Постави трајање прелаза
 	Setting	Поставка
 	SFX	SFX
-	Shadow Angle	Угао сјене
-	Shadow Blue Balance	Баланс плаве у сјенама
-	Shadow Blur	Замућење сјене
-	Shadow Distance	Удаљеност сјене
-	Shadow Green Balance	Баланс зелене у сјенама
-	Shadow Only	Само сјена
-	Shadow Red Balance	Баланс црвене у сјенама
-	Shadow Size	Величина сјене
-	Shadows Lightness	Свјетлоћа сјена
+	Shadow Angle	Угао сене
+	Shadow Blue Balance	Баланс плаве у сенама
+	Shadow Blur	Замућење сене
+	Shadow Distance	Удаљеност сене
+	Shadow Green Balance	Баланс зелене у сенама
+	Shadow Only	Само сена
+	Shadow Red Balance	Баланс црвене у сенама
+	Shadow Size	Величина сене
+	Shadows Lightness	Светлоћа сена
 	Shake	Дрхтање
 	Shape Dissolve	Претапање обликом
 	Shape Flow	Ток облика
@@ -2374,7 +2374,7 @@
 	Shard Size	Величина крхотина
 	Sharp Colors	Оштре боје
 	Shift Center To	Помери средиште на
-	Shift clips that overlap trim point during ripple trimming	Помјерај клипове који преклапају тачку скраћивања током риппле скраћивања
+	Shift clips that overlap trim point during ripple trimming	Померај клипове који преклапају тачку скраћивања током риппле скраћивања
 	Shot	Кадар
 	Shot/Take:	Кадар/снимак:
 	Show "Project:" and "Bin:" in Project panel tab	Прикажи "Пројекат:" и "Корпа:" на картици панела пројекта
@@ -2415,13 +2415,13 @@
 	Show/Hide Effects and Sends	Прикажи/сакриј ефекте и слања
 	Show/Hide Tracks	Прикажи/сакриј траке
 	Show/Hide Tracks…	Прикажи/сакриј траке…
-	Shows a report on this computer.	Приказује извјештај о овом рачунару.
+	Shows a report on this computer.	Приказује извештај о овом рачунару.
 	Shows the version, community links and credits in a FilmCraft window.	Приказује верзију, везе заједнице и заслуге у FilmCraft прозору.
 	Shrink	Скупи
 	Shutter Angle	Угао затварача
-	Shuttle Left	Премотавање улијево
+	Shuttle Left	Премотавање улево
 	Shuttle Right	Премотавање удесно
-	Shuttle Slow Left	Споро премотавање улијево
+	Shuttle Slow Left	Споро премотавање улево
 	Shuttle Slow Right	Споро премотавање удесно
 	Shuttle Stop	Заустави премотавање
 	Signal Scale	Скала сигнала
@@ -2440,17 +2440,17 @@
 	Slab Color	Боја плоче
 	Slats	Летвице
 	Slide	Клизање
-	Slide (Legacy)	Клизање (наслијеђено)
+	Slide (Legacy)	Клизање (наслеђено)
 	Slide Clip Selection Left Five Frames	Клизни избор клипова лево за пет сличица
 	Slide Clip Selection Left One Frame	Клизни избор клипова лево за једну сличицу
 	Slide Clip Selection Right Five Frames	Клизни избор клипова десно за пет сличица
 	Slide Clip Selection Right One Frame	Клизни избор клипова десно за једну сличицу
 	Slide Tool	Алат за клизање
-	Slip Clip Selection Left Five Frames	Помјери садржај избора клипова лево за пет сличица
-	Slip Clip Selection Left One Frame	Помјери садржај избора клипова лево за једну сличицу
-	Slip Clip Selection Right Five Frames	Помјери садржај избора клипова десно за пет сличица
-	Slip Clip Selection Right One Frame	Помјери садржај избора клипова десно за једну сличицу
-	Slip Tool	Алат за помјерање садржаја
+	Slip Clip Selection Left Five Frames	Помери садржај избора клипова лево за пет сличица
+	Slip Clip Selection Left One Frame	Помери садржај избора клипова лево за једну сличицу
+	Slip Clip Selection Right Five Frames	Помери садржај избора клипова десно за пет сличица
+	Slip Clip Selection Right One Frame	Помери садржај избора клипова десно за једну сличицу
+	Slip Tool	Алат за померање садржаја
 	Slope	Нагиб
 	Slow	Споро
 	Slower Motion	Спорије кретање
@@ -2459,16 +2459,16 @@
 	Smart Limit	Паметно ограничење
 	Smart Tools	Паметни алати
 	Smooth Motion	Глатко кретање
-	Smooth Scroll	Глатко помјерање
+	Smooth Scroll	Глатко померање
 	SMPTE HD bars with 1 kHz reference tone	SMPTE HD траке с референтним тоном 1 kHz
 	Snap in Program Monitor	Хватање у програмском монитору
 	Snap in Timeline	Хватање на временској линији
 	Snap in Timeline (S)	Хватање на временској линији (С)
 	Snap playhead in Timeline when Snap is enabled	Хватај главу за репродукцију на временској линији кад је хватање омогућено
-	Snap to grid	Прилијепи уз мрежу
+	Snap to grid	Прилепи уз мрежу
 	Social Vertical 1080×1920	Вертикално за друштвене мреже 1080×1920
 	Soft Clamp	Меко ограничавање
-	Soft Clip	Меко одсијецање
+	Soft Clip	Меко одсецање
 	Soft Edges (Best Quality)	Меке ивице (најбољи квалитет)
 	Soft Vignette	Мека вињета
 	Soft Wipe	Меки брисач
@@ -2479,7 +2479,7 @@
 	Solo safe	Заштићено од сола
 	Something went wrong while drawing the window. Your project is still open; save it to be safe.	Нешто је пошло по злу при цртању прозора. Ваш пројекат је и даље отворен; сачувајте га за сваки случај.
 	Sort Icons	Сортирај иконе
-	Sort Order	Редослијед сортирања
+	Sort Order	Редослед сортирања
 	Source channels the selected audio clips play:	Изворни канали које репродукују изабрани аудио клипови:
 	Source In/Out	Изворни улаз/излаз
 	Source Play/Stop	Репродукуј/заустави извор
@@ -2500,11 +2500,11 @@
 	Speed/Duration…	Брзина/трајање…
 	Speed:	Брзина:
 	Spiky	Шиљато
-	Spill	Прелијевање боје
-	Spill Suppression	Сузбијање прелијевања боје
+	Spill	Преливање боје
+	Spill Suppression	Сузбијање преливања боје
 	Spin Direction	Смер окретања
 	Spin Motion	Покрет окретања
-	Split (Legacy)	Подјела (наслијеђено)
+	Split (Legacy)	Подела (наслеђено)
 	Split Caption	Раздвоји титл
 	Split caption at playhead	Раздвоји титл на глави за репродукцију
 	Spotlight	Рефлектор
@@ -2520,7 +2520,7 @@
 	Stack	Слагање
 	Stack Clips	Сложи клипове
 	Stages	Фазе
-	Star Wipe	Звјездасти брисач
+	Star Wipe	Звездасти брисач
 	Start Angle	Почетни угао
 	Start at 0	Почни од 0
 	Start at 1	Почни од 1
@@ -2551,7 +2551,7 @@
 	Stereo Expander	Стерео проширивач
 	Stereo Imagery	Стерео слика
 	Stereo Media	Стерео медији
-	Stereo Phasing	Стерео фазно помјерање
+	Stereo Phasing	Стерео фазно померање
 	Stereo Width	Стерео ширина
 	Stereoscopic - Over/Under	Стереоскопско - горе/доље
 	Stereoscopic - Side by Side	Стереоскопско - једно поред другог
@@ -2609,8 +2609,8 @@
 	Synchronized {n} clip group(s)	Синхронизовано група клипова: {n}
 	Synchronize…	Синхронизуј…
 	Synthetic	Синтетичко
-	System Compatibility Report	Извјештај о компатибилности система
-	System Compatibility Report…	Извјештај о компатибилности система…
+	System Compatibility Report	Извештај о компатибилности система
+	System Compatibility Report…	Извештај о компатибилности система…
 	System Default	Подразумевано системом
 	System Language	Језик система
 	Tag Color	Боја ознаке
@@ -2618,17 +2618,17 @@
 	Tape	Трака
 	Tape Name	Назив траке
 	Tape Name:	Назив траке:
-	Tape/Tube	Трака/цијев
+	Tape/Tube	Трака/цев
 	Targa	Тарга
 	Targa Sequence	Тарга секвенца
-	Target Aspect	Циљни омјер
-	Target Bitrate	Циљна брзина пријеноса
+	Target Aspect	Циљни однос
+	Target Bitrate	Циљна брзина преноса
 	Target Color	Циљна боја
 	Target Duration:	Циљно трајање:
 	Target Field of View	Циљно видно поље
 	Target Loudness	Циљна гласноћа
 	Teal & Orange	Тиркизно и наранџасто
-	Teal Shadows, Warm Skin	Тиркизне сјене, топла кожа
+	Teal Shadows, Warm Skin	Тиркизне сене, топла кожа
 	Technical	Техничко
 	Telephone	Телефон
 	Teletext	Телетекст
@@ -2647,9 +2647,9 @@
 	TextPanel	Панел текста
 	The default graphics are used from the next start.	Подразумевана графика користи се од следећег покретања.
 	The language changed but could not be saved: {e}	Језик је промењен, али није га могуће сачувати: {e}
-	The media cache holds render previews of unsaved projects and other files FilmCraft can recreate. Deleting them is always safe; FilmCraft rebuilds them as needed.	Кеш медија садржи прегледе исцртавања несачуваних пројеката и друге датотеке које FilmCraft може поново креирати. Њихово брисање је увијек сигурно; FilmCraft их поново гради по потреби.
+	The media cache holds render previews of unsaved projects and other files FilmCraft can recreate. Deleting them is always safe; FilmCraft rebuilds them as needed.	Кеш медија садржи прегледе исцртавања несачуваних пројеката и друге датотеке које FilmCraft може поново креирати. Њихово брисање је увек сигурно; FilmCraft их поново гради по потреби.
 	The project had not been saved yet.	Пројекат још није био сачуван.
-	The selected clips have different audio types. Assign one type to edit them together.	Изабрани клипови имају различите врсте звука. Додијелите једну врсту да их уређујете заједно.
+	The selected clips have different audio types. Assign one type to edit them together.	Изабрани клипови имају различите врсте звука. Доделите једну врсту да их уређујете заједно.
 	The sequence has no caption track.	Секвенца нема траку титлова.
 	This build has no speech-to-text; import a transcript with transcript.set.	Ова верзија нема претварање говора у текст; увезите транскрипт помоћу трансцрипт.set.
 	Thr	Праг
@@ -2658,7 +2658,7 @@
 	Thumbnail Size Previous	Претходна величина сличица
 	Thumbnail View	Приказ сличица
 	Thumbnails show effects applied	Сличице приказују примењене ефекте
-	Ticker – Crawl	Трака вијести – пузање
+	Ticker – Crawl	Трака вести – пузање
 	TIFF	TIFF
 	TIFF Sequence	TIFF секвенца
 	Tile Gradient	Поплочај градијент
@@ -2672,8 +2672,8 @@
 	Timecode:	Временски код:
 	Timecode…	Временски код…
 	Timeline Display Settings	Поставке приказа временске линије
-	Timeline Mouse Scrolling	Помјерање временске линије мишем
-	Timeline Playback Auto-Scrolling	Аутоматско помјерање временске линије при репродукцији
+	Timeline Mouse Scrolling	Померање временске линије мишем
+	Timeline Playback Auto-Scrolling	Аутоматско померање временске линије при репродукцији
 	Timeline: (no sequences)	Временска линија: (нема секвенци)
 	Timeline…	Временска линија…
 	Title Color	Боја наслова
@@ -2722,12 +2722,12 @@
 	Track Keyframes	Кључне сличице траке
 	Track Matte Key	Кључ матте траке
 	Track Select Backward Tool	Алат за избор трака уназад
-	Track Select Forward Tool	Алат за избор трака унапријед
+	Track Select Forward Tool	Алат за избор трака унапред
 	Track Selected Mask	Прати изабрану маску
 	Track selected mask backward	Прати изабрану маску уназад
 	Track selected mask backward 1 frame	Прати изабрану маску уназад 1 сличицу
-	Track selected mask forward	Прати изабрану маску унапријед
-	Track selected mask forward 1 frame	Прати изабрану маску унапријед 1 сличицу
+	Track selected mask forward	Прати изабрану маску унапред
+	Track selected mask forward 1 frame	Прати изабрану маску унапред 1 сличицу
 	Track type	Врста траке
 	Tracking method: {method}	Метода праћења: {method}
 	Tracks	Траке
@@ -2755,16 +2755,16 @@
 	Trim Backward	Скрати уназад
 	Trim Backward Many	Скрати уназад за више
 	Trim Edit	Рез скраћивањем
-	Trim Forward	Скрати унапријед
-	Trim Forward Many	Скрати унапријед за више
+	Trim Forward	Скрати унапред
+	Trim Forward Many	Скрати унапред за више
 	Trim In	Скрати улаз
 	Trim Next Edit to Playhead	Скрати следећи рез до главе за репродукцију
 	Trim Out	Скрати излаз
 	Trim Previous Edit to Playhead	Скрати претходни рез до главе за репродукцију
 	Trimming	Скраћивање
 	True Peak Limit	Ограничење стварног врха
-	Tube	Цијев
-	Tube-modeled Compressor	Компресор по моделу цијеви
+	Tube	Цев
+	Tube-modeled Compressor	Компресор по моделу цеви
 	Tubular	Цјевасто
 	Turbulent Displace	Турбулентни померај
 	Turbulent Sharp	Турбулентно оштро
@@ -2773,7 +2773,7 @@
 	Turn on animation and add keyframe	Укључи анимацију и додај кључну сличицу
 	TV Power	TV снага
 	Tweed	Твид
-	Twirl (Legacy)	Ковитлац (наслијеђено)
+	Twirl (Legacy)	Ковитлац (наслеђено)
 	Twirl Center	Средиште ковитлаца
 	Twirl Radius	Полупречник ковитлаца
 	Twist Smoother	Заглађивач увртања
@@ -2815,7 +2815,7 @@
 	Use Media Source	Користи извор медија
 	Use the file's timecode	Користи временски код датотеке
 	Use Tint Color	Користи боју прелива
-	User Order	Кориснички редослијед
+	User Order	Кориснички редослед
 	Utility	Услужно
 	Validate Content Credentials on import	Провери Цонтент Цредентиалс при увозу
 	Variations:	Варијације:
@@ -2848,7 +2848,7 @@
 	Video 7	Видео 7
 	Video 8	Видео 8
 	Video and Audio	Видео и звук
-	Video and Audio Waveform Split	Подјела видеа и аудио таласног облика
+	Video and Audio Waveform Split	Подела видеа и аудио таласног облика
 	Video and Waveform	Видео и таласни облик
 	Video Attributes	Видео атрибути
 	Video Codec	Видео кодек
@@ -2912,7 +2912,7 @@
 	VR Sharpen	VR изоштравање
 	VR Spherical Blur	VR сферно замућење
 	Warm Film	Топли филм
-	Warm highlights, brown shadows	Топли свијетли тонови, смеђе сјене
+	Warm highlights, brown shadows	Топли светли тонови, смеђе сене
 	Warm Negative	Топли негатив
 	Warm print stock with gentle roll-off	Топла филмска трака с благим опадањем
 	Warm Room	Топла соба
@@ -2941,7 +2941,7 @@
 	Wet Out	Мокри излаз
 	When Opening a Project	При отварању пројекта
 	Whip	Шибање
-	Whip (Legacy)	Шибање (наслијеђено)
+	Whip (Legacy)	Шибање (наслеђено)
 	Whisper base (balanced)	Whisper басе (уравнотежено)
 	Whisper small (most accurate)	Whisper смалл (најтачније)
 	Whisper tiny (fastest)	Whisper tiny (најбрже)
@@ -2972,7 +2972,7 @@
 	Y Rotation	Ротација Y
 	YC	YC
 	YC no Chroma	YC без хроме
-	Yellow-green highlights and blue-lifted shadows from crossed channel curves	Жуто-зелени свијетли тонови и плаво подигнуте сјене из укрштених кривих канала
+	Yellow-green highlights and blue-lifted shadows from crossed channel curves	Жуто-зелени светли тонови и плаво подигнуте сене из укрштених кривих канала
 	YouTube 1080p Full HD	YouTube 1080п Фулл HD
 	YouTube 2160p 4K Ultra HD	YouTube 2160п 4К Ултра HD
 	YUV	YUV
@@ -3014,7 +3014,7 @@
 	{n} items	Ставки: {n}
 	{n} Position	{n} положај
 	{n} s ago	пре {n} с
-	{n} sessions have unsaved changes:	Сесије с несачуваним промјенама: {n}
+	{n} sessions have unsaved changes:	Сесије с несачуваним променама: {n}
 	{n} Size	{n} величина
 	{n}. (empty)	{n}. (празно)
 	{panel} Panel	Панел {panel}

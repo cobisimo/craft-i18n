@@ -499,7 +499,7 @@ swatch	[Registration]	[Регистрација]
 	Add New Effect	Додај нови ефекат
 	Add New Fill	Додај нову испуну
 	Add New Stroke	Додај нови потез
-	Add Selected Artwork (Alt: as one asset)	Додај изабрани цртеж (Алт: као један ресурс)
+	Add Selected Artwork (Alt: as one asset)	Додај изабрани цртеж (Alt: као један ресурс)
 	Add Selected Artwork as Multiple Assets	Додај изабрани цртеж као више ресурса
 	Add Selected Artwork as One Asset	Додај изабрани цртеж као један ресурс
 	Add space to fit	Додај размак да стане
@@ -515,7 +515,7 @@ swatch	[Registration]	[Регистрација]
 	Add Used Colors	Додај кориштене боје
 	Additional Fonts Folder	Додатни фолдер фонтова
 	Additional Plug-ins Folder	Додатни фолдер додатака
-	Adjust Adjoining Width Points	Подеси сусједне тачке ширине
+	Adjust Adjoining Width Points	Подеси суседне тачке ширине
 	Adjust Color Balance…	Подеси баланс боја…
 	Adjust Colors	Подеси боје
 	Adjust Options:	Опције подешавања:
@@ -553,9 +553,9 @@ file-filter	All readable files	Све датотеке које се могу п
 	All the art	Сав цртеж
 	All Tools	Сви алати
 @msg	already editing a pattern	већ се уређује узорак
-	Alt key toggles to Smooth Tool	Типка Алт пребацује на алат за заглађивање
-	Alt+Click	Алт+клик
-	Alt+Drag	Алт+превлачење
+	Alt key toggles to Smooth Tool	Типка Alt пребацује на алат за заглађивање
+	Alt+Click	Alt+клик
+	Alt+Drag	Alt+превлачење
 	Alter Paths for Appearance	Измени путање за изглед
 swatch	Amber	Јантар
 	Ambient Light	Амбијентално светло
@@ -899,13 +899,13 @@ swatch	Chocolate	Чоколадна
 	Click the ramp or a type button to apply a gradient.	Кликните рампу или дугме врсте да примените градијент.
 	Click to add a tab stop, drag to move it, drag it off the ruler to delete it	Кликните да додате табулатор, превуците да га померите, превуците га с равнала да га избришете
 	Click to apply to the selected type	Кликните да примените на изабрани текст
-	Click to choose a swatch, Shift-click to mix a colour	Кликните да одаберете узорак боје, Схифт-клик да мешате боју
-	Click to edit the mask; Alt-click to view only the mask; Shift-click to disable or enable it	Кликните да уредите маску; Алт-клик да видите само маску; Схифт-клик да је онемогућите или омогућите
-	Click to place each file at 100%, or drag to size it; arrow keys switch files, Esc skips one.	Кликните да поставите сваку датотеку на 100% или превуците да одредите величину; типке са стрелицама мењају датотеке, Есц прескаче једну.
+	Click to choose a swatch, Shift-click to mix a colour	Кликните да одаберете узорак боје, Shift-клик да мешате боју
+	Click to edit the mask; Alt-click to view only the mask; Shift-click to disable or enable it	Кликните да уредите маску; Alt-клик да видите само маску; Shift-клик да је онемогућите или омогућите
+	Click to place each file at 100%, or drag to size it; arrow keys switch files, Esc skips one.	Кликните да поставите сваку датотеку на 100% или превуците да одредите величину; типке са стрелицама мењају датотеке, Esc прескаче једну.
 	Click to select, double-click to edit	Кликните за избор, двоструки клик за уређивање
 	Click to toggle visibility	Кликните за промену видљивости
-	Click to zoom in, Alt-click to zoom out, drag to pan, double-click to fit	Кликните за увећање, Алт-клик за умањење, превуците за померање, двоструки клик за уклапање
-	Click, then press the key this code stands for (Esc cancels)	Кликните, затим притисните типку коју овај код представља (Есц отказује)
+	Click to zoom in, Alt-click to zoom out, drag to pan, double-click to fit	Кликните за увећање, Alt-клик за умањење, превуците за померање, двоструки клик за уклапање
+	Click, then press the key this code stands for (Esc cancels)	Кликните, затим притисните типку коју овај код представља (Esc отказује)
 	Client-side (.html)	На страни клијента (.html)
 	Clip	Одсеци
 	Clip Complex Regions	Исеци сложена подручја
@@ -955,7 +955,7 @@ swatch	Coffee	Кафа
 	Color images	Слике у боји
 	Color Library	Библиотека боја
 	Color Library…	Библиотека боја…
-	Color Mixer (Shift-click the chip)	Миксер боја (Схифт-клик на квадратић)
+	Color Mixer (Shift-click the chip)	Миксер боја (Shift-клик на квадратић)
 	Color Mode:	Начин боја:
 	Color Model:	Модел боја:
 	Color Models	Модели боја
@@ -1192,7 +1192,7 @@ swatch	Cyan Green	Цијан-зелена
 	Delete Export Preset	Избриши предложак извоза
 	Delete Freeform Point	Избриши тачку слободног облика
 	Delete Graphic Style	Избриши графички стил
-	Delete Graphic Style (Alt-click: without asking)	Избриши графички стил (Алт-клик: без питања)
+	Delete Graphic Style (Alt-click: without asking)	Избриши графички стил (Alt-клик: без питања)
 	Delete Graphic Styles	Избриши графичке стилове
 	Delete Guides	Избриши вођице
 	Delete Library	Избриши библиотеку
@@ -1333,16 +1333,16 @@ swatch	Cyan Green	Цијан-зелена
 	Drag	Превуците
 	Drag a handle	Превуците ручку
 	Drag an item here, or right-click one, to put it in this group.	Превуците ставку овде или десно кликните на њу да је ставите у ову групу.
-	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Превуците цртеж овде или га изаберите и кликните +. Држите Алт за један ресурс од више објеката.
+	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Превуците цртеж овде или га изаберите и кликните +. Држите Alt за један ресурс од више објеката.
 	Drag art or swatches here, or use + to add the selection's colors and text styles.	Превуците цртеж или узорке боја овде или користите + да додате боје и стилове текста из избора.
 	Drag art, colors and text styles here to reuse them across documents. Libraries are stored on this machine — no account required.	Превуците цртеж, боје и стилове текста овде да их поново користите у другим документима. Библиотеке се чувају на овом рачунару — рачун није потребан.
 	Drag onto art to apply this appearance	Превуците на цртеж да примените овај изглед
 	Drag out from a circle or arc for its radius, inwards for its diameter.	Превуците од круга или лука према ван за полупречник, према унутра за пречник.
 	Drag out from a corner, or click two straight lines, then click to place.	Превуците од угла или кликните две равне линије, затим кликните за постављање.
 	Drag out from a segment, or click two points, then click to place.	Превуците од сегмента или кликните две тачке, затим кликните за постављање.
-	Drag rings to rotate. Shift snaps to 15°.	Превуците прстенове за ротацију. Схифт хвата на 15°.
+	Drag rings to rotate. Shift snaps to 15°.	Превуците прстенове за ротацију. Shift хвата на 15°.
 	Drag the art to move it on the paper	Превуците цртеж да га померите на папиру
-	Drag the light, or its rings. Shift snaps to 15°.	Превуците светло или његове прстенове. Схифт хвата на 15°.
+	Drag the light, or its rings. Shift snaps to 15°.	Превуците светло или његове прстенове. Shift хвата на 15°.
 	Drag to float as a toolbar	Превуците да одвојите као траку с алатима
 	Drag to float the panel group	Превуците да одвојите групу панела
 	Drag to float the toolbar	Превуците да одвојите траку с алатима
@@ -1476,7 +1476,7 @@ swatch	Emerald	Смарагдна
 	End Tile	Крајња плочица
 	End Undo Group	Заврши групу поништавања
 	End:	Крај:
-	English	Енглисх
+	English	English
 	English: UK	Енглески: UK
 	English: USA	Енглески: SAD
 	Enhanced	Побољшано
@@ -1489,7 +1489,7 @@ swatch	Emerald	Смарагдна
 	Envelope Options…	Опције омотнице…
 	EPS Options	EPS опције
 	EPS Options Dialog	Дијалог EPS опција
-	Esc	Есц
+	Esc	Esc
 swatch	Espresso	Еспрессо
 	Essentials Classic	Основе класично
 	Even	Равномерно
@@ -1585,7 +1585,7 @@ swatch	Espresso	Еспрессо
 	Farsi	Фарси
 	Feet	Стопе
 	Feet & Inches	Стопе и инчи
-	Fewer <tspan> Elements	Мање елемената <тспан>
+	Fewer <tspan> Elements	Мање елемената <tspan>
 	Fidelity:	Верост:
 	Figure Space	Размак ширине цифре
 	Figure:	Бројке:
@@ -1609,7 +1609,7 @@ swatch	Espresso	Еспрессо
 	Fill New Type Objects With Placeholder Text	Испуни нове текстуалне објекте текстом чувара места
 	Fill Rule	Правило испуне
 	Fill with Placeholder Text	Испуни текстом чувара места
-	Fill: click for swatches, Shift-click for the color mixer	Испуна: кликните за узорке боја, Схифт-клик за миксер боја
+	Fill: click for swatches, Shift-click for the color mixer	Испуна: кликните за узорке боја, Shift-клик за миксер боја
 	Filling in form fields and signing	Попуњавање поља обрасца и потписивање
 	Fills	Испуне
 	Film Grain…	Филмско зрно…
@@ -1852,7 +1852,7 @@ swatch	Green	Зелена
 	Highlight Substituted Glyphs	Истакни замењене глифове
 	Highlight Variable	Истакни варијаблу
 	Highlight:	Истицање:
-	History States	Стања хисторије
+	History States	Стања историје
 	Hold	Задржи
 3d	Hollow	Шупље
 	Horizon Height:	Висина хоризонта:
@@ -1969,9 +1969,9 @@ swatch	Indigo	Индиго
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	инсталирање с путање није доступно на webu; проследите модул као `dataBase64`
 	Intensity:	Интензитет:
 	Intent:	Намера:
-	Internal CSS	Интерни CSS
+	Internal CSS	Interни CSS
 @msg	internal error in `{cmd}`: {msg} (the document was left as it was before; please report this bug)	интерна грешка у `{cmd}`: {msg} (документ је остао какав је био; молимо пријавите ову грешку)
-@msg	Internal error: {msg} (please report this bug)	Интерна грешка: {msg} (молимо пријавите ову грешку)
+@msg	Internal error: {msg} (please report this bug)	Interна грешка: {msg} (молимо пријавите ову грешку)
 @msg	internal error: {msg} (please report this bug)	интерна грешка: {msg} (молимо пријавите ову грешку)
 	Intertwine	Intertwine
 @msg	Invalid dimension distance	Неважећа удаљеност коте
@@ -2033,7 +2033,7 @@ mark-style	Japanese	Јапански
 	JavaScript:	JavaScript:
 @msg	join needs open paths	спајање захтева отворене путање
 	Join Our Discord	Придружите се нашем Дисцорду
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Придружите се ArtCraft заједници на Дисцорду (discord.gg/артцрафт)
+	Join the ArtCraft community on Discord (discord.gg/artcraft)	Придружите се ArtCraft заједници на Дисцорду (discord.gg/artcraft)
 	Join the lines of each paragraph	Споји редове сваког пасуса
 	Join Tool	Алат за спајање
 	Joins	Спојеви
@@ -2402,7 +2402,7 @@ swatch	Magenta	Магента
 	New Document Presets	Предлошци нових докумената
 	New from Template…	Ново из предлошка…
 	New Graphic Style	Нови графички стил
-	New Graphic Style (Alt-click to name it)	Нови графички стил (Алт-клик да га именујете)
+	New Graphic Style (Alt-click to name it)	Нови графички стил (Alt-клик да га именујете)
 	New Graphic Style…	Нови графички стил…
 	New Layer Options…	Опције новог слоја…
 	New Library Group	Нова група библиотеке
@@ -2487,7 +2487,7 @@ swatch	Magenta	Магента
 @msg	no graphic style `{n}`	нема графичког стила `{n}`
 	No graphic styles	Нема графичких стилова
 	No Group	Без групе
-@msg	no history to clear	нема хисторије за брисање
+@msg	no history to clear	нема историје за брисање
 	No images	Нема слика
 @msg	no interaction in progress	нема интеракције у току
 	No items in this library match “{query}”.	Ниједна ставка у овој библиотеци не одговара „{query}”.
@@ -2586,7 +2586,7 @@ swatch	Magenta	Магента
 	not known yet	још није познато
 	Not read	Није прочитано
 	Not read: a limit was reached	Није прочитано: достигнуто је ограничење
-	Not valid UTF-8: unreadable bytes were replaced	Није важећи UTF-8: нечитљиви бајтови су замијењени
+	Not valid UTF-8: unreadable bytes were replaced	Није важећи UTF-8: нечитљиви бајтови су замењени
 	Note Paper…	Папир за белешке…
 	Note:	Напомена:
 @msg	nothing encoded	ништа није кодирано
@@ -2684,7 +2684,7 @@ swatch	Ocean	Океан
 	Open a document to preview its pages	Отворите документ да прегледате његове странице
 	Open a document to see its artboards.	Отворите документ да видите његове радне плоче.
 	Open a document to see its graphic styles.	Отворите документ да видите његове графичке стилове.
-	Open a document to see its history.	Отворите документ да видите његову хисторију.
+	Open a document to see its history.	Отворите документ да видите његову историју.
 	Open a document to see its swatches.	Отворите документ да видите његове узорке боја.
 @msg	open a document with data sets	отворите документ са скуповима података
 	Open Document	Отвори документ
@@ -2821,9 +2821,9 @@ imageTrace	Outline	Обрис
 	Paragraph Style	Стил пасуса
 	Paragraph Style Options	Опције стила пасуса
 	Paragraph Symbol	Симбол пасуса
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Дио Артцрафта. MIT OR Апацхе-2.0. Фонтови: Соурце Санс 3, Интер, Јетбраинс Моно (OFL). Иконе: Луциде (ISC) + VectorCraft.
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Дио Артцрафта. MIT OR Апацхе-2.0. Фонтови: Соурце Санс 3, Интер, Јетбраинс Моно, Ното Санс SC (OFL). Иконе: Луциде (ISC) + VectorCraft.
-@msg	part of the program isn't valid PostScript text	дио програма није важећи PostScript текст
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Део Артцрафта. MIT OR Apache-2.0. Фонтови: Source Sans 3, Inter, JetBrains Mono (OFL). Иконе: Lucide (ISC) + VectorCraft.
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Део Артцрафта. MIT OR Apache-2.0. Фонтови: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Иконе: Lucide (ISC) + VectorCraft.
+@msg	part of the program isn't valid PostScript text	део програма није важећи PostScript текст
 	Paste Design	Залепи дизајн
 	Paste in Back	Залепи позади
 	Paste in Front	Залепи испред
@@ -3221,7 +3221,7 @@ diagnostics	render	исцртавање
 	Replace Symbol	Замени симбол
 	Replace With Font	Замени фонтом
 	Replace “{name}”, the file this document was opened from?	Заменити „{name}”, датотеку из које је овај документ отворен?
-	Replaces the saved preset of that name.	Замјењује сачувани предложак тог назива.
+	Replaces the saved preset of that name.	Замењује сачувани предложак тог назива.
 	Report copied	Извештај копиран
 	Require a password to open the document	Захтевај лозинку за отварање документа
 	Reset all 3D settings to their defaults.	Врати све 3D поставке на подразумеване вредности.
@@ -3500,7 +3500,7 @@ swatch	Sand	Песак
 @msg	select a linked image: an embedded one has no file	изаберите повезану слику: уграђена нема датотеку
 @msg	select a Live Paint group	изаберите групу живог бојења
 @msg	select a repeat	изаберите понављање
-@msg	select a stroke with a variable width	изаберите потез с промјењивом ширином
+@msg	select a stroke with a variable width	изаберите потез с променљивом ширином
 @msg	select a symbol instance	изаберите инстанцу симбола
 	Select a text object	Изаберите текстуални објекат
 	Select a text object to edit its character attributes.	Изаберите текстуални објекат да уредите његове атрибуте знакова.
@@ -3593,7 +3593,7 @@ swatch	Sand	Песак
 	Set base color to the current color	Постави основну боју на тренутну боју
 	Set Bounds	Постави границе
 	Set Current Layer	Постави тренутни слој
-	Set History Limit…	Постави ограничење хисторије…
+	Set History Limit…	Постави ограничење историје…
 	Set Keyboard Shortcut	Постави пречицу на тастатури
 	Set Mesh Point Color	Постави боју тачке мреже
 	Set Preference	Постави поставку
@@ -3622,9 +3622,9 @@ swatch	Sand	Песак
 	Shell Lower…	Доња шкољка…
 	Shell Upper…	Горња шкољка…
 	Shift to Color…	Помери према боји…
-	Shift+Click	Схифт+клик
-	Shift+Drag	Схифт+превлачење
-	Shift:	Схифт:
+	Shift+Click	Shift+клик
+	Shift+Drag	Shift+превлачење
+	Shift:	Shift:
 	Shifts the tints of global and spot colors; other colors stay.	Помера нијансе глобалних и спот боја; остале боје остају.
 	Short	Кратко
 @msg	shortcut for `{k}` must be a string	пречица за `{k}` мора бити низ знакова
@@ -3675,7 +3675,7 @@ swatch	Sand	Песак
 	Show Pixel Grid (Above 600% Zoom)	Прикажи мрежу пиксела (изнад 600% зумирања)
 	Show Print Tiling	Прикажи поплочавање штампе
 	Show Properties Panel	Прикажи панел својстава
-	Show Rulers (⌘R)	Прикажи равнала (⌘Р)
+	Show Rulers (⌘R)	Прикажи равнала (⌘R)
 	Show Slice Numbers	Прикажи бројеве исечака
 	Show Slices	Прикажи исечке
 	Show Swatch Bounds	Прикажи границе узорка боје
@@ -3694,7 +3694,7 @@ swatch	Sand	Песак
 	Show Vivid/Muted	Прикажи живо/пригушено
 	Show Warm/Cool	Прикажи топло/хладно
 	Show {kind} Brushes	Прикажи {kind} четкице
-	Show/hide plate (Alt-click: only this plate)	Прикажи/сакриј плочу (Алт-клик: само ова плоча)
+	Show/hide plate (Alt-click: only this plate)	Прикажи/сакриј плочу (Alt-клик: само ова плоча)
 	Shown with the optimised preview.	Приказано с оптимизираним прегледом.
 	Shrink Text to Fit	Смањи текст да стане
 	Side 1:	Страна 1:
@@ -3739,7 +3739,7 @@ swatch	Sand	Песак
 	Smaller ↔ Larger	Мање ↔ веће
 	Smallest File Size	Најмања величина датотеке
 	Smart Guides (View → Smart Guides)	Паметне вођице (Приказ → Паметне вођице)
-	Smart Guides (⌘U)	Паметне вођице (⌘У)
+	Smart Guides (⌘U)	Паметне вођице (⌘U)
 	Smart Punctuation…	Паметна интерпункција…
 	Smooth Color	Глатка боја
 	Smooth Tool	Алат за заглађивање
@@ -3773,7 +3773,7 @@ effect	Soft	Меко
 	Sort Swatches	Сортирај узорке боја
 	Source Folder:	Изворни фолдер:
 	Source Image	Изворна слика
-	Source Sans 3	Соурце Санс 3
+	Source Sans 3	Source Sans 3
 3d	Space	Простор
 	Space After Paragraph	Размак након пасуса
 	Space Before Paragraph	Размак пре пасуса
@@ -3791,7 +3791,7 @@ effect	Soft	Меко
 	Spectrum Gradients	Градијенти спектра
 	Spiral	Спирала
 	Spiral Tool	Алат спирала
-	Split Complementary	Подијељене комплементарне
+	Split Complementary	Подељене комплементарне
 	Split Freeform Line	Раздвоји линију слободног облика
 	Split Into Grid	Подели у мрежу
 @msg	Split Into Grid: select paths large enough for the grid	Подели у мрежу: изаберите путање довољно велике за мрежу
@@ -3843,7 +3843,7 @@ effect	Soft	Меко
 	Stroke options	Опције потеза
 	Stroke Weight	Дебљина потеза
 	Stroke When Editable	Потез кад се може уређивати
-	Stroke: click for swatches, Shift-click for the color mixer	Потез: кликните за узорке боја, Схифт-клик за миксер боја
+	Stroke: click for swatches, Shift-click for the color mixer	Потез: кликните за узорке боја, Shift-клик за миксер боја
 	Style Attributes	Атрибути стила
 	Style Attributes (Entity References)	Атрибути стила (референце ентитета)
 	Style Name:	Назив стила:
@@ -3868,7 +3868,7 @@ file-filter	SVG Compressed	Компримирани SVG
 	SVG Profile:	SVG профил:
 	Swallowtail	Ластин реп
 	Swap Fill and Stroke	Замени испуну и потез
-	Swap Fill and Stroke (Shift+X)	Замени испуну и потез (Схифт+X)
+	Swap Fill and Stroke (Shift+X)	Замени испуну и потез (Shift+X)
 	Swap start and end arrowheads	Замени почетни и крајњи врх стрелице
 	Swap the selected object for the file, keeping its place and transform	Замени изабрани објекат датотеком, задржавајући његово место и трансформацију
 	Swatch Conflict	Конфликт узорака боја
@@ -3923,7 +3923,7 @@ file-filter	Swatch libraries	Библиотеке узорака боја
 swatch	Tan	Жутосмеђа
 @msg	Targa files are RGB: colorModel rgb	Targa датотеке су RGB: colorModel rgb
 	Target Contents	Циљај садржај
-	Tate-chu-yoko	Тате-цху-yoko
+	Tate-chu-yoko	Tate-chu-yoko
 swatch	Teal	Тиркизна
 	Technical Drawing	Технички цртеж
 	Temperature/Tint…	Температура/прелив…
@@ -3987,7 +3987,7 @@ file-filter	Templates	Предлошци
 @msg	the export returned unreadable data	извоз је вратио нечитљиве податке
 @msg	the export wrote no file	извоз није записао датотеку
 @msg	the file holds only a placeholder page, not its art (it was saved without PDF compatibility): save it again with PDF compatibility on, or as PDF or SVG	датотека садржи само заменску страницу, а не свој цртеж (сачувана је без PDF компатибилности): поново је сачувајте с укљученом PDF компатибилношћу или као PDF или SVG
-	The file is too large to read in full, so only its first part is listed.	Датотека је превелика за потпуно читање, па је наведен само њен први дио.
+	The file is too large to read in full, so only its first part is listed.	Датотека је превелика за потпуно читање, па је наведен само њен први део.
 @msg	the file stopped being read (please report this bug)	читање датотеке је престало (молимо пријавите ову грешку)
 @msg	the file was read up to an error ({why}): what follows it was left out	датотека је прочитана до грешке ({why}): оно што следи је изостављено
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	Датотека записује типке и модификаторе као кодове. Проверите предложена значења и одговорите на кодове који још нису познати.
@@ -4134,14 +4134,14 @@ file-filter	Templates	Предлошци
 @msg	tool (a tool id) is required	tool (ID алата) је обавезан
 	Tool Option	Опција алата
 	Tool Options…	Опције алата…
-@msg	tool shortcuts must be a single key (optionally with Shift)	пречице алата морају бити једна типка (по жељи са Схифтом)
+@msg	tool shortcuts must be a single key (optionally with Shift)	пречице алата морају бити једна типка (по жељи са Shift-ом)
 	Toolbar: Add Tool	Трака с алатима: додај алат
 	Toolbar: Advanced / Basic	Трака с алатима: напредно / основно
 	Toolbar: Remove Tool	Трака с алатима: уклони алат
 	Toolbar: Reset	Трака с алатима: врати на почетно
 	Toolbar: Show Controls	Трака с алатима: прикажи контроле
 	Toolbar: Single/Double Column	Трака с алатима: једна/две колоне
-	Tools take a single key (optionally with Shift)	Алати примају једну типку (по жељи са Схифтом)
+	Tools take a single key (optionally with Shift)	Алати примају једну типку (по жељи са Shift-ом)
 	Top in Front	Врх напред
 	Top Left:	Горе лево:
 	Top Right:	Горе десно:
@@ -4354,7 +4354,7 @@ diagnostics	ui	интерфејс
 	Variable Font	Варијабилни фонт
 	Variable Options	Опције варијабле
 	Variable Options…	Опције варијабле…
-	Variable Width Profile	Профил промјењиве ширине
+	Variable Width Profile	Профил променљиве ширине
 @msg	variables are locked	варијабле су закључане
 @msg	variables that aren't text were left out: {kinds}	изостављене су варијабле које нису текст: {kinds}
 	Variation	Варијација
@@ -4460,7 +4460,7 @@ swatch	White, Black	Бела, црна
 	Wrinkle	Набор
 	Wrinkle Tool	Алат за набирање
 	Write Layers	Запиши слојеве
-	Writes, moves or deletes files	Записује, премјешта или брише датотеке
+	Writes, moves or deletes files	Записује, премешта или брише датотеке
 @msg	x and y must be finite	x и y морају бити коначни
 @msg	x and y must be provided together	x и y морају се навести заједно
 @msg	x and y must both be numbers	x и y морају оба бити бројеви
@@ -4546,9 +4546,9 @@ swatch	Yellow Green	Жуто-зелена
 @plural	{n} object highlighted|{n} objects highlighted	Истакнут {n} објекат|Истакнута {n} објекта|Истакнуто {n} објеката
 	{n} objects selected	Изабрано објеката: {n}
 @plural	{n} Object|{n} Objects	{n} објекат|{n} објекта|{n} објеката
-@plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} дио датотеке није прочитан|{n} дела датотеке нису прочитана|{n} делова датотеке није прочитано
+@plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} део датотеке није прочитан|{n} дела датотеке нису прочитана|{n} делова датотеке није прочитано
 @plural	{n} PR|{n} PRs	{n} PR|{n} PR-а|{n} PR-ова
-@plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} пречица је додијељена више пута|{n} пречице су додијељене више пута|{n} пречица је додијељено више пута
+@plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} пречица је додељена више пута|{n} пречице су додељене више пута|{n} пречица је додељено више пута
 @plural	{n} star|{n} stars	{n} звездица|{n} звездице|{n} звездица
 @plural	{n} stroke|{n} strokes	{n} потез|{n} потеза|{n} потеза
 	{pages} in all, {count} per copy	Укупно {pages}, {count} по копији

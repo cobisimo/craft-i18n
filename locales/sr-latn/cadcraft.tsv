@@ -7,8 +7,8 @@
 #   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
-# Clean room: every entry was written from the plain meaning of the English text in ordinary
-# computing vocabulary. No other product's localisation, string table or translated UI was
+# Clean room: transliterated from locales/sr/cadcraft.tsv
+# No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
 	Aligned	Poravnato
@@ -816,7 +816,7 @@ menu	Modify	Izmene
 	Restore Layer State	Vrati stanje slojeva
 	Reverse zoom direction	Obrni smer zumiranja
 	Revision Cloud	Oblak revizije
-	Revolve	Rotaciono tijelo
+	Revolve	Rotaciono telo
 	Run Script...	Pokreni skriptu...
 	S	S
 	Sample output	Primer izlaza
@@ -827,12 +827,12 @@ menu	Modify	Izmene
 	Save Block	Sačuvaj blok
 	Save Block As	Sačuvaj blok kao
 	Save cancelled: {path} was not changed.	Čuvanje je otkazano: {path} nije promenjen.
-	Save changes to block "{name}"?	Sačuvati promjene u bloku „{name}”?
-	Save changes to {name}?	Sačuvati promjene u {name}?
+	Save changes to block "{name}"?	Sačuvati promene u bloku „{name}”?
+	Save changes to {name}?	Sačuvati promene u {name}?
 	Save Layer State	Sačuvaj stanje slojeva
 	Save Layout as Template	Sačuvaj raspored kao šablon
 	Save new drawings as	Sačuvaj nove crteže kao
-	Save Reference Edits	Sačuvaj izmjene reference
+	Save Reference Edits	Sačuvaj izmene reference
 	Save State	Sačuvaj stanje
 	Saved Path	Sačuvana putanja
 	Saving {name} will remove content	Čuvanje dokumenta {name} ukloniće sadržaj
@@ -962,7 +962,7 @@ menu	Modify	Izmene
 	Snap type	Vrsta hvatanja
 	Snap X spacing	Razmak hvatanja po X
 	Snap, grid, polar tracking and Dynamic Input:	Hvatanje, mreža, polarno praćenje i dinamički unos:
-	Solid Editing	Uređivanje punih tijela
+	Solid Editing	Uređivanje punih tela
 	Specified origin	Navedeno ishodište
 	Specify a point	Zadajte tačku
 	Specify a scale for the hatch pattern	Zadajte razmeru uzorka šrafure
@@ -1139,12 +1139,12 @@ menu	Modify	Izmene
 	The aperture is how near the cursor must come to a point for an object snap to find it.	Otvor određuje koliko blizu tački kursor mora doći da bi je hvatanje objekata pronašlo.
 	The current file doesn't look whole, so {name} stays as it is and the current file will be replaced.	Trenutna datoteka izgleda nepotpuno, pa {name} ostaje neizmenjen, a trenutna datoteka će biti zamenjena.
 	The current file is kept as {name} until the next save.	Trenutna datoteka se čuva kao {name} do sledećeg čuvanja.
-	There is nothing here yet.	Ovdje još nema ničega.
+	There is nothing here yet.	Ovde još nema ničega.
 	This drawing	Ovaj crtež
 	This format can't keep these objects yet: {objects}.	Ovaj format još ne može da zadrži ove objekte: {objects}.
-	Time-sensitive right-click: a quick click is Enter, holding opens the menu	Desni klik osjetljiv na vreme: brzi klik je Enter, držanje otvara meni
+	Time-sensitive right-click: a quick click is Enter, holding opens the menu	Desni klik osetljiv na vreme: brzi klik je Enter, držanje otvara meni
 	To get started, create or open a drawing.	Za početak kreirajte ili otvorite crtež.
-	Toggle PICKADD (off: each pick replaces the selection)	Uključi/isključi PICKADD (isključeno: svaki izbor zamjenjuje izbor)
+	Toggle PICKADD (off: each pick replaces the selection)	Uključi/isključi PICKADD (isključeno: svaki izbor zamenjuje izbor)
 	Toggle PICKADD (on: picks add to the selection)	Uključi/isključi PICKADD (uključeno: odabiri se dodaju u izbor)
 	Tolerance...	Tolerancija...
 	Tool Bar	Traka s alatima
@@ -1160,7 +1160,7 @@ menu	Modify	Izmene
 	Turn Off Layer	Isključi sloj
 	Turn On Layer	Uključi sloj
 	Turn Quick Properties off (QPMODE)	Isključi brza svojstva (QPMODE)
-	Turned off, a right-click while a command runs always opens the shortcut menu.	Kad je isključeno, desni klik dok se naredba izvršava uvijek otvara kontekstni meni.
+	Turned off, a right-click while a command runs always opens the shortcut menu.	Kad je isključeno, desni klik dok se naredba izvršava uvek otvara kontekstni meni.
 	Type a command	Upišite naredbu
 	Type an alias name.	Unesite naziv aliasa.
 	Type text; Enter starts a new paragraph	Upišite tekst; Enter započinje novi pasus
@@ -1178,7 +1178,7 @@ menu	Modify	Izmene
 	Unlock viewport	Otključaj prozor prikaza
 	Unmerge Cells	Razdvoji spojene ćelije
 	Unreferenced	Nereferencirano
-	Unresolved	Neriješeno
+	Unresolved	Nerešeno
 	Unsaved Layer State	Nesačuvano stanje slojeva
 	Update Data Links	Ažuriraj veze s podacima
 	US Survey Feet	Američke geodetske stope
@@ -1220,7 +1220,7 @@ menu	View	Prikaz
 	Window selection color:	Boja izbora prozorom:
 	Wipeout	Prekrivanje
 	Working Set	Radni skup
-	Workspace Switching	Promjena radnog prostora
+	Workspace Switching	Promena radnog prostora
 	Write Block	Zapiši blok
 	X offset (mm)	X pomeraj (mm)
 	Xline	Konstrukcijska linija

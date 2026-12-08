@@ -816,7 +816,7 @@ menu	Modify	Измене
 	Restore Layer State	Врати стање слојева
 	Reverse zoom direction	Обрни смер зумирања
 	Revision Cloud	Облак ревизије
-	Revolve	Ротационо тијело
+	Revolve	Ротационо тело
 	Run Script...	Покрени скрипту...
 	S	С
 	Sample output	Пример излаза
@@ -827,12 +827,12 @@ menu	Modify	Измене
 	Save Block	Сачувај блок
 	Save Block As	Сачувај блок као
 	Save cancelled: {path} was not changed.	Чување је отказано: {path} није промењен.
-	Save changes to block "{name}"?	Сачувати промјене у блоку „{name}”?
-	Save changes to {name}?	Сачувати промјене у {name}?
+	Save changes to block "{name}"?	Сачувати промене у блоку „{name}”?
+	Save changes to {name}?	Сачувати промене у {name}?
 	Save Layer State	Сачувај стање слојева
 	Save Layout as Template	Сачувај распоред као шаблон
 	Save new drawings as	Сачувај нове цртеже као
-	Save Reference Edits	Сачувај измјене референце
+	Save Reference Edits	Сачувај измене референце
 	Save State	Сачувај стање
 	Saved Path	Сачувана путања
 	Saving {name} will remove content	Чување документа {name} уклониће садржај
@@ -962,7 +962,7 @@ menu	Modify	Измене
 	Snap type	Врста хватања
 	Snap X spacing	Размак хватања по X
 	Snap, grid, polar tracking and Dynamic Input:	Хватање, мрежа, поларно праћење и динамички унос:
-	Solid Editing	Уређивање пуних тијела
+	Solid Editing	Уређивање пуних тела
 	Specified origin	Наведено исходиште
 	Specify a point	Задајте тачку
 	Specify a scale for the hatch pattern	Задајте размеру узорка шрафуре
@@ -1139,12 +1139,12 @@ menu	Modify	Измене
 	The aperture is how near the cursor must come to a point for an object snap to find it.	Отвор одређује колико близу тачки курсор мора доћи да би је хватање објеката пронашло.
 	The current file doesn't look whole, so {name} stays as it is and the current file will be replaced.	Тренутна датотека изгледа непотпуно, па {name} остаје неизмењен, а тренутна датотека ће бити замењена.
 	The current file is kept as {name} until the next save.	Тренутна датотека се чува као {name} до следећег чувања.
-	There is nothing here yet.	Овдје још нема ничега.
+	There is nothing here yet.	Овде још нема ничега.
 	This drawing	Овај цртеж
 	This format can't keep these objects yet: {objects}.	Овај формат још не може да задржи ове објекте: {objects}.
-	Time-sensitive right-click: a quick click is Enter, holding opens the menu	Десни клик осјетљив на време: брзи клик је Ентер, држање отвара мени
+	Time-sensitive right-click: a quick click is Enter, holding opens the menu	Десни клик осетљив на време: брзи клик је Ентер, држање отвара мени
 	To get started, create or open a drawing.	За почетак креирајте или отворите цртеж.
-	Toggle PICKADD (off: each pick replaces the selection)	Укључи/искључи PICKADD (искључено: сваки избор замјењује избор)
+	Toggle PICKADD (off: each pick replaces the selection)	Укључи/искључи PICKADD (искључено: сваки избор замењује избор)
 	Toggle PICKADD (on: picks add to the selection)	Укључи/искључи PICKADD (укључено: одабири се додају у избор)
 	Tolerance...	Толеранција...
 	Tool Bar	Трака с алатима
@@ -1160,7 +1160,7 @@ menu	Modify	Измене
 	Turn Off Layer	Искључи слој
 	Turn On Layer	Укључи слој
 	Turn Quick Properties off (QPMODE)	Искључи брза својства (QPMODE)
-	Turned off, a right-click while a command runs always opens the shortcut menu.	Кад је искључено, десни клик док се наредба извршава увијек отвара контекстни мени.
+	Turned off, a right-click while a command runs always opens the shortcut menu.	Кад је искључено, десни клик док се наредба извршава увек отвара контекстни мени.
 	Type a command	Упишите наредбу
 	Type an alias name.	Унесите назив алиаса.
 	Type text; Enter starts a new paragraph	Упишите текст; Ентер започиње нови пасус
@@ -1178,7 +1178,7 @@ menu	Modify	Измене
 	Unlock viewport	Откључај прозор приказа
 	Unmerge Cells	Раздвоји спојене ћелије
 	Unreferenced	Нереференцирано
-	Unresolved	Неријешено
+	Unresolved	Нерешено
 	Unsaved Layer State	Несачувано стање слојева
 	Update Data Links	Ажурирај везе с подацима
 	US Survey Feet	Америчке геодетске стопе
@@ -1220,7 +1220,7 @@ menu	View	Приказ
 	Window selection color:	Боја избора прозором:
 	Wipeout	Прекривање
 	Working Set	Радни скуп
-	Workspace Switching	Промјена радног простора
+	Workspace Switching	Промена радног простора
 	Write Block	Запиши блок
 	X offset (mm)	X померај (mm)
 	Xline	Конструкцијска линија

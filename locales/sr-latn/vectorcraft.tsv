@@ -7,8 +7,8 @@
 #   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
-# Clean room: every entry was written from the plain meaning of the English text in ordinary
-# computing vocabulary. No other product's localisation, string table or translated UI was
+# Clean room: transliterated from locales/sr/vectorcraft.tsv
+# No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
 	Add Anchor Point Tool	Alatka za dodavanje sidrišne tačke
@@ -515,7 +515,7 @@ swatch	[Registration]	[Registracija]
 	Add Used Colors	Dodaj korištene boje
 	Additional Fonts Folder	Dodatni folder fontova
 	Additional Plug-ins Folder	Dodatni folder dodataka
-	Adjust Adjoining Width Points	Podesi susjedne tačke širine
+	Adjust Adjoining Width Points	Podesi susedne tačke širine
 	Adjust Color Balance…	Podesi balans boja…
 	Adjust Colors	Podesi boje
 	Adjust Options:	Opcije podešavanja:
@@ -1852,7 +1852,7 @@ swatch	Green	Zelena
 	Highlight Substituted Glyphs	Istakni zamenjene glifove
 	Highlight Variable	Istakni varijablu
 	Highlight:	Isticanje:
-	History States	Stanja historije
+	History States	Stanja istorije
 	Hold	Zadrži
 3d	Hollow	Šuplje
 	Horizon Height:	Visina horizonta:
@@ -2487,7 +2487,7 @@ swatch	Magenta	Magenta
 @msg	no graphic style `{n}`	nema grafičkog stila `{n}`
 	No graphic styles	Nema grafičkih stilova
 	No Group	Bez grupe
-@msg	no history to clear	nema historije za brisanje
+@msg	no history to clear	nema istorije za brisanje
 	No images	Nema slika
 @msg	no interaction in progress	nema interakcije u toku
 	No items in this library match “{query}”.	Nijedna stavka u ovoj biblioteci ne odgovara „{query}”.
@@ -2586,7 +2586,7 @@ swatch	Magenta	Magenta
 	not known yet	još nije poznato
 	Not read	Nije pročitano
 	Not read: a limit was reached	Nije pročitano: dostignuto je ograničenje
-	Not valid UTF-8: unreadable bytes were replaced	Nije važeći UTF-8: nečitljivi bajtovi su zamijenjeni
+	Not valid UTF-8: unreadable bytes were replaced	Nije važeći UTF-8: nečitljivi bajtovi su zamenjeni
 	Note Paper…	Papir za beleške…
 	Note:	Napomena:
 @msg	nothing encoded	ništa nije kodirano
@@ -2684,7 +2684,7 @@ swatch	Ocean	Okean
 	Open a document to preview its pages	Otvorite dokument da pregledate njegove stranice
 	Open a document to see its artboards.	Otvorite dokument da vidite njegove radne ploče.
 	Open a document to see its graphic styles.	Otvorite dokument da vidite njegove grafičke stilove.
-	Open a document to see its history.	Otvorite dokument da vidite njegovu historiju.
+	Open a document to see its history.	Otvorite dokument da vidite njegovu istoriju.
 	Open a document to see its swatches.	Otvorite dokument da vidite njegove uzorke boja.
 @msg	open a document with data sets	otvorite dokument sa skupovima podataka
 	Open Document	Otvori dokument
@@ -2821,9 +2821,9 @@ imageTrace	Outline	Obris
 	Paragraph Style	Stil pasusa
 	Paragraph Style Options	Opcije stila pasusa
 	Paragraph Symbol	Simbol pasusa
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Dio Artcrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, Jetbrains Mono (OFL). Ikone: Lucide (ISC) + VectorCraft.
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Dio Artcrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, Jetbrains Mono, Noto Sans SC (OFL). Ikone: Lucide (ISC) + VectorCraft.
-@msg	part of the program isn't valid PostScript text	dio programa nije važeći PostScript tekst
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Deo Artcrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono (OFL). Ikone: Lucide (ISC) + VectorCraft.
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Deo Artcrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikone: Lucide (ISC) + VectorCraft.
+@msg	part of the program isn't valid PostScript text	deo programa nije važeći PostScript tekst
 	Paste Design	Zalepi dizajn
 	Paste in Back	Zalepi pozadi
 	Paste in Front	Zalepi ispred
@@ -3221,7 +3221,7 @@ diagnostics	render	iscrtavanje
 	Replace Symbol	Zameni simbol
 	Replace With Font	Zameni fontom
 	Replace “{name}”, the file this document was opened from?	Zameniti „{name}”, datoteku iz koje je ovaj dokument otvoren?
-	Replaces the saved preset of that name.	Zamjenjuje sačuvani predložak tog naziva.
+	Replaces the saved preset of that name.	Zamenjuje sačuvani predložak tog naziva.
 	Report copied	Izveštaj kopiran
 	Require a password to open the document	Zahtevaj lozinku za otvaranje dokumenta
 	Reset all 3D settings to their defaults.	Vrati sve 3D postavke na podrazumevane vrednosti.
@@ -3500,7 +3500,7 @@ swatch	Sand	Pesak
 @msg	select a linked image: an embedded one has no file	izaberite povezanu sliku: ugrađena nema datoteku
 @msg	select a Live Paint group	izaberite grupu živog bojenja
 @msg	select a repeat	izaberite ponavljanje
-@msg	select a stroke with a variable width	izaberite potez s promjenjivom širinom
+@msg	select a stroke with a variable width	izaberite potez s promenljivom širinom
 @msg	select a symbol instance	izaberite instancu simbola
 	Select a text object	Izaberite tekstualni objekat
 	Select a text object to edit its character attributes.	Izaberite tekstualni objekat da uredite njegove atribute znakova.
@@ -3593,7 +3593,7 @@ swatch	Sand	Pesak
 	Set base color to the current color	Postavi osnovnu boju na trenutnu boju
 	Set Bounds	Postavi granice
 	Set Current Layer	Postavi trenutni sloj
-	Set History Limit…	Postavi ograničenje historije…
+	Set History Limit…	Postavi ograničenje istorije…
 	Set Keyboard Shortcut	Postavi prečicu na tastaturi
 	Set Mesh Point Color	Postavi boju tačke mreže
 	Set Preference	Postavi postavku
@@ -3791,7 +3791,7 @@ effect	Soft	Meko
 	Spectrum Gradients	Gradijenti spektra
 	Spiral	Spirala
 	Spiral Tool	Alat spirala
-	Split Complementary	Podijeljene komplementarne
+	Split Complementary	Podeljene komplementarne
 	Split Freeform Line	Razdvoji liniju slobodnog oblika
 	Split Into Grid	Podeli u mrežu
 @msg	Split Into Grid: select paths large enough for the grid	Podeli u mrežu: izaberite putanje dovoljno velike za mrežu
@@ -3987,7 +3987,7 @@ file-filter	Templates	Predlošci
 @msg	the export returned unreadable data	izvoz je vratio nečitljive podatke
 @msg	the export wrote no file	izvoz nije zapisao datoteku
 @msg	the file holds only a placeholder page, not its art (it was saved without PDF compatibility): save it again with PDF compatibility on, or as PDF or SVG	datoteka sadrži samo zamensku stranicu, a ne svoj crtež (sačuvana je bez PDF kompatibilnosti): ponovo je sačuvajte s uključenom PDF kompatibilnošću ili kao PDF ili SVG
-	The file is too large to read in full, so only its first part is listed.	Datoteka je prevelika za potpuno čitanje, pa je naveden samo njen prvi dio.
+	The file is too large to read in full, so only its first part is listed.	Datoteka je prevelika za potpuno čitanje, pa je naveden samo njen prvi deo.
 @msg	the file stopped being read (please report this bug)	čitanje datoteke je prestalo (molimo prijavite ovu grešku)
 @msg	the file was read up to an error ({why}): what follows it was left out	datoteka je pročitana do greške ({why}): ono što sledi je izostavljeno
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	Datoteka zapisuje tipke i modifikatore kao kodove. Proverite predložena značenja i odgovorite na kodove koji još nisu poznati.
@@ -4134,14 +4134,14 @@ file-filter	Templates	Predlošci
 @msg	tool (a tool id) is required	tool (ID alata) je obavezan
 	Tool Option	Opcija alata
 	Tool Options…	Opcije alata…
-@msg	tool shortcuts must be a single key (optionally with Shift)	prečice alata moraju biti jedna tipka (po želji sa Shiftom)
+@msg	tool shortcuts must be a single key (optionally with Shift)	prečice alata moraju biti jedna tipka (po želji sa Shift-om)
 	Toolbar: Add Tool	Traka s alatima: dodaj alat
 	Toolbar: Advanced / Basic	Traka s alatima: napredno / osnovno
 	Toolbar: Remove Tool	Traka s alatima: ukloni alat
 	Toolbar: Reset	Traka s alatima: vrati na početno
 	Toolbar: Show Controls	Traka s alatima: prikaži kontrole
 	Toolbar: Single/Double Column	Traka s alatima: jedna/dve kolone
-	Tools take a single key (optionally with Shift)	Alati primaju jednu tipku (po želji sa Shiftom)
+	Tools take a single key (optionally with Shift)	Alati primaju jednu tipku (po želji sa Shift-om)
 	Top in Front	Vrh napred
 	Top Left:	Gore levo:
 	Top Right:	Gore desno:
@@ -4354,7 +4354,7 @@ diagnostics	ui	interfejs
 	Variable Font	Varijabilni font
 	Variable Options	Opcije varijable
 	Variable Options…	Opcije varijable…
-	Variable Width Profile	Profil promjenjive širine
+	Variable Width Profile	Profil promenljive širine
 @msg	variables are locked	varijable su zaključane
 @msg	variables that aren't text were left out: {kinds}	izostavljene su varijable koje nisu tekst: {kinds}
 	Variation	Varijacija
@@ -4460,7 +4460,7 @@ swatch	White, Black	Bela, crna
 	Wrinkle	Nabor
 	Wrinkle Tool	Alat za nabiranje
 	Write Layers	Zapiši slojeve
-	Writes, moves or deletes files	Zapisuje, premješta ili briše datoteke
+	Writes, moves or deletes files	Zapisuje, premešta ili briše datoteke
 @msg	x and y must be finite	x i y moraju biti konačni
 @msg	x and y must be provided together	x i y moraju se navesti zajedno
 @msg	x and y must both be numbers	x i y moraju oba biti brojevi
@@ -4546,9 +4546,9 @@ swatch	Yellow Green	Žuto-zelena
 @plural	{n} object highlighted|{n} objects highlighted	Istaknut {n} objekat|Istaknuta {n} objekta|Istaknuto {n} objekata
 	{n} objects selected	Izabrano objekata: {n}
 @plural	{n} Object|{n} Objects	{n} objekat|{n} objekta|{n} objekata
-@plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} dio datoteke nije pročitan|{n} dela datoteke nisu pročitana|{n} delova datoteke nije pročitano
+@plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} deo datoteke nije pročitan|{n} dela datoteke nisu pročitana|{n} delova datoteke nije pročitano
 @plural	{n} PR|{n} PRs	{n} PR|{n} PR-a|{n} PR-ova
-@plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} prečica je dodijeljena više puta|{n} prečice su dodijeljene više puta|{n} prečica je dodijeljeno više puta
+@plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} prečica je dodeljena više puta|{n} prečice su dodeljene više puta|{n} prečica je dodeljeno više puta
 @plural	{n} star|{n} stars	{n} zvezdica|{n} zvezdice|{n} zvezdica
 @plural	{n} stroke|{n} strokes	{n} potez|{n} poteza|{n} poteza
 	{pages} in all, {count} per copy	Ukupno {pages}, {count} po kopiji
