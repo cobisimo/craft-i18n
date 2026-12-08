@@ -3033,7 +3033,7 @@ fontWeight	SemiBold	Полуподебљано
 	Sepia	Сепија
 	Serif	Са серифима
 	Sessions only	Само сесије
-	Set 	Скуп 
+	Set 	Скуп
 	Set 1	Скуп 1
 	Set 10	Скуп 10
 	Set 11	Скуп 11
@@ -3859,3 +3859,5 @@ navigator	Zoom	Увећање
 	Connectivity	Повезаност
 	Disc	Кружно суседство
 	Each	Сваки канал
+	It has been preserved. Editing panels or resetting the workspace will replace it.	Распоред је сачуван. Измена панела или враћање радног простора на подразумевано стање замениће га.
+	The saved panel layout could not be restored.	Није могуће вратити сачувани распоред панела.

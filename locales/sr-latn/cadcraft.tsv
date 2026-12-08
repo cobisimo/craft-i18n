@@ -71,8 +71,8 @@
 	Whole words	Samo cele reči
 
 # Untranslated source rows; remove # and supply a Serbian Cyrillic translation.
-	  Cancel  	  Otkaži  
-	  OK  	  U redu  
+	  Cancel  	  Otkaži
+	  OK  	  U redu
 	 or [	 ili [
 	* Wildcard Match	* Podudaranje džokera
 	*VARIES*	*RAZLIČITO*
@@ -1250,3 +1250,4 @@ menu	View	Prikaz
 	ΔLOC	ΔLOC
 	−LOC	−LOC
 	⌘↩ to finish	⌘↩ za završetak
+	Import GIS Data...	Uvezi GIS podatke...

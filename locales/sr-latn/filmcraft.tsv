@@ -108,7 +108,7 @@
 	 (removed from {list})	 (uklonjeno iz {list})
 	 (unavailable)	 (nedostupno)
 	 ({ch} output channels)	 ({ch} izlaznih kanala)
-	 and 	 i 
+	 and 	 i
 	 frames	 sličica
 	 seconds	 sekundi
 	 · {time} left	 · preostalo {time}
@@ -1994,7 +1994,7 @@
 	Post-roll:	Postrol:
 	Posterize Time	Posterizuj vreme
 	Postroll	Postrol
-	pre 	pre 
+	pre 	pre
 	Pre-Delay	Predkašnjenje
 	Pre-Fader	Pre fadera
 	Pre-roll:	Predrol:
@@ -3030,3 +3030,71 @@
 	✔ matches	✔ podudara se
 	✔ same file	✔ ista datoteka
 	✖ different file	✖ različita datoteka
+	Add Another Candle	Dodaj još jednu oznaku dubla
+	Add Script Mark	Dodaj oznaku scenarija
+	Add a mark at the Source playhead; cues the selected candle's source if needed	Dodaj oznaku na trenutnom položaju u izvoru; po potrebi postavlja izvor izabranog dubla na odgovarajući kadar
+	Add or edit Page on the selected line	Dodaj ili uredi broj stranice u izabranom redu
+	Add or edit Scene on the selected line	Dodaj ili uredi scenu u izabranom redu
+	Cancel relink	Otkaži ponovno povezivanje
+	Candle Color	Boja oznake dubla
+	Candle color	Boja oznake dubla
+	Cannot read script as UTF-8 text: {error}	Scenario nije moguće pročitati kao UTF-8 tekst: {error}
+	Cannot read script: {error}	Nije moguće pročitati scenario: {error}
+	Choose a script	Izaberite scenario
+	Choose linked take ({count})	Izaberite povezani dubl ({count})
+	Clear Offscreen	Ukloni oznaku „van kadra“
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	Kliknite da postavite izvor na označeni kadar; prevucite uz Command/Ctrl da pomerite oznaku u drugi red scenarija
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	Prevucite uz Command (Mac) ili Ctrl (Windows) da podesite dužinu oznake dubla
+	Confirm Same Footage and Relink	Potvrdi da je snimak isti i ponovo poveži
+	Create a script or import a plain-text script.	Napravite scenario ili ga uvezite kao običan tekst.
+	Delete Line	Izbriši red
+	Delete Mark	Izbriši oznaku
+	Double-click to edit Page	Dvokliknite da uredite broj stranice
+	Double-click to edit Scene	Dvokliknite da uredite scenu
+	Drag to change script wrapping	Prevucite da promenite prelom redova u scenariju
+	Drag to change the script's left margin	Prevucite da promenite levu marginu scenarija
+	Edit Line	Uredi red
+	FilmCraft cannot confirm this is the same footage used by linked Script takes.	FilmCraft ne može da potvrdi da je ovo isti snimak koji koriste povezani dublovi u scenariju.
+	Find in Project	Pronađi u projektu
+	Find in Script	Pronađi u scenariju
+	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	Ako je snimak isti, potvrdite ponovno povezivanje da biste sačuvali oznake. U suprotnom, otkažite i zamenite dublove u scenariju.
+	Import Text…	Uvezi tekst…
+	Insert Line Below	Umetni red ispod
+	Jump to {caption} label	Pređi na oznaku {caption}
+	Left margin	Leva margina
+	Line {current} of {total}	Red {current} od {total}
+	Mark Offscreen	Označi kao „van kadra“
+	Mark or clear the selected candle rows as off-screen	Postavi ili ukloni oznaku „van kadra“ u izabranim redovima dublova
+	Move Left	Pomeri ulevo
+	Move Right	Pomeri udesno
+	Next match (Enter)	Sledeći rezultat (Enter)
+	No matches	Nema rezultata
+	Open Script	Otvori scenario
+	Plain text .txt supported.	Podržane su .txt datoteke sa običnim tekstom.
+	Plain-text script	Scenario u običnom tekstu
+	Previous match (Shift+Enter)	Prethodni rezultat (Shift+Enter)
+	Relink canceled; Script marks were preserved.	Ponovno povezivanje je otkazano. Oznake scenarija su sačuvane.
+	Replace and Clear Marks	Zameni i ukloni oznake
+	Replace take?	Želite li da zamenite dubl?
+	Replace the take and clear its marks?	Želite li da zamenite dubl i uklonite njegove oznake?
+	Review Script marks	Pregledaj oznake scenarija
+	Script	Scenario
+	Script Thumbnail Back	Prethodna sličica scenarija
+	Script Thumbnail Forward	Sledeća sličica scenarija
+	Script section copied	Odeljak scenarija je kopiran
+	Script settings	Podešavanja scenarija
+	Script text exceeds the 4 MiB import limit	Tekst scenarija premašuje ograničenje uvoza od 4 MiB
+	Script text needs room for five leading setup lines	Na početku teksta scenarija mora biti mesta za pet uvodnih redova
+	Search text	Pretraži tekst
+	Set selected candle rows to the current color; right-click for palette	Postavi trenutnu boju za izabrane redove dublova; desni klik otvara paletu
+	Show line numbers	Prikaži brojeve redova
+	Show row colors	Prikaži boje redova
+	Take	Dubl
+	Text size	Veličina teksta
+	This replacement could be different footage. Old script marks would point to the wrong frames.	Zamena možda nije isti snimak. Stare oznake scenarija bi upućivale na pogrešne kadrove.
+	Thumbnail size	Veličina sličica
+	Toggle Script Offscreen	Postavi ili ukloni oznaku „van kadra“ u scenariju
+	Untitled Script	Neimenovani scenario
+	Wrap margin	Margina preloma redova
+	{current} of {count}	{current} od {count}
+	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	Preostalo je za pregled: {n} klipova povezanih sa scenarijem. Izaberite svaki preostali izvor da ga ponovo povežete.
