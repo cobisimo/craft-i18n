@@ -130,11 +130,11 @@
 	0 fastest, 8 smallest	0 najbrže, 8 najmanje
 	10 Bit Black Point	10-bitna crna tačka
 	10 Bit White Point	10-bitna bela tačka
-	105mm Prime	105 mm prime
+	105mm Prime	105 mm fiksni objektiv
 	29.97 fps Drop-Frame	29,97 fps s preskakanjem sličica
 	29.97 fps Non Drop-Frame	29,97 fps bez preskakanja sličica
 	32 bit float	32-bitni pokretni zarez
-	35mm Prime	35 mm prime
+	35mm Prime	35 mm fiksni objektiv
 	3D Roll	3D kotrljanje
 	3D Rotate	3D rotacija
 	3D Spin	3D okretanje
@@ -157,7 +157,7 @@
 	AAC Audio 48 kHz 320 kbps	AAC zvuk 48 kHz 320 kbps
 	AAF Export Settings	Postavke izvoza AAF
 	AAF…	AAF…
-	About FilmCraft	O Filmcraftu
+	About FilmCraft	O FilmCraft-u
 	Accent Color	Boja naglaska
 	Accessible color contrast	Pristupačan kontrast boja
 	Action and Title Safe Areas	Sigurna područja za akciju i naslove
@@ -1039,7 +1039,7 @@
 	Film Emulation	Emulacija filma
 	Film Roll	Filmska rolna
 	FilmCraft always composites in linear light	FilmCraft uvek kompozitira u linearnom svetlu
-	FilmCraft Graphics Template	Grafički predložak Filmcrafta
+	FilmCraft Graphics Template	Grafički predložak FilmCraft-a
 	FilmCraft Help…	Pomoć za FilmCraft…
 	FilmCraft hit an error	FilmCraft je naišao na grešku
 	FilmCraft keeps the rest of the RAM free for other applications.	FilmCraft ostavlja ostatak RAM-a slobodnim za druge aplikacije.
@@ -1230,8 +1230,8 @@
 	Hardware (AV1 has no software encoder)	Hardver (AV1 nema softverski koder)
 	Hardware (H.265 has no software encoder)	Hardver (H.265 nema softverski koder)
 	Hardware decoding	Hardversko dekodiranje
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Hardversko dekodiranje: Automatski koristi video dekoder sistema (VideoToolbox na macOS-u, Media Foundation na Windowsu, VA-API za H.264 i HEVC na Linuxu) za tokove koje podržava, a Filmcraftov vlastiti dekoder za sve ostalo ili ako hardver zakaže. Mediji koji su već otvoreni zadržavaju svoj dekoder dok se ponovo ne otvore.
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Hardversko dekodiranje: Automatski koristi video dekoder sistema (VideoToolbox na macOS-u, Media Foundation na Windowsu, VA-API ili NVDEC za H.264 i HEVC na Linuxu) za tokove koje podržava, a Filmcraftov vlastiti dekoder za sve ostalo ili ako hardver zakaže. Mediji koji su već otvoreni zadržavaju svoj dekoder dok se ponovo ne otvore.
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Hardversko dekodiranje: Automatski koristi video dekoder sistema (VideoToolbox na macOS-u, Media Foundation na Windowsu, VA-API za H.264 i HEVC na Linuxu) za tokove koje podržava, a FilmCraft-ov vlastiti dekoder za sve ostalo ili ako hardver zakaže. Mediji koji su već otvoreni zadržavaju svoj dekoder dok se ponovo ne otvore.
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Hardversko dekodiranje: Automatski koristi video dekoder sistema (VideoToolbox na macOS-u, Media Foundation na Windowsu, VA-API ili NVDEC za H.264 i HEVC na Linuxu) za tokove koje podržava, a FilmCraft-ov vlastiti dekoder za sve ostalo ili ako hardver zakaže. Mediji koji su već otvoreni zadržavaju svoj dekoder dok se ponovo ne otvore.
 	HD Anamorphic 1080 (1.333)	HD anamorfno 1080 (1,333)
 	HDR	HDR
 	HDR Graphics White (Nits)	HDR bela za grafiku (nita)
@@ -1371,7 +1371,7 @@
 	Iris Round	Okrugli iris
 	Iris Shape	Oblik irisa
 	JetBrains Mono	Jetbrains Mono
-	Join the ArtCraft Discord (discord.gg/artcraft)	Pridružite se ArtCraft Discordu (discord.gg/artcraft)
+	Join the ArtCraft Discord (discord.gg/artcraft)	Pridružite se ArtCraft Discord-u (discord.gg/artcraft)
 	Join Through Edits	Spoji prolazne rezove
 	JPEG	JPEG
 	JPEG Sequence	JPEG sekvenca
@@ -1758,7 +1758,7 @@
 	No matching text.	Nema odgovarajućeg teksta.
 	No Motion	Bez pokreta
 	No multi-camera clip at the playhead	Nema klipa s više kamera na glavi za reprodukciju
-	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Nema instaliranih dodataka. Promene će stupiti na snagu pri sledećem pokretanju Filmcrafta.
+	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Nema instaliranih dodataka. Promene će stupiti na snagu pri sledećem pokretanju FilmCraft-a.
 	No saved guide templates.	Nema sačuvanih predložaka vođica.
 	No Scroll	Bez pomeranja
 	No templates match.	Nijedan predložak ne odgovara.
@@ -1777,8 +1777,8 @@
 	not available in this session	nije dostupno u ovoj sesiji
 	Not matched yet	Još nije upareno
 	Not Now	Ne sada
-	Not supported by FilmCraft's encoders yet	Filmcraftovi koderi to još ne podržavaju
-	Not supported in FilmCraft yet	Još nije podržano u Filmcraftu
+	Not supported by FilmCraft's encoders yet	FilmCraft-ovi koderi to još ne podržavaju
+	Not supported in FilmCraft yet	Još nije podržano u FilmCraft-u
 	Notch 1	Zarez 1
 	Notch 2	Zarez 2
 	Notch 3	Zarez 3
@@ -1942,13 +1942,13 @@
 	Plates	Ploče
 	Play after rendering previews	Reprodukuj nakon iscrtavanja pregleda
 	Play Around	Reprodukuj okolo
-	Play Around Edit (Space loops, Shift+K once)	Reprodukuj oko reza (Razmak ponavlja, Shift+K jednom)
+	Play Around Edit (Space loops, Shift+K once)	Reprodukuj oko reza (Space ponavlja, Shift+K jednom)
 	Play audio while scrubbing in Source and Program Monitors	Reprodukuj zvuk pri prelasku u izvornom i programskom monitoru
 	Play from Playhead to Out Point	Reprodukuj od glave za reprodukciju do izlazne tačke
 	Play In to Out	Reprodukuj od ulaza do izlaza
 	Play In to Out with Preroll/Postroll	Reprodukuj od ulaza do izlaza s predrolom/postrolom
 	Play Source	Reprodukuj izvor
-	Play-Stop Toggle (Space)	Prekidač reprodukcije i zaustavljanja (Razmak)
+	Play-Stop Toggle (Space)	Prekidač reprodukcije i zaustavljanja (Space)
 	Play/Stop	Reprodukuj/zaustavi
 	Playback Resolution	Rezolucija reprodukcije
 	Playback starts the pre-roll before the playhead (or the In point); with In/Out marked, recording punches in and out there.	Reprodukcija počinje predrolom pre glave za reprodukciju (ili ulazne tačke); s označenim ulazom/izlazom, snimanje se tamo uključuje i isključuje.
@@ -2178,7 +2178,7 @@
 	Reveal Log Files…	Prikaži datoteke zapisnika…
 	Reveal Nested Sequence	Prikaži ugnežđenu sekvencu
 	Reveal Original Image	Otkrij originalnu sliku
-	Reveal Project in Finder…	Prikaži projekat u Finderu…
+	Reveal Project in Finder…	Prikaži projekat u Finder-u…
 	Reveal Sequence in Project	Prikaži sekvencu u projektu
 	Reverb	Reverb
 	Reverb Amount	Količina reverba
@@ -2246,7 +2246,7 @@
 	Save Preset	Sačuvaj predložak
 	Save preset as:	Sačuvaj predložak kao:
 	Save Project	Sačuvaj projekat
-	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	Sačuvano kao grafički predložak Filmcrafta (.fcgt) u vašem folderu predložaka.
+	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	Sačuvano kao grafički predložak FilmCraft-a (.fcgt) u vašem folderu predložaka.
 	Saved preset “{name}”	Sačuvan predložak „{name}”
 	Saved template {path}	Sačuvan predložak {path}
 	Saves the view, columns, sort, thumbnail and font size.	Čuva prikaz, kolone, sortiranje, sličicu i veličinu fonta.

@@ -786,7 +786,7 @@ menu	Modify	Измене
 	Recover...	Опорави...
 	Rectangular Array	Правоугаони низ
 	Rectangular snap	Правоугаоно хватање
-	Redo (⇧⌘Z)	Понови (⇧⌘З)
+	Redo (⇧⌘Z)	Понови (⇧⌘Z)
 	Redraw	Поново исцртај
 	Reference Manager	Управитељ референци
 	Reference Name	Назив референце
@@ -797,7 +797,7 @@ menu	Modify	Измене
 	Region/Mass Properties	Својства регије/масе
 	Reinitialize	Поново иницијализирај
 	Relative to last segment	У односу на посљедњи сегмент
-	Release the 3D mouse to calibrate its resting position	Пустите 3Д миш да калибрирате његов положај мировања
+	Release the 3D mouse to calibrate its resting position	Пустите 3D миш да калибрирате његов положај мировања
 	Reload All	Поново учитај све
 	Remove Leader	Уклони показну линију
 	Remove the viewport override	Уклони замену за прозор приказа
@@ -808,7 +808,7 @@ menu	Modify	Измене
 	Rename...	Преименуј...
 	Repeat {command}	Понови {command}
 	Replace Block...	Замени блок...
-	Replacement text	Реплацемент text
+	Replacement text	Текст за замену
 	Requires a point (x,y, @dx,dy or @d<a).	Потребна је тачка (x,y, @dx,dy или @д<а).
 	Reset keeps the interface language.	Враћање на почетно задржава језик интерфејса.
 	Reset Palettes	Врати палете на почетно
@@ -820,7 +820,7 @@ menu	Modify	Измене
 	Run Script...	Покрени скрипту...
 	S	С
 	Sample output	Пример излаза
-	Save (⌘S)	Сачувај (⌘С)
+	Save (⌘S)	Сачувај (⌘S)
 	Save alias	Сачувај алиас
 	Save Anyway	Ипак сачувај
 	Save As...	Сачувај као...
@@ -843,10 +843,10 @@ menu	Modify	Измене
 	Search for layer	Тражи слој
 	Search for parameter	Тражи параметар
 	Search for pattern	Тражи узорак
-	Searches the current space.	Сеарцхес тхе цуррент спаце.
+	Searches the current space.	Претражи текући простор.
 	Second and next points:	Друга и следеће тачке:
-	Select 2D polyline	Изаберите 2Д полилинију
-	Select a 2D polyline.	Изаберите 2Д полилинију.
+	Select 2D polyline	Изаберите 2D полилинију
+	Select a 2D polyline.	Изаберите 2D полилинију.
 	Select a block reference.	Изаберите референцу блока.
 	Select a circle or arc.	Изаберите круг или лук.
 	Select a closed polyline	Изаберите затворену изломљену линију
@@ -956,8 +956,8 @@ menu	Modify	Измене
 	Single...	Једно...
 	Snap and Grid	Хватање и мрежа
 	Snap Mode	Начин хватања
-	Snap Mode (F9)	Начин хватања (Ф9)
-	Snap On (F9)	Хватање укључено (Ф9)
+	Snap Mode (F9)	Начин хватања (F9)
+	Snap On (F9)	Хватање укључено (F9)
 	Snap Overrides	Замене хватања
 	Snap type	Врста хватања
 	Snap X spacing	Размак хватања по X
@@ -1133,7 +1133,7 @@ menu	Modify	Измене
 	Text override	Замена текста
 	Text style	Стил текста
 	Text Style...	Стил текста...
-	Text to find	Text то финд
+	Text to find	Текст за претрагу
 	Thaw All Layers	Одмрзни све слојеве
 	Thaw Layer	Одмрзни слој
 	The aperture is how near the cursor must come to a point for an object snap to find it.	Отвор одређује колико близу тачки курсор мора доћи да би је хватање објеката пронашло.
@@ -1165,7 +1165,7 @@ menu	Modify	Измене
 	Type an alias name.	Унесите назив алиаса.
 	Type text; Enter starts a new paragraph	Упишите текст; Ентер започиње нови пасус
 	UCS Icon	Икона KKS
-	Undo (⌘Z)	Поништи (⌘З)
+	Undo (⌘Z)	Поништи (⌘Z)
 	Unisolate Layer	Прекини изолацију слоја
 	Unitless	Без јединица
 	Units Conversion	Претварање јединица

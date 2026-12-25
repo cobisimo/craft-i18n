@@ -1042,7 +1042,7 @@ cameraRaw	Developing {name}	Obrada snimka {name}
 	Difference Clouds	Oblaci razlike
 	Diffuse	Rasipanje
 	Diffuse…	Rasipanje…
-	Diffusion Dither	Difuzni dither
+	Diffusion Dither	Difuzni diter
 	Dimensions:	Dimenzije:
 	Direction of Stroke	Smer poteza
 	DirectX 12	DirectX 12
@@ -2437,7 +2437,7 @@ cameraRaw	Paint Overlay	Prekrivač pri slikanju
 	Path to Illustrator…	Putanja u Illustrator…
 	Paths to Illustrator	Putanje u Illustrator
 	Paths to Illustrator…	Putanje u Illustrator…
-	Pattern Dither	Dither šarom
+	Pattern Dither	Diter šarom
 	Pattern Fill…	Ispuna uzorkom…
 	Pattern Overlay	Prekrivanje šarom
 	Pattern Overlay…	Prekrivanje šarom…
@@ -3493,8 +3493,8 @@ fontWeight	Thin	Tanko
 	Tilt Scale	Razmera nagiba
 	Tilt X	Nagib X
 	Tilt Y	Nagib Y
-	Tilt-Shift	Tilt-shift
-	Tilt-Shift…	Tilt-shift…
+	Tilt-Shift	Nagib-Shift
+	Tilt-Shift…	Nagib-Shift…
 	Timing	Vreme izvršavanja
 cameraRaw	Tint	Preliv
 	Tiny	Sićušno

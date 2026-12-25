@@ -808,7 +808,7 @@ menu	Modify	Izmene
 	Rename...	Preimenuj...
 	Repeat {command}	Ponovi {command}
 	Replace Block...	Zameni blok...
-	Replacement text	Replacement text
+	Replacement text	Tekst za zamenu
 	Requires a point (x,y, @dx,dy or @d<a).	Potrebna je tačka (x,y, @dx,dy ili @d<a).
 	Reset keeps the interface language.	Vraćanje na početno zadržava jezik interfejsa.
 	Reset Palettes	Vrati palete na početno
@@ -843,7 +843,7 @@ menu	Modify	Izmene
 	Search for layer	Traži sloj
 	Search for parameter	Traži parametar
 	Search for pattern	Traži uzorak
-	Searches the current space.	Searches the current space.
+	Searches the current space.	Pretraži tekući prostor.
 	Second and next points:	Druga i sledeće tačke:
 	Select 2D polyline	Izaberite 2D poliliniju
 	Select a 2D polyline.	Izaberite 2D poliliniju.
@@ -1133,7 +1133,7 @@ menu	Modify	Izmene
 	Text override	Zamena teksta
 	Text style	Stil teksta
 	Text Style...	Stil teksta...
-	Text to find	Text to find
+	Text to find	Tekst za pretragu
 	Thaw All Layers	Odmrzni sve slojeve
 	Thaw Layer	Odmrzni sloj
 	The aperture is how near the cursor must come to a point for an object snap to find it.	Otvor određuje koliko blizu tački kursor mora doći da bi je hvatanje objekata pronašlo.

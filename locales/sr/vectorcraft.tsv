@@ -468,7 +468,7 @@ swatch	[Registration]	[Регистрација]
 	A4	A4
 	A5	A5
 	A6	A6
-	About VectorCraft	О Вецторцрафту
+	About VectorCraft	О VectorCraft-у
 	above	изнад
 	Above Text	Изнад текста
 	Absolute Position	Апсолутни положај
@@ -592,7 +592,7 @@ swatch	Amber	Јантар
 	Appearance Panel	Панел изгледа
 	Appearance panel	Панел изгледа
 	Applied Filters	Примењени филтери
-	Applies the next time VectorCraft starts.	Примењује се при следећем покретању Вецторцрафта.
+	Applies the next time VectorCraft starts.	Примењује се при следећем покретању VectorCraft-а.
 	Applies when the linked file is relinked or updated.	Примењује се кад се повезана датотека поново повеже или ажурира.
 	Apply Brush	Примени четкицу
 	Apply Effect	Примени ефекат
@@ -725,7 +725,7 @@ swatch	Black	Црна
 	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	Црна и бела остају какве јесу. Тамне боје постају сене боје потеза, а светле боје њене нијансе.
 	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	Црна постаје боја потеза, а бела остаје бела. Остале боје постају нијансе боје потеза према светлини.
 	Black Outline	Црни обрис
-	BLANK DOCUMENT PRESETS	ПРЕДЛОШЦИ PRAZNIH DOKUMENATA
+	BLANK DOCUMENT PRESETS	ПРЕДЛОШЦИ ПРАЗНИХ ДОКУМЕНАТА
 	Bleed	Напуст
 	Bleed:	Напуст:
 	Bleeds	Напусти
@@ -834,7 +834,7 @@ swatch	Brown	Смеђа
 	Center on Artboard	Центрирај на радној плочи
 	Center-Justified Tab	Табулатор поравнат по средини
 	Chalk & Charcoal…	Креда и угљен…
-	Change Screen Mode (F)	Промени начин приказа екрана (Ф)
+	Change Screen Mode (F)	Промени начин приказа екрана (F)
 	Change to Artboard Rulers	Пребаци на равнала радне плоче
 	Change to Global Rulers	Пребаци на глобална равнала
 	Change to Left-to-Right Layout	Пребаци на распоред с лева надесно
@@ -1169,7 +1169,7 @@ swatch	Cyan Green	Цијан-зелена
 	Default Actions	Подразумеване акције
 	Default Figure	Подразумеване бројке
 	Default Fill and Stroke	Подразумевана испуна и потез
-	Default Fill and Stroke (D)	Подразумевана испуна и потез (Д)
+	Default Fill and Stroke (D)	Подразумевана испуна и потез (D)
 	Default Graphic Style	Подразумевани графички стил
 	Default Language	Подразумевани језик
 	Default Printer	Подразумевани штампач
@@ -1278,7 +1278,7 @@ swatch	Cyan Green	Цијан-зелена
 	Distribute Objects:	Распореди објекте:
 	Distribute Spacing	Распореди размак
 	Distribute Spacing:	Распореди размак:
-	Dither:	Дитхеринг:
+	Dither:	Дитеринг:
 	Divide Horizontally Into	Подели хоризонтално на
 @msg	divide into 1 to {MAX_PIECES} slices	поделите на 1 до {MAX_PIECES} исечака
 	Divide Objects Below	Подели објекте испод
@@ -1386,7 +1386,7 @@ swatch	Cyan Green	Цијан-зелена
 	DXF Options	DXF опције
 	DXF Options Dialog	Дијалог DXF опција
 	Each Design Represents:	Сваки дизајн представља:
-	Each entry of the file is matched to a VectorCraft tool, command or panel. Check the matches and answer what is left.	Сваки унос датотеке упарује се с алатом, наредбом или панелом Вецторцрафта. Проверите упаривања и одговорите на остатак.
+	Each entry of the file is matched to a VectorCraft tool, command or panel. Check the matches and answer what is left.	Сваки унос датотеке упарује се с алатом, наредбом или панелом VectorCraft-а. Проверите упаривања и одговорите на остатак.
 	Each page prints as one image, at the document's raster effects resolution.	Свака страница се штампа као једна слика, у резолуцији растерских ефеката документа.
 	Earth Tones	Земљани тонови
 	Ease In	Ублажи улаз
@@ -1928,7 +1928,7 @@ effect	Horizontal	Хоризонтално
 	In Tangent Handles	Улазне тангентне ручке
 	In the File	У датотеци
 	In the selected objects	У изабраним објектима
-	In VectorCraft	У Вецторцрафту
+	In VectorCraft	У VectorCraft-у
 	Include all profiles	Укључи све профиле
 	Include All Subdirectories	Укључи све поддиректорије
 	Include Blacks with CMY:	Укључи црне с CMY:
@@ -1969,9 +1969,9 @@ swatch	Indigo	Индиго
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	инсталирање с путање није доступно на webu; проследите модул као `dataBase64`
 	Intensity:	Интензитет:
 	Intent:	Намера:
-	Internal CSS	Interни CSS
+	Internal CSS	Интерни CSS
 @msg	internal error in `{cmd}`: {msg} (the document was left as it was before; please report this bug)	интерна грешка у `{cmd}`: {msg} (документ је остао какав је био; молимо пријавите ову грешку)
-@msg	Internal error: {msg} (please report this bug)	Interна грешка: {msg} (молимо пријавите ову грешку)
+@msg	Internal error: {msg} (please report this bug)	Интерна грешка: {msg} (молимо пријавите ову грешку)
 @msg	internal error: {msg} (please report this bug)	интерна грешка: {msg} (молимо пријавите ову грешку)
 	Intertwine	Intertwine
 @msg	Invalid dimension distance	Неважећа удаљеност коте
@@ -2009,8 +2009,8 @@ swatch	Indigo	Индиго
 @msg	it has too many values in a row	има превише вредности у реду
 @msg	it has too much text	има превише текста
 @msg	it has {_1}, which VectorCraft doesn't read from it yet	садржи {_1}, што VectorCraft још не чита из ње
-@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	користи `{at}`, што PostScript читач Вецторцрафта не познаје
-@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	користи `{at}`, што PostScript читач Вецторцрафта не познаје, у {procs}
+@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	користи `{at}`, што PostScript читач VectorCraft-а не познаје
+@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	користи `{at}`, што PostScript читач VectorCraft-а не познаје, у {procs}
 @msg	its editing data doesn't say where its art is	њени подаци за уређивање не говоре где јој је цртеж
 @msg	its editing data doesn't say where its artboard is	њени подаци за уређивање не говоре где јој је радна плоча
 @msg	its editing data has no layers	њени подаци за уређивање немају слојеве
@@ -2032,8 +2032,8 @@ mark-style	Japanese	Јапански
 	JavaScript Files	JavaScript датотеке
 	JavaScript:	JavaScript:
 @msg	join needs open paths	спајање захтева отворене путање
-	Join Our Discord	Придружите се нашем Дисцорду
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Придружите се ArtCraft заједници на Дисцорду (discord.gg/artcraft)
+	Join Our Discord	Придружите се нашем Discord-у
+	Join the ArtCraft community on Discord (discord.gg/artcraft)	Придружите се ArtCraft заједници на Discord-у (discord.gg/artcraft)
 	Join the lines of each paragraph	Споји редове сваког пасуса
 	Join Tool	Алат за спајање
 	Joins	Спојеви
@@ -2188,7 +2188,7 @@ swatch	Lime	Лимета
 	Load Texture…	Учитај текстуру…
 	Load Variable Library…	Учитај библиотеку варијабли…
 	Loaded Texture	Учитана текстура
-@msg	Loading VectorCraft…	Учитавање Вецторцрафта…
+@msg	Loading VectorCraft…	Учитавање VectorCraft-а…
 	Loads native code	Учитава изворни код
 	Local Libraries	Локалне библиотеке
 	Locate Library…	Пронађи библиотеку…
@@ -2319,7 +2319,7 @@ swatch	Magenta	Магента
 	More Align options	Више опција поравнања
 	More Options	Више опција
 	More Paragraph options	Више опција пасуса
-	More Pathfinder options	Више опција Патхфиндера
+	More Pathfinder options	Више опција Pathfinder-а
 	More Settings	Више поставки
 	Mosaic Tiles…	Мозаик плочице…
 	Move All Objects	Помери све објекте
@@ -2821,8 +2821,8 @@ imageTrace	Outline	Обрис
 	Paragraph Style	Стил пасуса
 	Paragraph Style Options	Опције стила пасуса
 	Paragraph Symbol	Симбол пасуса
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Део Артцрафта. MIT OR Apache-2.0. Фонтови: Source Sans 3, Inter, JetBrains Mono (OFL). Иконе: Lucide (ISC) + VectorCraft.
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Део Артцрафта. MIT OR Apache-2.0. Фонтови: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Иконе: Lucide (ISC) + VectorCraft.
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Део ArtCraft-а. MIT OR Apache-2.0. Фонтови: Source Sans 3, Inter, JetBrains Mono (OFL). Иконе: Lucide (ISC) + VectorCraft.
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Део ArtCraft-а. MIT OR Apache-2.0. Фонтови: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Иконе: Lucide (ISC) + VectorCraft.
 @msg	part of the program isn't valid PostScript text	део програма није важећи PostScript текст
 	Paste Design	Залепи дизајн
 	Paste in Back	Залепи позади
@@ -2839,10 +2839,10 @@ imageTrace	Outline	Обрис
 	Path Eraser Tool	Алат гумица за путање
 @msg	path is already closed	путања је већ затворена
 	Path Length	Дужина путање
-	Pathfinder	Патхфиндер
-	Pathfinder Options…	Опције Патхфиндера…
+	Pathfinder	Pathfinder
+	Pathfinder Options…	Опције Pathfinder-а…
 @id	pathfinder.add	Уједини
-	Pathfinders:	Патхфиндери:
+	Pathfinders:	Pathfinder-и:
 @msg	paths contain invalid coordinates	путање садрже неважеће координате
 @msg	paths: give at least one file	paths: наведите барем једну датотеку
 	Paths: {paths}    Anchors: {anchors}    Colors: {colors}	Путање: {paths}    Сидра: {anchors}    Боје: {colors}
@@ -3211,7 +3211,7 @@ diagnostics	render	исцртавање
 	Reorder Artboards	Промени редослед радних плоча
 	Repeat Objects	Понови објекте
 	Repeat Options	Опције понављања
-	Repeat Pathfinder	Понови Патхфиндер
+	Repeat Pathfinder	Понови Pathfinder
 	Repeat Tab	Понављајући табулатор
 	Repeat {name}	Понови {name}
 	Repeating	Понављање
@@ -3352,8 +3352,8 @@ swatch	Sand	Песак
 	Save Document Info…	Сачувај информације о документу…
 	Save each artboard to a separate file	Сачувај сваку радну плочу у засебну датотеку
 	Save Export Preset	Сачувај предложак извоза
-	Save for Office Documents	Сачувај за Оффице документе
-	Save for Office Documents…	Сачувај за Оффице документе…
+	Save for Office Documents	Сачувај за Office документе
+	Save for Office Documents…	Сачувај за Office документе…
 	Save for Web	Сачувај за web
 	Save for Web Presets	Предлошци Сачувај за web
 	Save for Web Preview	Преглед Сачувај за web
@@ -3817,7 +3817,7 @@ effect	Soft	Меко
 	Standard:	Стандардно:
 	Star Tool	Алат звезда
 	Start arrowhead	Почетни врх стрелице
-	Start from VectorCraft Defaults	Почни од подразумеваних поставки Вецторцрафта
+	Start from VectorCraft Defaults	Почни од подразумеваних поставки VectorCraft-а
 	Start Global Edit	Започни глобално уређивање
 	Start Tile	Почетна плочица
 	Start:	Почетак:
@@ -4008,8 +4008,8 @@ file-filter	Templates	Предлошци
 @msg	the image's pixels can't be read	пиксели слике се не могу прочитати
 @msg	the image's pixels don't match its size	пиксели слике не одговарају њеној величини
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	Кључна боја постаје боја потеза. Остале боје померају нијансу за исти износ и задржавају засићење и светлину.
-@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Последње покретање Вецторцрафта завршило је на {name} пре него што се појавио прозор, па је покренут на {summary}. Да поново покушате тај графички процесор, промените Поставке › Перформансе › Графички процесор или покрените с постављеним WGPU_BACKEND
-@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Последње покретање Вецторцрафта завршило је док је излиставао графичке процесоре, па је покренут на {summary} само с OpenGL-ом. Да поново покушате друге графичке позадинске системе, промените Поставке › Перформансе › Графички процесор или покрените с постављеним WGPU_BACKEND
+@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Последње покретање VectorCraft-а завршило је на {name} пре него што се појавио прозор, па је покренут на {summary}. Да поново покушате тај графички процесор, промените Поставке › Перформансе › Графички процесор или покрените с постављеним WGPU_BACKEND
+@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Последње покретање VectorCraft-а завршило је док је излиставао графичке процесоре, па је покренут на {summary} само с OpenGL-ом. Да поново покушате друге графичке позадинске системе, промените Поставке › Перформансе › Графички процесор или покрените с постављеним WGPU_BACKEND
 @msg	the layer has no objects to clip by	слој нема објеката за исецање
 @msg	the layer or group is locked	слој или група је закључан
 @msg	the layer to flatten into is hidden	слој у који се спљоштава је скривен
@@ -4366,7 +4366,7 @@ diagnostics	ui	интерфејс
 	VectorCraft	VectorCraft
 	VectorCraft copies the fonts to {folder}.	VectorCraft копира фонтове у {folder}.
 	VectorCraft Default	VectorCraft подразумевано
-	VectorCraft Defaults	Подразумеване поставке Вецторцрафта
+	VectorCraft Defaults	Подразумеване поставке VectorCraft-а
 	VectorCraft didn't quit normally last time. These documents had unsaved changes:	VectorCraft се прошли пут није нормално затворио. Ови документи су имали несачуване промене:
 	VectorCraft documents: one locked object, updated when the file changes.	VectorCraft документи: један закључани објекат, ажуриран кад се датотека промени.
 @msg	VectorCraft doesn't search other apps' or the system's folders: {path}	VectorCraft не претражује фолдере других апликација ни системске фолдере: {path}
@@ -4379,7 +4379,7 @@ diagnostics	ui	интерфејс
 	VectorCraft read this script without running it.	VectorCraft је прочитао ову скрипту без извршавања.
 	VectorCraft Swatches (.vcswatches)	VectorCraft узорци боја (.vcswatches)
 file-filter	VectorCraft Template	VectorCraft предложак
-@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	Фолдер Фонтови Вецторцрафта овде није постављен: постављају га десктоп апликација и vectorcraft-cli
+@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	Фолдер Фонтови VectorCraft-а овде није постављен: постављају га десктоп апликација и vectorcraft-cli
 	Vectors	Вектори
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	датотеке верзије {0} не могу се компримирати: компримиране датотеке отварају само верзија {COMPRESSED_SINCE} и новије
 	Version {version} — open-source vector illustration in pure Rust.	Верзија {version} — векторска илустрација отвореног кода у чистом Русту.

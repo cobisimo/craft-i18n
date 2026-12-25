@@ -2958,8 +2958,8 @@ scroll speed	Normal	Нормално
 #	Replace XMP metadata	
 #	Replaced	
 #	Replaced {n} on {pages}	
-	Replacement text	Реплацемент text
-review-suggestion	Replacement text	Реплацемент text
+	Replacement text	Текст за замену
+review-suggestion	Replacement text	Текст за замену
 #	Replacement: pages of {name}	
 #	Replaces the existing one on those pages.	
 #	Replacing images arrives on the web with image file pickers	
@@ -3607,7 +3607,7 @@ certificate	Subject	Тема
 #	Text recognition isn't installed: its models are missing (run `cargo xtask models`, or set PDFCRAFT_MODELS).	
 #	Text rendering	
 #	Text style	
-	Text to find	Text то финд
+	Text to find	Текст за претрагу
 #	Text to insert	
 #	Text to place	
 #	Text used as a clipping path cannot be moved with this selection.	

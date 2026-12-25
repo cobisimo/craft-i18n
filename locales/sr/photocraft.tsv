@@ -50,9 +50,9 @@
 	32 Bits/Channel	32 бита/канал
 	32-bit Preview Options	Опције 32-битног прегледа
 	32-bit Preview Options…	Опције 32-битног прегледа…
-	3D	3Д
-	3D LUT File	3Д LUT датотека
-	3D…	3Д…
+	3D	3D
+	3D LUT File	3D LUT датотека
+	3D…	3D…
 	4 x 4	4 x 4
 	4-up	По 4
 	5 by 5 Average	Просек 5 x 5
@@ -94,6 +94,7 @@
 	Adaptive Wide Angle	Прилагодљиви широки угао
 	Adaptive Wide Angle isn't open	Прилагодљиви широки угао није отворен
 	Adaptive Wide Angle…	Прилагодљиви широки угао…
+	Add  (hold {key} to subtract)	Додај  (држите {key} за одузимање)
 	Add a layer style	Додај стил слоја
 	Add a mask  (from the selection; {key} inverts)	Додај маску  (из селекције; {key} инвертује)
 	Add a mask  (from the selection; ⌥ inverts)	Додај маску  (из селекције; ⌥ инвертује)
@@ -502,7 +503,7 @@ cameraRaw	Cancelled {label}	Отказано: {label}
 	Chalk Area	Област креде
 	Change Find	Промени претрагу
 	Change Panel Group	Промени групу панела
-	Change Screen Mode  (F)	Промени режим екрана  (Ф)
+	Change Screen Mode  (F)	Промени режим екрана  (F)
 	Change To:	Промени у:
 	Changes have not been saved.	Измене нису сачуване.
 	Changes Saved	Измене су сачуване
@@ -815,7 +816,7 @@ cameraRaw	Contrast	Контраст
 	Create a new elliptical frame	Направи нови елиптични оквир
 	Create a new group	Направи нову групу
 	Create a new layer	Направи нови слој
-	Create a new layer  (⇧⌘N)	Направи нови слој  (⇧⌘Н)
+	Create a new layer  (⇧⌘N)	Направи нови слој  (⇧⌘N)
 	Create a new polygonal frame	Направи нови многоугаони оквир
 	Create a new rectangular frame	Направи нови правоугаони оквир
 	Create a new triangular frame	Направи нови троугаони оквир
@@ -956,7 +957,7 @@ cameraData	Date Taken	Датум снимања
 	Default colours (D)	Подразумеване боје (D)
 	Default Features	Подразумеване функције
 	Default Foreground and Background Colors	Подразумеване боје предњег плана и позадине
-	Default Foreground and Background Colors (D)	Подразумеване боје предњег плана и позадине (Д)
+	Default Foreground and Background Colors (D)	Подразумеване боје предњег плана и позадине (D)
 	Default Leaves	Подразумевано лишће
 	Default PhotoCraft Size	Подразумевана величина PhotoCraft-а
 	Default printer	Подразумевани штампач
@@ -1041,7 +1042,7 @@ cameraRaw	Developing {name}	Обрада снимка {name}
 	Difference Clouds	Облаци разлике
 	Diffuse	Расипање
 	Diffuse…	Расипање…
-	Diffusion Dither	Дифузни дитхер
+	Diffusion Dither	Дифузни дитер
 	Dimensions:	Димензије:
 	Direction of Stroke	Смер потеза
 	DirectX 12	DirectX 12
@@ -1124,7 +1125,7 @@ cameraRaw	Developing {name}	Обрада снимка {name}
 	Drag: draw freehand · Release on the start point: close	Превлачење: цртање слободном руком · Отпуштање на почетној тачки: затвори
 	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	Превлачење: цртање слободном руком · {alt}-клик: прави сегмент · Отпуштање на почетној тачки: затвори
 	Draw to modify the curve	Цртајте да измените криву
-	Draw with the Pen tool (P) or make a work path from a selection.	Цртајте алатком перо (П) или направите радну путању од селекције.
+	Draw with the Pen tool (P) or make a work path from a selection.	Цртајте алатком перо (P) или направите радну путању од селекције.
 	Drawn on the CPU: {reason}. Click for System Info.	Исцртано на процесору: {reason}. Кликните за информације о систему.
 	Driver: {driver}	Управљачки програм: {driver}
 	Drop an image or PSD anywhere to open it.	Превуците слику или PSD било где да бисте је отворили.
@@ -1437,7 +1438,7 @@ cameraData	Focal Length (35 mm)	Жижна даљина (35 mm)
 	Free Transform Path	Слободна трансформација путање
 	Freeform Pen Tool	Алатка слободно перо
 	Freeze Lasso	Ласо за замрзавање
-	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Ласо за замрзавање: превуците да замрзнете област, Alt-превлачење да је одмрзнете (Л)
+	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Ласо за замрзавање: превуците да замрзнете област, Alt-превлачење да је одмрзнете (L)
 	Freeze Mask	Замрзни маску
 	Frequency:	Фреквенција:
 	Fresco	Фреска
@@ -1607,7 +1608,7 @@ cameraRaw	Green	Зелена
 	Higher values follow only edges that contrast sharply with their surroundings	Веће вредности прате само ивице које су у оштром контрасту са околином
 	Highlight	Светло
 	Highlight Amount	Количина светла
-	Highlight Clipping Warning (O)	Упозорење о одсецању светла (О)
+	Highlight Clipping Warning (O)	Упозорење о одсецању светла (O)
 cameraRaw	Highlight Clipping Warning (O)	Упозорење о одсецању светлих тонова (O)
 	Highlight Color	Боја осветљења
 	Highlight Compression	Компресија светлих тонова
@@ -1929,8 +1930,8 @@ cameraRaw	Lights	Светли тонови
 	Liquify…	Течно изобличавање…
 	Live Preview	Преглед уживо
 	Load	Учитај
-	Load 3D LUT	Учитај 3Д LUT
-	Load 3D LUT…	Учитај 3Д LUT…
+	Load 3D LUT	Учитај 3D LUT
+	Load 3D LUT…	Учитај 3D LUT…
 	Load a keyboard shortcut set saved as .kys	Учитај скуп пречица сачуван као .kys
 	Load Actions…	Учитај радње…
 	Load Brush	Напуни четкицу
@@ -2433,10 +2434,10 @@ cameraRaw	Paint Overlay	Прекривач при сликању
 	Path Blur…	Замућење дуж путање…
 	Path operations	Операције с путањама
 	Path Selection Tool	Алатка за селекцију путање
-	Path to Illustrator…	Путања у Иллустратор…
-	Paths to Illustrator	Путање у Иллустратор
-	Paths to Illustrator…	Путање у Иллустратор…
-	Pattern Dither	Дитхер шаром
+	Path to Illustrator…	Путања у Illustrator…
+	Paths to Illustrator	Путање у Illustrator
+	Paths to Illustrator…	Путање у Illustrator…
+	Pattern Dither	Дитер шаром
 	Pattern Fill…	Испуна узорком…
 	Pattern Overlay	Прекривање шаром
 	Pattern Overlay…	Прекривање шаром…
@@ -2719,7 +2720,7 @@ layerLabel	Red	Црвена
 	Reduce Noise…	Смањи шум…
 	Reference point location	Положај референтне тачке
 	Refine Edge	Дотерај ивицу
-	Refine Edge Brush (R)	Четкица за дотеривање ивице (Р)
+	Refine Edge Brush (R)	Четкица за дотеривање ивице (R)
 	Refine Edge Brush Tool	Алатка четкица за дотеривање ивице
 	Refine Edge…	Дотерај ивицу…
 	Refine Hair	Дотерај косу
@@ -2877,7 +2878,7 @@ cameraRaw	Roundness	Заобљеност
 	Rule of Thirds	Правило трећина
 	Ruler Tool	Алатка лењир
 	Ruler Units	Јединице лењира
-	Rulers  (⌘R)	Лењири  (⌘Р)
+	Rulers  (⌘R)	Лењири  (⌘R)
 	Same folder	Иста фасцикла
 	Sample a pixel anywhere on the screen	Узоркујте пиксел било где на екрану
 	Sample All Layers	Узоркуј све слојеве
@@ -2978,7 +2979,7 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Seafoam	Морска пена
 	Search Brushes	Претражи четкице
 	Search commands	Претражи команде
-	Search commands (⌘K)	Претражи команде (⌘К)
+	Search commands (⌘K)	Претражи команде (⌘K)
 	Search commands, tools and panels	Претражи команде, алатке и панеле
 	Search commands, tools and panels…	Претражи команде, алатке и панеле…
 	Search fonts	Претражи фонтове
@@ -3087,7 +3088,7 @@ fontWeight	SemiBold	Полуподебљано
 	Settings from {name}; {count} not supported: {names}	Подешавања из {name}; {count} није подржано: {names}
 	Sgray	sGray
 	Shadow Amount	Количина сенки
-	Shadow Clipping Warning (U)	Упозорење о одсецању сенки (У)
+	Shadow Clipping Warning (U)	Упозорење о одсецању сенки (U)
 cameraRaw	Shadow Clipping Warning (U)	Упозорење о одсецању тамних тонова (U)
 	Shadow Color	Боја сенке
 	Shadow Intensity	Интензитет сенки
@@ -3362,6 +3363,7 @@ smartSvg	Stop syncing this Smart Object	Заустави синхронизац�
 	Stylized dabs from a history state	Стилизоване мрље из стања историје
 	Stylus Wheel	Точкић оловке
 	Subject Distance	Удаљеност објекта
+	Subtract  (hold {key} to add)	Одузимање  (држите {key} за додавање)
 	Subtract from	Одузми од
 	Subtract from Sample	Одузми од узорка
 	Subtract from selection  ({key})	Одузми од селекције  ({key})
@@ -3491,8 +3493,8 @@ fontWeight	Thin	Танко
 	Tilt Scale	Размера нагиба
 	Tilt X	Нагиб X
 	Tilt Y	Нагиб Y
-	Tilt-Shift	Тилт-схифт
-	Tilt-Shift…	Тилт-схифт…
+	Tilt-Shift	Нагиб-Shift
+	Tilt-Shift…	Нагиб-Shift…
 	Timing	Време извршавања
 cameraRaw	Tint	Прелив
 	Tiny	Сићушно

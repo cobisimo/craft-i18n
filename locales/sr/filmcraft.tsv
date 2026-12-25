@@ -125,20 +125,20 @@
 	(RGB) Input White Level	(RGB) улазни ниво беле
 	(RGB) Output Black Level	(RGB) излазни ниво црне
 	(RGB) Output White Level	(RGB) излазни ниво беле
-	+ Cmd	+ Цмд
-	+ Opt	+ Опт
+	+ Cmd	+ Cmd
+	+ Opt	+ Opt
 	0 fastest, 8 smallest	0 најбрже, 8 најмање
 	10 Bit Black Point	10-битна црна тачка
 	10 Bit White Point	10-битна бела тачка
-	105mm Prime	105 mm приме
+	105mm Prime	105 mm фиксни објектив
 	29.97 fps Drop-Frame	29,97 fps с прескакањем сличица
 	29.97 fps Non Drop-Frame	29,97 fps без прескакања сличица
 	32 bit float	32-битни покретни зарез
-	35mm Prime	35 mm приме
-	3D Roll	3Д котрљање
-	3D Rotate	3Д ротација
-	3D Spin	3Д окретање
-	3D Spinback	3Д окретање уназад
+	35mm Prime	35 mm фиксни објектив
+	3D Roll	3D котрљање
+	3D Rotate	3D ротација
+	3D Spin	3D окретање
+	3D Spinback	3D окретање уназад
 	4-Color Gradient	Градијент у 4 боје
 	5.1 Media	5.1 медији
 	5.1 Mixdown Type	Врста микса 5.1
@@ -157,7 +157,7 @@
 	AAC Audio 48 kHz 320 kbps	AAC звук 48 kHz 320 кбпс
 	AAF Export Settings	Поставке извоза AAF
 	AAF…	AAF…
-	About FilmCraft	О Филмцрафту
+	About FilmCraft	О FilmCraft-у
 	Accent Color	Боја нагласка
 	Accessible color contrast	Приступачан контраст боја
 	Action and Title Safe Areas	Сигурна подручја за акцију и наслове
@@ -183,7 +183,7 @@
 	Add keyframe	Додај кључну сличицу
 	Add Lumetri Color to clip	Додај Lumetri боје снимку
 	Add Marker	Додај маркер
-	Add Marker (M)	Додај маркер (М)
+	Add Marker (M)	Додај маркер (M)
 	Add media to your project. Drop files anywhere in the window, or choose a source below.	Додајте медије у пројекат. Превуците датотеке било где у прозор или изаберите извор испод.
 	Add New Caption Track…	Додај нову траку титлова…
 	Add Property…	Додај својство…
@@ -273,7 +273,7 @@
 	Apply Default Audio Transition	Примени подразумевани аудио прелаз
 	Apply Default Transitions	Примени подразумеване прелазе
 	Apply Default Transitions to Selection	Примени подразумеване прелазе на избор
-	Apply Default Transitions to Selection (Shift+D)	Примени подразумеване прелазе на избор (Схифт+Д)
+	Apply Default Transitions to Selection (Shift+D)	Примени подразумеване прелазе на избор (Shift+D)
 	Apply Default Video Transition	Примени подразумевани видео прелаз
 	Apply Guide Template	Примени предложак вођица
 	Apply Match	Примени подударање
@@ -401,7 +401,7 @@
 	Barn Doors	Крилца рефлектора
 	Bars and Tone	Траке и тон
 	Bars and Tone…	Траке и тон…
-	Basic 3D	Основни 3Д
+	Basic 3D	Основни 3D
 	Basic Correction	Основна корекција
 	Bass	Бас
 	Before First Track	Пре прве траке
@@ -574,13 +574,13 @@
 	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	Кликните ћелију Пречица наредбе и притисните типке да је доделите; + додаје још једну пречицу.
 	Click a key on the keyboard to see its shortcuts	Кликните типку на тастатури да видите њене пречице
 	Click in the Program monitor to place mask points (drag for curves); click the first point or press Enter to close	Кликните у програмски монитор да поставите тачке маске (превуците за криве); кликните прву тачку или притисните Ентер за затварање
-	Click to select all clips to the left in all tracks. Shift-click for a single track.	Кликните да одаберете све клипове лево на свим тракама. Схифт-клик за једну траку.
-	Click to select all clips to the right in all tracks. Shift-click for a single track.	Кликните да одаберете све клипове десно на свим тракама. Схифт-клик за једну траку.
-	Click to select, or click in empty space and drag to marquee select. Use Shift, Alt, and Ctrl for other options.	Кликните за избор или кликните у празан простор и превуците за избор оквиром. Користите Схифт, Алт и Цтрл за остале опције.
-	Click to select, or click in empty space and drag to marquee select. Use Shift, Opt, and Cmd for other options.	Кликните за избор или кликните у празан простор и превуците за избор оквиром. Користите Схифт, Опт и Цмд за остале опције.
-	Click to split a clip. Shift-click to split all tracks.	Кликните да раздвојите клип. Схифт-клик да раздвојите све траке.
-	Click to zoom in; Alt-click to zoom out.	Кликните за увећање; Алт-клик за умањење.
-	Click to zoom in; Opt-click to zoom out.	Кликните за увећање; Опт-клик за умањење.
+	Click to select all clips to the left in all tracks. Shift-click for a single track.	Кликните да одаберете све клипове лево на свим тракама. Shift-клик за једну траку.
+	Click to select all clips to the right in all tracks. Shift-click for a single track.	Кликните да одаберете све клипове десно на свим тракама. Shift-клик за једну траку.
+	Click to select, or click in empty space and drag to marquee select. Use Shift, Alt, and Ctrl for other options.	Кликните за избор или кликните у празан простор и превуците за избор оквиром. Користите Shift, Alt и Ctrl за остале опције.
+	Click to select, or click in empty space and drag to marquee select. Use Shift, Opt, and Cmd for other options.	Кликните за избор или кликните у празан простор и превуците за избор оквиром. Користите Shift, Opt и Cmd за остале опције.
+	Click to split a clip. Shift-click to split all tracks.	Кликните да раздвојите клип. Shift-клик да раздвојите све траке.
+	Click to zoom in; Alt-click to zoom out.	Кликните за увећање; Alt-клик за умањење.
+	Click to zoom in; Opt-click to zoom out.	Кликните за увећање; Opt-клик за умањење.
 	Client	Клијент
 	Clip	Одсеци
 	Clip Channel Format:	Формат канала клипа:
@@ -866,8 +866,8 @@
 	Drag inward to round the corners	Превуците према унутра да заоблите углове
 	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	Превуците ивицу музичког клипа да га ремиксујете на ново трајање на музички одговарајућим тактовима.
 	Drag to scroll the timeline.	Превуците за померање временске линије.
-	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	Превлачење: помери · Алт-клик: глатко/угао · Цмд-клик: избриши
-	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	Превлачење: помери · Алт-клик: глатко/угао · Цтрл-клик: избриши
+	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	Превлачење: помери · Alt-клик: глатко/угао · Cmd-клик: избриши
+	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	Превлачење: помери · Alt-клик: глатко/угао · Ctrl-клик: избриши
 	Drive	Диск
 	Drop media here to create sequence.	Испустите медије овде да креирате секвенцу.
 	Dry	Сухо
@@ -971,14 +971,14 @@
 	Export Audio	Извези звук
 	Export formats	Формати извоза
 	Export Frame	Извези сличицу
-	Export Frame (Shift+E)	Извези сличицу (Схифт+Е)
+	Export Frame (Shift+E)	Извези сличицу (Shift+E)
 	Export Frame: use Export mode (M6)	Извези сличицу: користите начин извоза (М6)
 	Export Markers as CSV…	Извези маркере као CSV…
 	Export presets	Предлошци извоза
 	Export Preset…	Предложак извоза…
 	Export the labels to a preset file…	Извези ознаке у датотеку предлошка…
-	Export: no file chosen (agents: export.presets.export {path, names})	Извоз: није изабрана датотека (агенти: export.пресетс.export {path, names})
-	Export: no file chosen (agents: shortcuts.export {path})	Извоз: није изабрана датотека (агенти: схортцутс.export {path})
+	Export: no file chosen (agents: export.presets.export {path, names})	Извоз: није изабрана датотека (агенти: export.presets.export {path, names})
+	Export: no file chosen (agents: shortcuts.export {path})	Извоз: није изабрана датотека (агенти: shortcuts.export {path})
 	Exported graphics template to {path}	Графички предложак извезен у {path}
 	Exporting	Извоз
 	Exporting {path}	Извоз {path}
@@ -1039,11 +1039,11 @@
 	Film Emulation	Емулација филма
 	Film Roll	Филмска ролна
 	FilmCraft always composites in linear light	FilmCraft увек композитира у линеарном светлу
-	FilmCraft Graphics Template	Графички предложак Филмцрафта
+	FilmCraft Graphics Template	Графички предложак FilmCraft-а
 	FilmCraft Help…	Помоћ за FilmCraft…
 	FilmCraft hit an error	FilmCraft је наишао на грешку
 	FilmCraft keeps the rest of the RAM free for other applications.	FilmCraft оставља остатак RAM-а слободним за друге апликације.
-	FilmCraft on getartcraft.com	FilmCraft на гетартцрафт.com
+	FilmCraft on getartcraft.com	FilmCraft на getartcraft.com
 	FilmCraft on GitHub	FilmCraft на Гитхубу
 	FilmCraft Project	FilmCraft пројекат
 	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	FilmCraft се неочекивано затворио док је „{name}” имао несачуване промене.
@@ -1154,7 +1154,7 @@
 	Go Forward	Иди напред
 	Go to Gap	Иди на празнину
 	Go to In	Иди на улаз
-	Go to In (Shift+I)	Иди на улаз (Схифт+И)
+	Go to In (Shift+I)	Иди на улаз (Shift+I)
 	Go to In Point	Иди на улазну тачку
 	Go to Next Caption Segment	Иди на следећи сегмент титла
 	Go to Next Edit Point	Иди на следећу тачку реза
@@ -1162,7 +1162,7 @@
 	Go to next keyframe	Иди на следећу кључну сличицу
 	Go to Next Marker	Иди на следећи маркер
 	Go to Out	Иди на излаз
-	Go to Out (Shift+O)	Иди на излаз (Схифт+О)
+	Go to Out (Shift+O)	Иди на излаз (Shift+O)
 	Go to Out Point	Иди на излазну тачку
 	Go to Previous Caption Segment	Иди на претходни сегмент титла
 	Go to Previous Edit Point	Иди на претходну тачку реза
@@ -1230,8 +1230,8 @@
 	Hardware (AV1 has no software encoder)	Хардвер (AV1 нема софтверски кодер)
 	Hardware (H.265 has no software encoder)	Хардвер (Х.265 нема софтверски кодер)
 	Hardware decoding	Хардверско декодирање
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Хардверско декодирање: Аутоматски користи видео декодер система (VideoToolbox на macOS-у, Медиа Фоундатион на Windowsu, VA-API за Х.264 и HEVC на Linuxu) за токове које подржава, а Филмцрафтов властити декодер за све остало или ако хардвер закаже. Медији који су већ отворени задржавају свој декодер док се поново не отворе.
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Хардверско декодирање: Аутоматски користи видео декодер система (VideoToolbox на macOS-у, Медиа Фоундатион на Windowsu, VA-API или NVDEC за Х.264 и HEVC на Linuxu) за токове које подржава, а Филмцрафтов властити декодер за све остало или ако хардвер закаже. Медији који су већ отворени задржавају свој декодер док се поново не отворе.
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Хардверско декодирање: Аутоматски користи видео декодер система (VideoToolbox на macOS-у, Медиа Фоундатион на Windowsu, VA-API за Х.264 и HEVC на Linuxu) за токове које подржава, а FilmCraft-ов властити декодер за све остало или ако хардвер закаже. Медији који су већ отворени задржавају свој декодер док се поново не отворе.
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Хардверско декодирање: Аутоматски користи видео декодер система (VideoToolbox на macOS-у, Медиа Фоундатион на Windowsu, VA-API или NVDEC за Х.264 и HEVC на Linuxu) за токове које подржава, а FilmCraft-ов властити декодер за све остало или ако хардвер закаже. Медији који су већ отворени задржавају свој декодер док се поново не отворе.
 	HD Anamorphic 1080 (1.333)	HD анаморфно 1080 (1,333)
 	HDR	HDR
 	HDR Graphics White (Nits)	HDR бела за графику (нита)
@@ -1305,8 +1305,8 @@
 	Import Image Sequence…	Увези секвенцу слика…
 	Import numbered stills as image sequences	Увози нумерисане фотографије као секвенце слика
 	Import Presets…	Увези предлошке…
-	Import: no file chosen (agents: export.presets.import {path})	Увоз: није изабрана датотека (агенти: export.пресетс.импорт {path})
-	Import: no file chosen (agents: shortcuts.import {path})	Увоз: није изабрана датотека (агенти: схортцутс.импорт {path})
+	Import: no file chosen (agents: export.presets.import {path})	Увоз: није изабрана датотека (агенти: export.presets.import {path})
+	Import: no file chosen (agents: shortcuts.import {path})	Увоз: није изабрана датотека (агенти: shortcuts.import {path})
 	Imported “{name}”	Увезено „{name}”
 	Impulse	Импулс
 	in	улаз
@@ -1371,7 +1371,7 @@
 	Iris Round	Округли ирис
 	Iris Shape	Облик ириса
 	JetBrains Mono	Јетбраинс Моно
-	Join the ArtCraft Discord (discord.gg/artcraft)	Придружите се ArtCraft Дисцорду (дисцорд.gg/артцрафт)
+	Join the ArtCraft Discord (discord.gg/artcraft)	Придружите се ArtCraft Discord-у (discord.gg/artcraft)
 	Join Through Edits	Споји пролазне резове
 	JPEG	JPEG
 	JPEG Sequence	JPEG секвенца
@@ -1521,10 +1521,10 @@
 	Mark Clip	Означи клип
 	Mark In	Означи улаз
 	Mark In (Hover Scrub)	Означи улаз (преглед при преласку)
-	Mark In (I)	Означи улаз (И)
+	Mark In (I)	Означи улаз (I)
 	Mark Out	Означи излаз
 	Mark Out (Hover Scrub)	Означи излаз (преглед при преласку)
-	Mark Out (O)	Означи излаз (О)
+	Mark Out (O)	Означи излаз (O)
 	Mark Selection	Означи избор
 	Mark Split	Означи поделу
 	Marker	Маркер
@@ -1758,7 +1758,7 @@
 	No matching text.	Нема одговарајућег текста.
 	No Motion	Без покрета
 	No multi-camera clip at the playhead	Нема клипа с више камера на глави за репродукцију
-	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Нема инсталираних додатака. Промене ће ступити на снагу при следећем покретању Филмцрафта.
+	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Нема инсталираних додатака. Промене ће ступити на снагу при следећем покретању FilmCraft-а.
 	No saved guide templates.	Нема сачуваних предложака вођица.
 	No Scroll	Без померања
 	No templates match.	Ниједан предложак не одговара.
@@ -1777,8 +1777,8 @@
 	not available in this session	није доступно у овој сесији
 	Not matched yet	Још није упарено
 	Not Now	Не сада
-	Not supported by FilmCraft's encoders yet	Филмцрафтови кодери то још не подржавају
-	Not supported in FilmCraft yet	Још није подржано у Филмцрафту
+	Not supported by FilmCraft's encoders yet	FilmCraft-ови кодери то још не подржавају
+	Not supported in FilmCraft yet	Још није подржано у FilmCraft-у
 	Notch 1	Зарез 1
 	Notch 2	Зарез 2
 	Notch 3	Зарез 3
@@ -1942,13 +1942,13 @@
 	Plates	Плоче
 	Play after rendering previews	Репродукуј након исцртавања прегледа
 	Play Around	Репродукуј около
-	Play Around Edit (Space loops, Shift+K once)	Репродукуј око реза (Размак понавља, Схифт+К једном)
+	Play Around Edit (Space loops, Shift+K once)	Репродукуј око реза (Space понавља, Shift+K једном)
 	Play audio while scrubbing in Source and Program Monitors	Репродукуј звук при преласку у изворном и програмском монитору
 	Play from Playhead to Out Point	Репродукуј од главе за репродукцију до излазне тачке
 	Play In to Out	Репродукуј од улаза до излаза
 	Play In to Out with Preroll/Postroll	Репродукуј од улаза до излаза с предролом/постролом
 	Play Source	Репродукуј извор
-	Play-Stop Toggle (Space)	Прекидач репродукције и заустављања (Размак)
+	Play-Stop Toggle (Space)	Прекидач репродукције и заустављања (Space)
 	Play/Stop	Репродукуј/заустави
 	Playback Resolution	Резолуција репродукције
 	Playback starts the pre-roll before the playhead (or the In point); with In/Out marked, recording punches in and out there.	Репродукција почиње предролом пре главе за репродукцију (или улазне тачке); с означеним улазом/излазом, снимање се тамо укључује и искључује.
@@ -2178,7 +2178,7 @@
 	Reveal Log Files…	Прикажи датотеке записника…
 	Reveal Nested Sequence	Прикажи угнежђену секвенцу
 	Reveal Original Image	Откриј оригиналну слику
-	Reveal Project in Finder…	Прикажи пројекат у Финдеру…
+	Reveal Project in Finder…	Прикажи пројекат у Finder-у…
 	Reveal Sequence in Project	Прикажи секвенцу у пројекту
 	Reverb	Реверб
 	Reverb Amount	Количина реверба
@@ -2246,7 +2246,7 @@
 	Save Preset	Сачувај предложак
 	Save preset as:	Сачувај предложак као:
 	Save Project	Сачувај пројекат
-	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	Сачувано као графички предложак Филмцрафта (.fcgt) у вашем фолдеру предложака.
+	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	Сачувано као графички предложак FilmCraft-а (.fcgt) у вашем фолдеру предложака.
 	Saved preset “{name}”	Сачуван предложак „{name}”
 	Saved template {path}	Сачуван предложак {path}
 	Saves the view, columns, sort, thumbnail and font size.	Чува приказ, колоне, сортирање, сличицу и величину фонта.
@@ -2284,7 +2284,7 @@
 	Select a clip to grade	Изаберите клип за градирање
 	Select a clip to see its properties	Изаберите клип да видите његова својства
 	Select a clip to view its metadata.	Изаберите клип да видите његове метаподатке.
-	Select a graphic clip, or use the Type tool (T) on the Program monitor	Изаберите графички клип или користите алат за текст (Т) на програмском монитору
+	Select a graphic clip, or use the Type tool (T) on the Program monitor	Изаберите графички клип или користите алат за текст (T) на програмском монитору
 	Select a layer to edit its properties.	Изаберите слој да уредите његова својства.
 	Select All Matching	Изабери све одговарајуће
 	Select All Project Items	Изабери све ставке пројекта
@@ -2463,7 +2463,7 @@
 	SMPTE HD bars with 1 kHz reference tone	SMPTE HD траке с референтним тоном 1 kHz
 	Snap in Program Monitor	Хватање у програмском монитору
 	Snap in Timeline	Хватање на временској линији
-	Snap in Timeline (S)	Хватање на временској линији (С)
+	Snap in Timeline (S)	Хватање на временској линији (S)
 	Snap playhead in Timeline when Snap is enabled	Хватај главу за репродукцију на временској линији кад је хватање омогућено
 	Snap to grid	Прилепи уз мрежу
 	Social Vertical 1080×1920	Вертикално за друштвене мреже 1080×1920
@@ -2777,7 +2777,7 @@
 	Twirl Center	Средиште ковитлаца
 	Twirl Radius	Полупречник ковитлаца
 	Twist Smoother	Заглађивач увртања
-	Type a shortcut… (Esc cancels)	Упишите пречицу… (Есц отказује)
+	Type a shortcut… (Esc cancels)	Упишите пречицу… (Esc отказује)
 	UI Scale	Скала интерфејса
 	UI:	Интерфејс:
 	Ultra Key	Ултра кључ

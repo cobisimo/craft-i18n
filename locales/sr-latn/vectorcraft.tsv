@@ -468,7 +468,7 @@ swatch	[Registration]	[Registracija]
 	A4	A4
 	A5	A5
 	A6	A6
-	About VectorCraft	O Vectorcraftu
+	About VectorCraft	O VectorCraft-u
 	above	iznad
 	Above Text	Iznad teksta
 	Absolute Position	Apsolutni položaj
@@ -592,7 +592,7 @@ swatch	Amber	Jantar
 	Appearance Panel	Panel izgleda
 	Appearance panel	Panel izgleda
 	Applied Filters	Primenjeni filteri
-	Applies the next time VectorCraft starts.	Primenjuje se pri sledećem pokretanju Vectorcrafta.
+	Applies the next time VectorCraft starts.	Primenjuje se pri sledećem pokretanju VectorCraft-a.
 	Applies when the linked file is relinked or updated.	Primenjuje se kad se povezana datoteka ponovo poveže ili ažurira.
 	Apply Brush	Primeni četkicu
 	Apply Effect	Primeni efekat
@@ -1278,7 +1278,7 @@ swatch	Cyan Green	Cijan-zelena
 	Distribute Objects:	Rasporedi objekte:
 	Distribute Spacing	Rasporedi razmak
 	Distribute Spacing:	Rasporedi razmak:
-	Dither:	Dithering:
+	Dither:	Ditering:
 	Divide Horizontally Into	Podeli horizontalno na
 @msg	divide into 1 to {MAX_PIECES} slices	podelite na 1 do {MAX_PIECES} isečaka
 	Divide Objects Below	Podeli objekte ispod
@@ -1386,7 +1386,7 @@ swatch	Cyan Green	Cijan-zelena
 	DXF Options	DXF opcije
 	DXF Options Dialog	Dijalog DXF opcija
 	Each Design Represents:	Svaki dizajn predstavlja:
-	Each entry of the file is matched to a VectorCraft tool, command or panel. Check the matches and answer what is left.	Svaki unos datoteke uparuje se s alatom, naredbom ili panelom Vectorcrafta. Proverite uparivanja i odgovorite na ostatak.
+	Each entry of the file is matched to a VectorCraft tool, command or panel. Check the matches and answer what is left.	Svaki unos datoteke uparuje se s alatom, naredbom ili panelom VectorCraft-a. Proverite uparivanja i odgovorite na ostatak.
 	Each page prints as one image, at the document's raster effects resolution.	Svaka stranica se štampa kao jedna slika, u rezoluciji rasterskih efekata dokumenta.
 	Earth Tones	Zemljani tonovi
 	Ease In	Ublaži ulaz
@@ -1928,7 +1928,7 @@ effect	Horizontal	Horizontalno
 	In Tangent Handles	Ulazne tangentne ručke
 	In the File	U datoteci
 	In the selected objects	U izabranim objektima
-	In VectorCraft	U Vectorcraftu
+	In VectorCraft	U VectorCraft-u
 	Include all profiles	Uključi sve profile
 	Include All Subdirectories	Uključi sve poddirektorije
 	Include Blacks with CMY:	Uključi crne s CMY:
@@ -2009,8 +2009,8 @@ swatch	Indigo	Indigo
 @msg	it has too many values in a row	ima previše vrednosti u redu
 @msg	it has too much text	ima previše teksta
 @msg	it has {_1}, which VectorCraft doesn't read from it yet	sadrži {_1}, što VectorCraft još ne čita iz nje
-@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	koristi `{at}`, što PostScript čitač Vectorcrafta ne poznaje
-@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	koristi `{at}`, što PostScript čitač Vectorcrafta ne poznaje, u {procs}
+@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	koristi `{at}`, što PostScript čitač VectorCraft-a ne poznaje
+@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	koristi `{at}`, što PostScript čitač VectorCraft-a ne poznaje, u {procs}
 @msg	its editing data doesn't say where its art is	njeni podaci za uređivanje ne govore gde joj je crtež
 @msg	its editing data doesn't say where its artboard is	njeni podaci za uređivanje ne govore gde joj je radna ploča
 @msg	its editing data has no layers	njeni podaci za uređivanje nemaju slojeve
@@ -2032,8 +2032,8 @@ mark-style	Japanese	Japanski
 	JavaScript Files	JavaScript datoteke
 	JavaScript:	JavaScript:
 @msg	join needs open paths	spajanje zahteva otvorene putanje
-	Join Our Discord	Pridružite se našem Discordu
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Pridružite se ArtCraft zajednici na Discordu (discord.gg/artcraft)
+	Join Our Discord	Pridružite se našem Discord-u
+	Join the ArtCraft community on Discord (discord.gg/artcraft)	Pridružite se ArtCraft zajednici na Discord-u (discord.gg/artcraft)
 	Join the lines of each paragraph	Spoji redove svakog pasusa
 	Join Tool	Alat za spajanje
 	Joins	Spojevi
@@ -2188,7 +2188,7 @@ swatch	Lime	Limeta
 	Load Texture…	Učitaj teksturu…
 	Load Variable Library…	Učitaj biblioteku varijabli…
 	Loaded Texture	Učitana tekstura
-@msg	Loading VectorCraft…	Učitavanje Vectorcrafta…
+@msg	Loading VectorCraft…	Učitavanje VectorCraft-a…
 	Loads native code	Učitava izvorni kod
 	Local Libraries	Lokalne biblioteke
 	Locate Library…	Pronađi biblioteku…
@@ -2319,7 +2319,7 @@ swatch	Magenta	Magenta
 	More Align options	Više opcija poravnanja
 	More Options	Više opcija
 	More Paragraph options	Više opcija pasusa
-	More Pathfinder options	Više opcija Pathfindera
+	More Pathfinder options	Više opcija Pathfinder-a
 	More Settings	Više postavki
 	Mosaic Tiles…	Mozaik pločice…
 	Move All Objects	Pomeri sve objekte
@@ -2821,8 +2821,8 @@ imageTrace	Outline	Obris
 	Paragraph Style	Stil pasusa
 	Paragraph Style Options	Opcije stila pasusa
 	Paragraph Symbol	Simbol pasusa
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Deo Artcrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono (OFL). Ikone: Lucide (ISC) + VectorCraft.
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Deo Artcrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikone: Lucide (ISC) + VectorCraft.
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	Deo ArtCraft-a. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono (OFL). Ikone: Lucide (ISC) + VectorCraft.
+	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Deo ArtCraft-a. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikone: Lucide (ISC) + VectorCraft.
 @msg	part of the program isn't valid PostScript text	deo programa nije važeći PostScript tekst
 	Paste Design	Zalepi dizajn
 	Paste in Back	Zalepi pozadi
@@ -2840,9 +2840,9 @@ imageTrace	Outline	Obris
 @msg	path is already closed	putanja je već zatvorena
 	Path Length	Dužina putanje
 	Pathfinder	Pathfinder
-	Pathfinder Options…	Opcije Pathfindera…
+	Pathfinder Options…	Opcije Pathfinder-a…
 @id	pathfinder.add	Ujedini
-	Pathfinders:	Pathfinderi:
+	Pathfinders:	Pathfinder-i:
 @msg	paths contain invalid coordinates	putanje sadrže nevažeće koordinate
 @msg	paths: give at least one file	paths: navedite barem jednu datoteku
 	Paths: {paths}    Anchors: {anchors}    Colors: {colors}	Putanje: {paths}    Sidra: {anchors}    Boje: {colors}
@@ -3817,7 +3817,7 @@ effect	Soft	Meko
 	Standard:	Standardno:
 	Star Tool	Alat zvezda
 	Start arrowhead	Početni vrh strelice
-	Start from VectorCraft Defaults	Počni od podrazumevanih postavki Vectorcrafta
+	Start from VectorCraft Defaults	Počni od podrazumevanih postavki VectorCraft-a
 	Start Global Edit	Započni globalno uređivanje
 	Start Tile	Početna pločica
 	Start:	Početak:
@@ -4008,8 +4008,8 @@ file-filter	Templates	Predlošci
 @msg	the image's pixels can't be read	pikseli slike se ne mogu pročitati
 @msg	the image's pixels don't match its size	pikseli slike ne odgovaraju njenoj veličini
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	Ključna boja postaje boja poteza. Ostale boje pomeraju nijansu za isti iznos i zadržavaju zasićenje i svetlinu.
-@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Poslednje pokretanje Vectorcrafta završilo je na {name} pre nego što se pojavio prozor, pa je pokrenut na {summary}. Da ponovo pokušate taj grafički procesor, promenite Postavke › Performanse › Grafički procesor ili pokrenite s postavljenim WGPU_BACKEND
-@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Poslednje pokretanje Vectorcrafta završilo je dok je izlistavao grafičke procesore, pa je pokrenut na {summary} samo s OpenGL-om. Da ponovo pokušate druge grafičke pozadinske sisteme, promenite Postavke › Performanse › Grafički procesor ili pokrenite s postavljenim WGPU_BACKEND
+@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Poslednje pokretanje VectorCraft-a završilo je na {name} pre nego što se pojavio prozor, pa je pokrenut na {summary}. Da ponovo pokušate taj grafički procesor, promenite Postavke › Performanse › Grafički procesor ili pokrenite s postavljenim WGPU_BACKEND
+@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Poslednje pokretanje VectorCraft-a završilo je dok je izlistavao grafičke procesore, pa je pokrenut na {summary} samo s OpenGL-om. Da ponovo pokušate druge grafičke pozadinske sisteme, promenite Postavke › Performanse › Grafički procesor ili pokrenite s postavljenim WGPU_BACKEND
 @msg	the layer has no objects to clip by	sloj nema objekata za isecanje
 @msg	the layer or group is locked	sloj ili grupa je zaključan
 @msg	the layer to flatten into is hidden	sloj u koji se spljoštava je skriven
@@ -4366,7 +4366,7 @@ diagnostics	ui	interfejs
 	VectorCraft	VectorCraft
 	VectorCraft copies the fonts to {folder}.	VectorCraft kopira fontove u {folder}.
 	VectorCraft Default	VectorCraft podrazumevano
-	VectorCraft Defaults	Podrazumevane postavke Vectorcrafta
+	VectorCraft Defaults	Podrazumevane postavke VectorCraft-a
 	VectorCraft didn't quit normally last time. These documents had unsaved changes:	VectorCraft se prošli put nije normalno zatvorio. Ovi dokumenti su imali nesačuvane promene:
 	VectorCraft documents: one locked object, updated when the file changes.	VectorCraft dokumenti: jedan zaključani objekat, ažuriran kad se datoteka promeni.
 @msg	VectorCraft doesn't search other apps' or the system's folders: {path}	VectorCraft ne pretražuje foldere drugih aplikacija ni sistemske foldere: {path}
@@ -4379,7 +4379,7 @@ diagnostics	ui	interfejs
 	VectorCraft read this script without running it.	VectorCraft je pročitao ovu skriptu bez izvršavanja.
 	VectorCraft Swatches (.vcswatches)	VectorCraft uzorci boja (.vcswatches)
 file-filter	VectorCraft Template	VectorCraft predložak
-@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	Folder Fontovi Vectorcrafta ovde nije postavljen: postavljaju ga desktop aplikacija i vectorcraft-cli
+@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	Folder Fontovi VectorCraft-a ovde nije postavljen: postavljaju ga desktop aplikacija i vectorcraft-cli
 	Vectors	Vektori
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	datoteke verzije {0} ne mogu se komprimirati: komprimirane datoteke otvaraju samo verzija {COMPRESSED_SINCE} i novije
 	Version {version} — open-source vector illustration in pure Rust.	Verzija {version} — vektorska ilustracija otvorenog koda u čistom Rustu.
