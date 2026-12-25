@@ -148,7 +148,7 @@
 	Brick	Cigla
 	Brightness	Osvetljenost
 	Bring Forward	Pomeri napred
-	Bring to Front	Postavi ispred svih
+	Bring to Front	Postavi na vrh
 	Brown	Smeđa
 	Browse	Potraži
 	Browse…	Potraži…
@@ -173,8 +173,8 @@
 	Centered	Centrirano
 	Centimeters	Centimetri
 	Chamfer	Oborena ivica
-	Change	Izmeni
-	Change All	Izmeni sve
+	Change	Promeni
+	Change All	Promeni sve
 	Change Case	Promeni veličinu slova
 	Change Panel Layout	Promeni raspored panela
 	Channel	Kanal
@@ -196,7 +196,7 @@
 	Clear All	Obriši sve
 	Clear Guides	Ukloni vodilje
 	Clear History	Obriši istoriju
-	Clear Recent Files	Obriši nedavnih datoteka
+	Clear Recent Files	Obriši spisak nedavnih datoteka
 	Clipboard	Ostava
 	Clipping Mask	Maska isecanja
 	Clone	Kloniraj
@@ -330,7 +330,7 @@
 	Diffusion	Difuzija
 	Digits	Cifre
 	Dimensions	Dimenzije
-	Direct Selection Tool	Alatka za direktan izbor
+	Direct Selection Tool	Alatka za direktnu selekciju
 	Direction	Smer
 	Direction Balance	Balans smera
 	Direction:	Smer:
@@ -341,7 +341,7 @@
 	Display	Ekran
 	Display name	Ime za prikaz
 	Distance	Udaljenost
-	Distort	Izobliči
+	Distort	Izobličenje
 	Distortion	Izobličenje
 	Distribute	Raspodeli
 	Divide	Deljenje
@@ -379,7 +379,7 @@
 	Edit	Uređivanje
 	Edit Contents	Uredi sadržaj
 	Edit Original	Uredi original
-	Edit Toolbar	Uredi traku sa alatima
+	Edit Toolbar	Uredi traku alatki
 	Editing	Uređivanje
 	Edit…	Uredi…
 	Effect	Efekat
@@ -440,6 +440,7 @@
 	File Info…	Informacije o datoteci…
 	File Name	Ime datoteke
 	File Size	Veličina datoteke
+@id	file.close	Zatvori
 	Files	Datoteke
 	Fill	Popuna
 	Fill:	Popuna:
@@ -476,7 +477,7 @@
 	Free	Slobodno
 	Free Transform	Slobodna transformacija
 	French	Francuski
-	Frequency	Učestalost
+	Frequency	Frekvencija
 	From	Od
 	Frosted	Mat staklo
 	Full	Potpuna
@@ -502,7 +503,7 @@
 	Glyphs	Glifovi
 	Good	Dobro
 	Gradient	Gradijent
-	Gradient Tool	Alatka za gradijent
+	Gradient Tool	Alatka gradijent
 	Gradients	Gradijenti
 	Grain	Zrno
 	Grain Type	Vrsta zrna
@@ -615,6 +616,7 @@
 	Landscape	Položeno
 	Language	Jezik
 	Language Options	Jezičke opcije
+@id	language.name	Srpski (latinica)
 	Language:	Jezik:
 	Large	Velika
 	Lasso	Laso
@@ -870,7 +872,7 @@
 	Pointillize…	Poentilizam…
 	Points	Tačke
 	Polygon	Mnogougao
-	Polygon Tool	Alatka za mnogougao
+	Polygon Tool	Alatka mnogougao
 	Polyline	Izlomljena linija
 	Portrait	Uspravno
 	Portuguese	Portugalski
@@ -880,9 +882,9 @@
 	Poster	Poster
 	Poster Edges	Posterske ivice
 	Posterization	Posterizacija
-	Posterize	Posterizuj
-	Preferences	Postavke
-	Preferences…	Postavke…
+	Posterize	Posterizacija
+	Preferences	Podešavanja
+	Preferences…	Podešavanja…
 	Prefix	Prefiks
 	Preserve	Očuvaj
 	Preserve Luminosity	Očuvaj osvetljenje
@@ -933,14 +935,14 @@
 	Recent Colors	Nedavne boje
 	Recent Files	Nedavne datoteke
 	Recover	Oporavi
-	Rectangle	Pravougaona
+	Rectangle	Pravougaonik
 	Rectangle Tool	Alatka za pravougaonik
-	Rectangular	Pravougaono
+	Rectangular	Pravougaona
 	Red	Crvena
 	Redo	Ponovi
 	Reduce Noise	Smanji šum
 	Refine	Doteraj
-	Reflected	Reflektivno
+	Reflected	Reflektovano
 	Refresh	Osveži
 	Regular	Obično
 	Relative	Relativno
@@ -1061,17 +1063,17 @@
 	Show Guides	Prikaži vodilje
 	Show in Folder	Prikaži u fascikli
 	Show Mask	Prikaži masku
-	Show Mesh	Prikaži mrežu deformacije
+	Show Mesh	Prikaži mrežicu
 	Show rulers	Prikaži lenjire
 	Show Rulers	Prikaži lenjire
 	Show Tool Tips	Prikaži savete za alatke
 	Show:	Prikaži:
-	Sides:	Strane:
+	Sides:	Stranice:
 	Simplify	Pojednostavi
 	Size	Veličina papira
 	Size:	Veličina:
 	Sketch	Skica
-	Skew	Iskosi
+	Skew	Iskošenje
 	Slice	Isečak
 	Slice Options	Opcije isečka
 	Slice Options…	Opcije isečka…
@@ -1106,7 +1108,7 @@
 	Spherize	Pretvori u sferu
 	Split	Podeli
 	Spot Color	Posebna boja
-	Spray Radius	Poluprečnik raspršavanja
+	Spray Radius	Poluprečnik raspršivanja
 	Square	Kvadratno
 	Square Size	Veličina kvadrata
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
@@ -1236,7 +1238,7 @@
 	Vertical Type Tool	Alatka za vertikalni tekst
 	Vertically	Vertikalno
 	Very High	Veoma visoka
-	Vibrance	Živost boja
+	Vibrance	Živost
 	Video	Video
 	View	Prikaz
 	Violet	Ljubičasta
@@ -1284,8 +1286,6 @@
 	{n} min ago	pre {n} min
 	−Bin	−Korpa
 	● Recording	● Snimanje
-@id	file.close	Zatvori
-@id	language.name	Srpski
 @msg	Couldn't open {name}: {e}	Nije moguće otvoriti {name}: {e}
 @plural	{n} byte|{n} bytes	{n} bajt|{n} bajta|{n} bajtova
 @plural	{n} commit|{n} commits	{n} upis|{n} upisa|{n} upisa

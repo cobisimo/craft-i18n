@@ -148,7 +148,7 @@
 	Brick	Цигла
 	Brightness	Осветљеност
 	Bring Forward	Помери напред
-	Bring to Front	Постави испред свих
+	Bring to Front	Постави на врх
 	Brown	Смеђа
 	Browse	Потражи
 	Browse…	Потражи…
@@ -173,8 +173,8 @@
 	Centered	Центрирано
 	Centimeters	Центиметри
 	Chamfer	Оборена ивица
-	Change	Измени
-	Change All	Измени све
+	Change	Промени
+	Change All	Промени све
 	Change Case	Промени величину слова
 	Change Panel Layout	Промени распоред панела
 	Channel	Канал
@@ -196,7 +196,7 @@
 	Clear All	Обриши све
 	Clear Guides	Уклони водиље
 	Clear History	Обриши историју
-	Clear Recent Files	Обриши недавних датотека
+	Clear Recent Files	Обриши списак недавних датотека
 	Clipboard	Остава
 	Clipping Mask	Маска исецања
 	Clone	Клонирај
@@ -330,7 +330,7 @@
 	Diffusion	Дифузија
 	Digits	Цифре
 	Dimensions	Димензије
-	Direct Selection Tool	Алатка за директан избор
+	Direct Selection Tool	Алатка за директну селекцију
 	Direction	Смер
 	Direction Balance	Баланс смера
 	Direction:	Смер:
@@ -341,7 +341,7 @@
 	Display	Екран
 	Display name	Име за приказ
 	Distance	Удаљеност
-	Distort	Изобличи
+	Distort	Изобличење
 	Distortion	Изобличење
 	Distribute	Расподели
 	Divide	Дељење
@@ -379,7 +379,7 @@
 	Edit	Уређивање
 	Edit Contents	Уреди садржај
 	Edit Original	Уреди оригинал
-	Edit Toolbar	Уреди траку са алатима
+	Edit Toolbar	Уреди траку алатки
 	Editing	Уређивање
 	Edit…	Уреди…
 	Effect	Ефекат
@@ -440,6 +440,7 @@
 	File Info…	Информације о датотеци…
 	File Name	Име датотеке
 	File Size	Величина датотеке
+@id	file.close	Затвори
 	Files	Датотеке
 	Fill	Попуна
 	Fill:	Попуна:
@@ -476,7 +477,7 @@
 	Free	Слободно
 	Free Transform	Слободна трансформација
 	French	Француски
-	Frequency	Учесталост
+	Frequency	Фреквенција
 	From	Од
 	Frosted	Мат стакло
 	Full	Потпуна
@@ -502,7 +503,7 @@
 	Glyphs	Глифови
 	Good	Добро
 	Gradient	Градијент
-	Gradient Tool	Алатка за градијент
+	Gradient Tool	Алатка градијент
 	Gradients	Градијенти
 	Grain	Зрно
 	Grain Type	Врста зрна
@@ -615,6 +616,7 @@
 	Landscape	Положено
 	Language	Језик
 	Language Options	Језичке опције
+@id	language.name	Српски
 	Language:	Језик:
 	Large	Велика
 	Lasso	Ласо
@@ -870,7 +872,7 @@
 	Pointillize…	Поентилизам…
 	Points	Тачке
 	Polygon	Многоугао
-	Polygon Tool	Алатка за многоугао
+	Polygon Tool	Алатка многоугао
 	Polyline	Изломљена линија
 	Portrait	Усправно
 	Portuguese	Португалски
@@ -880,9 +882,9 @@
 	Poster	Постер
 	Poster Edges	Постерске ивице
 	Posterization	Постеризација
-	Posterize	Постеризуј
-	Preferences	Поставке
-	Preferences…	Поставке…
+	Posterize	Постеризација
+	Preferences	Подешавања
+	Preferences…	Подешавања…
 	Prefix	Префикс
 	Preserve	Очувај
 	Preserve Luminosity	Очувај осветљење
@@ -933,14 +935,14 @@
 	Recent Colors	Недавне боје
 	Recent Files	Недавне датотеке
 	Recover	Опорави
-	Rectangle	Правоугаона
+	Rectangle	Правоугаоник
 	Rectangle Tool	Алатка за правоугаоник
-	Rectangular	Правоугаоно
+	Rectangular	Правоугаона
 	Red	Црвена
 	Redo	Понови
 	Reduce Noise	Смањи шум
 	Refine	Дотерај
-	Reflected	Рефлективно
+	Reflected	Рефлектовано
 	Refresh	Освежи
 	Regular	Обично
 	Relative	Релативно
@@ -1061,17 +1063,17 @@
 	Show Guides	Прикажи водиље
 	Show in Folder	Прикажи у фасцикли
 	Show Mask	Прикажи маску
-	Show Mesh	Прикажи мрежу деформације
+	Show Mesh	Прикажи мрежицу
 	Show rulers	Прикажи лењире
 	Show Rulers	Прикажи лењире
 	Show Tool Tips	Прикажи савете за алатке
 	Show:	Прикажи:
-	Sides:	Стране:
+	Sides:	Странице:
 	Simplify	Поједностави
 	Size	Величина папира
 	Size:	Величина:
 	Sketch	Скица
-	Skew	Искоси
+	Skew	Искошење
 	Slice	Исечак
 	Slice Options	Опције исечка
 	Slice Options…	Опције исечка…
@@ -1106,7 +1108,7 @@
 	Spherize	Претвори у сферу
 	Split	Подели
 	Spot Color	Посебна боја
-	Spray Radius	Полупречник распршавања
+	Spray Radius	Полупречник распршивања
 	Square	Квадратно
 	Square Size	Величина квадрата
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
@@ -1236,7 +1238,7 @@
 	Vertical Type Tool	Алатка за вертикални текст
 	Vertically	Вертикално
 	Very High	Веома висока
-	Vibrance	Живост боја
+	Vibrance	Живост
 	Video	Видео
 	View	Приказ
 	Violet	Љубичаста
@@ -1284,8 +1286,6 @@
 	{n} min ago	пре {n} мин
 	−Bin	−Корпа
 	● Recording	● Снимање
-@id	file.close	Затвори
-@id	language.name	Српски
 @msg	Couldn't open {name}: {e}	Није могуће отворити {name}: {e}
 @plural	{n} byte|{n} bytes	{n} бајт|{n} бајта|{n} бајтова
 @plural	{n} commit|{n} commits	{n} упис|{n} уписа|{n} уписа
