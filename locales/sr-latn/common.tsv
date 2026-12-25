@@ -23,7 +23,7 @@
 	8 bit	8 bita
 	About	O programu
 	Absolute	Apsolutno
-	Absolute Colorimetric	Apsolutno kolorimetrijsko
+	Absolute Colorimetric	Apsolutno kolorimetrijski
 	Accented Edges	Naglašene ivice
 	Accessibility	Pristupačnost
 	Accurate	Precizno
@@ -34,12 +34,12 @@
 	Adaptive	Prilagodljivo
 	Add	Dodaj
 	Add a comment	Dodaj komentar
-	Add Guide	Dodaj vođicu
+	Add Guide	Dodaj vodilju
 	Add to Dictionary	Dodaj u rečnik
-	Add to favorites	Dodaj u omiljeno
+	Add to favorites	Dodaj u omiljene
 	Add to Swatches	Dodaj u uzorke boja
 	Adjust	Podesi
-	Adjustments	Podešavanja
+	Adjustments	Korekcije
 	Advanced	Napredno
 	Align	Poravnanje
 	Align center	Poravnaj po sredini
@@ -52,7 +52,7 @@
 	Alignment	Poravnanje
 	Alignment:	Poravnanje:
 	All	Svi
-	All Caps	Sva velika slova
+	All Caps	Sve velika slova
 	All Categories	Sve kategorije
 	All files	Sve datoteke
 	All Layers	Svi slojevi
@@ -68,8 +68,8 @@
 	Angular	Ugaono
 	Animation	Animacija
 	Animation effects	Efekti animacije
-	Anti-Alias	Ublažavanje nazubljenosti
-	Anti-alias	Ublažavanje nazubljenosti
+	Anti-Alias	Uglađivanje ivica
+	Anti-alias	Uglađivanje ivica
 	Any	Bilo koji
 	Appearance	Izgled
 	Appearance Settings…	Podešavanja izgleda…
@@ -79,8 +79,8 @@
 	Apply Data Set	Primeni skup podataka
 	Apply to:	Primeni na:
 	Arc	Luk
-	Area	Površinski
-	Arrange	Ređanje
+	Area	Površina
+	Arrange	Raspored
 	Arrow	Strelica
 	Arrows	Strelice
 	Artboard	Radna tabla
@@ -90,7 +90,7 @@
 	ArtCraft website	Veb-sajt ArtCraft-a
 	Artistic	Umetnički
 	Ascending	Rastuće
-	Aspect Ratio	Odnos širine i visine
+	Aspect Ratio	Odnos stranica
 	Assign	Dodeli
 	Assign Profile…	Dodeli profil…
 	Audio	Zvuk
@@ -98,8 +98,8 @@
 	Author:	Autor:
 	Auto	Automatski
 	Auto ({percent}%)	Automatski ({percent}%)
-	Auto Color	Automatska boja
-	Automate	Automatizuj
+	Auto Color	Automatske boje
+	Automate	Automatizacija
 	Automatic	Automatski
 	Automatically	Automatski
 	AutoSave	Automatsko čuvanje
@@ -109,16 +109,16 @@
 	Background Color	Boja pozadine
 	Background Contents	Sadržaj pozadine
 	Backspace	Backspace
-	Balance	Ravnoteža
+	Balance	Balans
 	Bar	Linija
 	Baseline	Osnovna linija
-	Baseline Shift	Pomeraj osnovne linije
+	Baseline Shift	Pomak osnovne linije
 	Basic	Osnovno
 	Basic Latin	Osnovna latinica
 	Batch	Grupna obrada
 	Batch…	Grupna obrada…
 	Bend:	Savijanje:
-	Bicubic	Bikubno
+	Bicubic	Bikubično
 	Binary assets added	Dodati binarni resursi
 	Binary assets removed	Uklonjeni binarni resursi
 	Bitmap	Bitmapa
@@ -126,17 +126,17 @@
 	Black & White	Crno-belo
 	Black and white	Crno-belo
 	Black Intensity	Intenzitet crne
-	Blacks	Crni tonovi
-	Blend Mode	Režim mešanja
-	Blending Mode	Režim mešanja
+	Blacks	Crne
+	Blend Mode	Režim stapanja
+	Blending Mode	Režim stapanja
 	Block	Blok
 	Blocks	Blokovi
 	Blue	Plava
 	Blur	Zamućenje
 	Blur Angle	Ugao zamućenja
 	Bold	Podebljano
-	Border	Ivica
-	Border Thickness	Debljina ivice
+	Border	Obod
+	Border Thickness	Debljina oboda
 	Borders	Ivice
 	Both	Oba
 	Both sides	Obe strane
@@ -153,7 +153,7 @@
 	Browse	Potraži
 	Browse…	Potraži…
 	Brush Size	Veličina četkice
-	Brush Strokes	Potezi četkice
+	Brush Strokes	Potezi četkicom
 	Brushes	Četkice
 	Bulge	Ispupčenje
 	Bullet	Oznaka
@@ -167,7 +167,7 @@
 	Category	Kategorija
 	Category:	Kategorija:
 	Cell Size	Veličina ćelije
-	Center	Centriraj
+	Center	Centar
 	Center X	Centar X
 	Center Y	Centar Y
 	Centered	Centrirano
@@ -194,9 +194,9 @@
 	Classic	Klasično
 	Clear	Obriši
 	Clear All	Obriši sve
-	Clear Guides	Ukloni vođice
+	Clear Guides	Ukloni vodilje
 	Clear History	Obriši istoriju
-	Clear Recent Files	Obriši nedavne datoteke
+	Clear Recent Files	Obriši nedavnih datoteka
 	Clipboard	Ostava
 	Clipping Mask	Maska isecanja
 	Clone	Kloniraj
@@ -205,15 +205,15 @@
 	Close All	Zatvori sve
 	Close Panel	Zatvori panel
 	Cmd	Cmd
-	CMYK Color	CMYK boja
+	CMYK Color	CMYK boje
 	CMYK:	CMYK:
 	Coarse Dots	Krupne tačke
 	Collapse	Skupi
 	Collate	Razvrstaj primerke
 	Color	Boja
-	Color Balance	Ravnoteža boja
-	Color Burn	Zatamnjivanje bojom
-	Color Dodge	Posvetljivanje bojom
+	Color Balance	Balans boja
+	Color Burn	Zatamnjivanje boje
+	Color Dodge	Posvetljivanje boje
 	Color Management	Upravljanje bojama
 	Color Mode	Režim boja
 	Color Picker	Birač boja
@@ -252,14 +252,14 @@
 	Convert	Pretvori
 	Convert to Shape	Pretvori u oblik
 	Convert to sRGB	Pretvori u sRGB
-	Copies	Kopije
-	Copies:	Kopije:
+	Copies	Primerci
+	Copies:	Primerci:
 	Copy	Kopiraj
-	Copyright	Znak autorskog prava
-	Copyrighted	Zaštićeno autorskim pravom
+	Copyright	Autorska prava
+	Copyrighted	Zaštićeno autorskim pravima
 	Corner	Ugao
 	Corners	Uglovi
-	Correction	Ispravka
+	Correction	Korekcija
 	Couldn't open {name}: {e}	Nije moguće otvoriti {name}: {e}
 	Country	Zemlja
 	Crack Brightness	Osvetljenost pukotina
@@ -267,13 +267,13 @@
 	Crack Spacing	Razmak pukotina
 	Create	Napravi
 	Create Clipping Mask	Napravi masku isecanja
-	Crop	Iseci
+	Crop	Opseci
 	Cross	Krst
 	Crosshatch	Unakrsno šrafiranje
-	Crystallize	Kristalizuj
-	Crystallize…	Kristalizuj…
+	Crystallize	Kristalizacija
+	Crystallize…	Kristalizacija…
 	Ctrl	Ctrl
-	Current	Trenutna
+	Current	Tekuće
 	Current page	Trenutna stranica
 	Current Time	Trenutno vreme
 	Curvature	Zakrivljenost
@@ -289,8 +289,8 @@
 	Dark gray	Tamnosiva
 	Dark Strokes	Tamni potezi
 	Dark Theme	Tamna tema
-	Darken	Zatamni
-	Darkness	Tamnoća
+	Darken	Zatamnjenje
+	Darkness	Tama
 	Dashed	Isprekidano
 	Data	Podaci
 	Data Sets	Skupovi podataka
@@ -299,7 +299,7 @@
 	Date Created	Datum nastanka
 	Date format	Format datuma
 	Dates	Datumi
-	De-Interlace	Ukloni preplitanje
+	De-Interlace	Uklanjanje preplitanja
 	Decrease Font Size	Smanji veličinu fonta
 	Default	Podrazumevano
 	Delete	Obriši
@@ -316,55 +316,55 @@
 	Descending	Opadajuće
 	Description	Opis
 	Description:	Opis:
-	Deselect	Poništi izbor
-	Deselect All	Poništi ceo izbor
+	Deselect	Poništi selekciju
+	Deselect All	Poništi sav izbor
 	Destination	Odredište
 	Destination:	Odredište:
 	Details	Detalji
-	Diagonal	Dijagonalno
+	Diagonal	Dijagonala
 	Diameter	Prečnik
 	Diameter:	Prečnik:
 	Diamond	Dijamant
 	Difference	Razlika
-	Diffuse Glow	Rasuti sjaj
-	Diffusion	Rasipanje
+	Diffuse Glow	Difuzni sjaj
+	Diffusion	Difuzija
 	Digits	Cifre
 	Dimensions	Dimenzije
 	Direct Selection Tool	Alatka za direktan izbor
 	Direction	Smer
-	Direction Balance	Ravnoteža smera
+	Direction Balance	Balans smera
 	Direction:	Smer:
 	Discard	Odbaci
 	Discord	Discord
-	Discretionary Ligatures	Neobavezne ligature
-	Dismiss	Zatvori
-	Display	Prikaz
+	Discretionary Ligatures	Opcione ligature
+	Dismiss	Odbaci
+	Display	Ekran
 	Display name	Ime za prikaz
 	Distance	Udaljenost
 	Distort	Izobliči
 	Distortion	Izobličenje
-	Distribute	Rasporedi
-	Divide	Podeli
+	Distribute	Raspodeli
+	Divide	Deljenje
 	Dock Panel	Usidri panel
 	Document	Dokument
 	Document Title	Naslov dokumenta
 	Documents	Dokumenti
-	Don't Save	Ne čuvaj
+	Don't Save	Nemoj sačuvati
 	Done	Gotovo
 	Dot	Tačka
 	Dots	Tačke
-	Dotted	Tačkasto
+	Dotted	Tačkasta
 	Double-click	Dvostruki klik
-	Down	Dole
+	Down	Nadole
 	Download	Preuzmi
 	Draft	Nacrt
 	Draw	Crtanje
 	Drop Shadow	Bačena senka
 	Drop Shadow…	Bačena senka…
-	Duplicate	Udvostruči
-	Duplicate Layer	Udvostruči sloj
-	Duplicate…	Udvostruči…
-	Duplication	Udvostručavanje
+	Duplicate	Dupliraj
+	Duplicate Layer	Dupliraj sloj
+	Duplicate…	Dupliraj…
+	Duplication	Dupliranje
 	Duration	Trajanje
 	Dutch	Holandski
 	Dynamic	Dinamičko
@@ -376,7 +376,7 @@
 	Edge Simplicity	Jednostavnost ivica
 	Edge Thickness	Debljina ivica
 	Edge Width	Širina ivica
-	Edit	Uredi
+	Edit	Uređivanje
 	Edit Contents	Uredi sadržaj
 	Edit Original	Uredi original
 	Edit Toolbar	Uredi traku sa alatima
@@ -384,10 +384,10 @@
 	Edit…	Uredi…
 	Effect	Efekat
 	Effects	Efekti
-	Elevation	Visinski ugao
-	Eliminate	Ukloni
+	Elevation	Elevacija
+	Eliminate	Eliminiši
 	Ellipse	Elipsa
-	Ellipse Tool	Alatka za elipsu
+	Ellipse Tool	Alatka elipsa
 	Ellipsis	Tri tačke
 	Em Dash	Duga crta
 	Em Space	Em razmak
@@ -395,21 +395,21 @@
 	Emboss	Reljef
 	En Dash	Srednja crta
 	En Space	En razmak
-	Enable	Uključi
+	Enable	Omogući
 	Endpoint	Krajnja tačka
 	Enlarged	Uvećano
 	Enter	Enter
 	Entire Font	Ceo font
 	Envelope DL	Koverta DL
-	Erase	Obriši
+	Erase	Briši
 	Eraser	Gumica
-	Eraser Tool	Alatka gumice
+	Eraser Tool	Alatka gumica
 	Error	Greška
 	Even Fields	Parna polja
 	Even pages only	Samo parne stranice
 	Exact	Tačno
 	Example: {sample}	Primer: {sample}
-	Exclusion	Isključivanje
+	Exclusion	Isključenje
 	Exit	Izađi
 	Expand	Proširi
 	Export	Izvoz
@@ -420,16 +420,16 @@
 	Export to	Izvezi u
 	Exported to {path}	Izvezeno u {path}
 	Exported {path}	Izvezeno: {path}
-	Export…	Izvezi…
+	Export…	Izvoz…
 	Exposure	Ekspozicija
 	Expression	Izraz
 	Extract	Izdvoji
 	Eyedropper	Pipeta
-	Eyedropper Tool	Alatka pipete
+	Eyedropper Tool	Alatka pipeta
 	Faded Film	Izbledeli film
 	Fast	Brzo
 	Favorites	Omiljeno
-	Feather	Umekšavanje ivica
+	Feather	Omekšavanje ivica
 	Field	Polje
 	Field properties	Svojstva polja
 	Fields	Polja
@@ -437,12 +437,12 @@
 	File	Fajl
 	File Format	Format datoteke
 	File Handling	Rukovanje datotekama
-	File Info…	Podaci o datoteci…
-	File Name	Naziv datoteke
+	File Info…	Informacije o datoteci…
+	File Name	Ime datoteke
 	File Size	Veličina datoteke
 	Files	Datoteke
-	Fill	Ispuna
-	Fill:	Ispuna:
+	Fill	Popuna
+	Fill:	Popuna:
 	Filter	Filter
 	Find	Pronađi
 	Find and Replace	Pronađi i zameni
@@ -453,7 +453,7 @@
 	Finish	Završi
 	First	Prvi
 	First commit	Prvi commit
-	Fit	Prilagodi
+	Fit	Uklopi
 	Fit in View	Uklopi u prikaz
 	Fixed	Fiksno
 	Flash	Blic
@@ -478,19 +478,19 @@
 	French	Francuski
 	Frequency	Učestalost
 	From	Od
-	Frosted	Matirano
-	Full	Puno
+	Frosted	Mat staklo
+	Full	Potpuna
 	Full Screen	Ceo ekran
 	Full Screen Mode	Režim celog ekrana
 	Functions	Funkcije
 	Gamma	Gama
-	Gamma Correction	Gama korekcija
+	Gamma Correction	Korekcija game
 	Gamut Warning	Upozorenje o opsegu boja
 	Gaussian Blur	Gausovo zamućenje
 	Gaussian Blur…	Gausovo zamućenje…
 	General	Opšte
 	General…	Opšte…
-	Generate	Generiši
+	Generate	Generisanje
 	Geometry	Geometrija
 	German	Nemački
 	GitHub	GitHub
@@ -501,9 +501,9 @@
 	Glow Size	Veličina sjaja
 	Glyphs	Glifovi
 	Good	Dobro
-	Gradient	Preliv
-	Gradient Tool	Alatka za preliv
-	Gradients	Prelivi
+	Gradient	Gradijent
+	Gradient Tool	Alatka za gradijent
+	Gradients	Gradijenti
 	Grain	Zrno
 	Grain Type	Vrsta zrna
 	Graininess	Zrnastost
@@ -512,23 +512,23 @@
 	Graphics	Grafika
 	Gray	Siva
 	Gray Gamma 2.2	Siva gama 2.2
-	Grayscale	Sivi tonovi
+	Grayscale	Nijanse sive
 	Green	Zelena
 	Grid	Mreža
 	Grid Size:	Veličina mreže:
-	Grid view	Prikaz mreže
+	Grid view	Prikaz mreže sličica
 	Gridline every	Linija mreže na svakih
-	Group	Grupisanje
+	Group	Grupa
 	Group with	Grupiši sa
 	Groups	Grupe
-	Grout Width	Širina fuga
-	Guides	Vođice
-	Halftone Pattern	Polutonski uzorak
+	Grout Width	Širina fuge
+	Guides	Vodilje
+	Halftone Pattern	Polutonska šara
 	Hand	Ruka
-	Hand Tool	Alatka ruke
+	Hand Tool	Alatka ruka
 	Hard	Tvrdo
-	Hard Light	Jako svetlo
-	Hard Mix	Jako mešanje
+	Hard Light	Oštro svetlo
+	Hard Mix	Oštro mešanje
 	Headings	Naslovi
 	Heart	Srce
 	Height	Visina
@@ -545,8 +545,8 @@
 	High Pass	Visokopropusni filter
 	High Resolution	Visoka rezolucija
 	High resolution	Visoka rezolucija
-	Highlight Area	Oblast svetlih tonova
-	Highlights	Svetli tonovi
+	Highlight Area	Oblast svetla
+	Highlights	Svetla
 	Hindi	Hindi
 	Histogram	Histogram
 	History	Istorija
@@ -565,7 +565,7 @@
 	Image	Slika
 	Image Size	Veličina slike
 	Images	Slike
-	Import	Uvezi
+	Import	Uvoz
 	Import…	Uvezi…
 	Inches	Inči
 	Increase Font Size	Povećaj veličinu fonta
@@ -584,23 +584,23 @@
 	Interface language	Jezik interfejsa
 	Interface Language	Jezik interfejsa
 	Interface Theme	Tema interfejsa
-	Interlaced	Prepleteno
+	Interlaced	Isprepletano
 	Interpolation	Interpolacija
 	Intersect	Presek
 	Intersection	Presek
-	Invert	Obrni
-	Invert Mask	Obrni masku
+	Invert	Invertuj
+	Invert Mask	Invertuj masku
 	Isolate	Izoluj
 	Italian	Italijanski
 	Italic	Kurziv
 	Japanese	Japanski
 	Join	Spoji
 	Join our Discord	Pridružite se našem Discord-u
-	Join the ArtCraft Discord	Pridružite se ArtCraft Discord-u
-	Join the ArtCraft Discord…	Pridružite se ArtCraft Discord-u…
+	Join the ArtCraft Discord	Pridružite se ArtCraft Discord zajednici
+	Join the ArtCraft Discord…	Pridružite se ArtCraft Discord zajednici…
 	Join us on Discord	Pridružite nam se na Discord-u
 	just now	upravo sada
-	Justification	Poravnanje
+	Justification	Obostrano poravnanje
 	Justify	Obostrano poravnanje
 	Keep:	Zadrži:
 	Kerning	Kerning
@@ -614,9 +614,9 @@
 	Labels	Nalepnice
 	Landscape	Položeno
 	Language	Jezik
-	Language Options	Opcije jezika
+	Language Options	Jezičke opcije
 	Language:	Jezik:
-	Large	Veliko
+	Large	Velika
 	Lasso	Laso
 	Lasso Tool	Alatka laso
 	Last	Zadnji
@@ -634,7 +634,7 @@
 	Legal	Legal
 	Length	Dužina
 	Length:	Dužina:
-	Lens Flare	Odsjaj sočiva
+	Lens Flare	Odsjaj objektiva
 	Less	Manje
 	Letter	Pismo
 	Level	Nivo
@@ -654,31 +654,31 @@
 	Light Intensity	Intenzitet svetla
 	Light Theme	Svetla tema
 	Light Type	Vrsta svetla
-	Lighten	Posvetli
+	Lighten	Posvetljenje
 	Lighter Color	Svetlija boja
 	Lighting	Osvetljenje
 	Lighting Effects	Efekti osvetljenja
 	Lightness	Svetlina
 	Line	Linija
-	Line delta	Promena broja redova
+	Line delta	Razlika u linijama
 	Line spacing	Proređenost
-	Linear	Linearni prikaz
+	Linear	Linearno
 	Linear Burn	Linearno zatamnjivanje
-	Linear Gradient	Linearni preliv
+	Linear Gradient	Linearni gradijent
 	Linear Light	Linearno svetlo
-	Lines	Redovi
+	Lines	Linije
 	Lines +/−	Redovi +/−
 	Lines added	Dodati redovi
 	Lines deleted	Obrisani redovi
 	Link	Veza
 	Links	Veze
 	List	Lista
-	List View	Prikaz liste
-	List view	Prikaz liste
+	List View	Prikaz spiska
+	List view	Prikaz spiska
 	Location	Lokacija
 	Location:	Lokacija:
 	Lock	Zaključaj
-	Lock Guides	Zaključaj vođice
+	Lock Guides	Zaključaj vodilje
 	Lock Slices	Zaključaj isečke
 	Locked	Zaključano
 	Long Lines	Duge linije
@@ -686,27 +686,27 @@
 	Low	Nisko
 	lowercase	malim slovima
 	Luminance	Luminansa
-	Luminosity	Luminoznost
+	Luminosity	Svetlina tona
 	Magenta	Magenta
-	Magic Wand Tool	Alatka čarobnog štapića
+	Magic Wand Tool	Alatka čarobni štapić
 	Magnification	Uvećanje
 	Margins	Margine
 	Mask	Maska
 	Masks	Maske
 	Matte	Podloga
-	Maximize	Uvećaj prozor
+	Maximize	Uvećaj
 	Maximum	Maksimum
-	Measure	Izmeri
+	Measure	Meri
 	Median	Medijana
 	Medium	Srednja
 	Medium Dots	Srednje tačke
-	Medium Gray	Srednjesiva
+	Medium Gray	Srednje siva
 	Medium Lines	Srednje linije
 	Merge	Spoji
 	Merge Cells	Spoji ćelije
 	Merge Layers	Spoji slojeve
 	Merged PRs	Spojeni PR-ovi
-	Mesh	Mreža
+	Mesh	Mrežica
 	Message:	Poruka:
 	Metadata	Metapodaci
 	Method	Metod
@@ -717,28 +717,28 @@
 	Midpoint	Središnja tačka
 	Midtones	Srednji tonovi
 	Millimeters	Milimetri
-	Minimize	Umanji prozor
+	Minimize	Umanji
 	Minimum	Minimum
-	Mirror	Preslikaj
+	Mirror	Preslikavanje
 	Missing	Nedostaje
-	Mobile	Mobilno
+	Mobile	Mobilni
 	Mode	Režim
 	Mode:	Režim:
 	Model	Model
 	Models	Modeli
-	Modern	Savremeno
+	Modern	Moderno
 	Modified	Izmenjeno
 	Modify	Izmeni
 	Monitor RGB	RGB monitora
 	Mono	Mono
-	Monochrome	Monohromatsko
+	Monochrome	Jednobojno
 	More	Više
 	Mosaic	Mozaik
-	Mosaic Tiles	Mozaičke pločice
-	Motion	Kretanje
-	Move	Pomeri
+	Mosaic Tiles	Mozaik pločice
+	Motion	Pokret
+	Move	Pomeranje
 	Move Down	Pomeri nadole
-	Move Panel	Pomeri panel
+	Move Panel	Premesti panel
 	Move Up	Pomeri nagore
 	Multiply	Množenje
 	Name	Ime
@@ -747,13 +747,13 @@
 	Navigation	Navigacija
 	Navigator	Navigator
 	Neon Glow	Neonski sjaj
-	Never	Nikada
+	Never	Nikad
 	New	Novo
 	New Document	Novi dokument
 	New document	Novi dokument
 	New from Template	Novo iz šablona
 	New Group	Nova grupa
-	New Guide	Nova vođica
+	New Guide	Nova vodilja
 	New Layer	Novi sloj
 	New Layer…	Novi sloj…
 	New Style…	Novi stil…
@@ -769,7 +769,7 @@
 	Next page	Sledeća stranica
 	No	Ne
 	No Color	Bez boje
-	No Dither	Bez diteringa
+	No Dither	Bez diterovanja
 	No Document	Nema dokumenta
 	No document	Nema dokumenta
 	No document open	Nijedan dokument nije otvoren
@@ -778,8 +778,8 @@
 	No matching commands	Nema odgovarajućih komandi
 	No recent files	Nema nedavnih datoteka
 	No results	Nema rezultata
-	No Selection	Nema izbora
-	No selection	Nema izbora
+	No Selection	Nema selekcije
+	No selection	Nema selekcije
 	Noise	Šum
 	Nonbreaking Space	Nedeljivi razmak
 	None	Nijedno
@@ -793,17 +793,17 @@
 	Odd pages only	Samo neparne stranice
 	Off	Isključeno
 	Offline	Van mreže
-	Offset	Pomeraj
-	Offset:	Pomeraj:
+	Offset	Pomak
+	Offset:	Pomak:
 	OK	U redu
 	Omit	Izostavi
 	On	Uključeno
-	Only Web Colors	Samo veb-boje
+	Only Web Colors	Samo veb boje
 	Opacity	Neprozirnost
 	Opacity:	Neprozirnost:
 	Open	Otvori
 	Open link	Otvori vezu
-	Open Recent	Otvori nedavne
+	Open Recent	Otvori nedavno
 	OpenType	OpenType
 	Open…	Otvori…
 	Optimized	Optimizovano
@@ -814,7 +814,7 @@
 	Orientation	Orijentacija
 	Orientation:	Orijentacija:
 	Original	Original
-	Other	Drugo
+	Other	Ostalo
 	Outer Glow…	Spoljašnji sjaj…
 	Outline	Kontura
 	Output	Izlaz
@@ -838,17 +838,17 @@
 	Password	Lozinka
 	Paste	Nalepi
 	Paste Special	Specijalno lepljenje
-	Patchwork	Krpice
+	Patchwork	Mozaik od krpica
 	Path	Putanja
 	Path:	Putanja:
 	Paths	Putanje
-	Pattern	Uzorak
-	Pattern Type	Vrsta uzorka
-	Pause	Pauziraj
+	Pattern	Šara
+	Pattern Type	Vrsta šare
+	Pause	Pauza
 	Pen	Pero
-	Pen Tool	Alatka pera
+	Pen Tool	Alatka pero
 	Pencil	Olovka
-	Pencil Tool	Alatka olovke
+	Pencil Tool	Alatka olovka
 	Pentagon	Petougao
 	Percent	Procenat
 	Percentage	Procenat
@@ -861,13 +861,13 @@
 	Pin Light	Tačkasto svetlo
 	Pink	Ružičasta
 	Pixel	Piksel
-	Pixelate	Pikselizuj
+	Pixelate	Pikselizacija
 	Pixels	Pikseli
 	Play	Pusti
 	Plug-ins	Dodaci
 	Point	Tačka
-	Pointillize	Pretvori u tačke
-	Pointillize…	Pretvori u tačke…
+	Pointillize	Poentilizam
+	Pointillize…	Poentilizam…
 	Points	Tačke
 	Polygon	Mnogougao
 	Polygon Tool	Alatka za mnogougao
@@ -877,20 +877,20 @@
 	Position	Položaj
 	Position:	Položaj:
 	Postcard	Razglednica
-	Poster	Plakat
-	Poster Edges	Ivice plakata
+	Poster	Poster
+	Poster Edges	Posterske ivice
 	Posterization	Posterizacija
 	Posterize	Posterizuj
 	Preferences	Postavke
 	Preferences…	Postavke…
 	Prefix	Prefiks
 	Preserve	Očuvaj
-	Preserve Luminosity	Očuvaj luminoznost
-	Preset	Unapred zadato podešavanje
-	Preset Manager	Upravljač unapred zadatim podešavanjima
-	Preset:	Unapred zadato podešavanje:
-	Presets	Unapred zadato
-	Presets:	Unapred zadata podešavanja:
+	Preserve Luminosity	Očuvaj osvetljenje
+	Preset	Šablon
+	Preset Manager	Upravljač šablonima
+	Preset:	Šablon:
+	Presets	Šabloni
+	Presets:	Šabloni:
 	Press keys…	Pritisnite tastere…
 	Pressure	Pritisak
 	Preview	Pregled
@@ -905,11 +905,11 @@
 	Print…	Štampaj…
 	Profile	Profil
 	Progressive	Progresivno
-	Proof Setup	Podešavanje probnog otiska
+	Proof Setup	Podešavanje probnog prikaza
 	Properties	Svojstva
 	Protect	Zaštiti
 	PRs	PR-ovi
-	Public Domain	Javno vlasništvo
+	Public Domain	Javno dobro
 	Punctuation	Interpunkcija
 	Purple	Ljubičasta
 	Pyramid	Piramida
@@ -918,7 +918,7 @@
 	Radial	Radijalno
 	Radial Blur	Radijalno zamućenje
 	Radial Blur…	Radijalno zamućenje…
-	Radial Gradient	Radijalni preliv
+	Radial Gradient	Radijalni gradijent
 	Radius	Poluprečnik
 	Radius:	Poluprečnik:
 	Random	Nasumično
@@ -933,37 +933,37 @@
 	Recent Colors	Nedavne boje
 	Recent Files	Nedavne datoteke
 	Recover	Oporavi
-	Rectangle	Pravougaonik
+	Rectangle	Pravougaona
 	Rectangle Tool	Alatka za pravougaonik
 	Rectangular	Pravougaono
 	Red	Crvena
 	Redo	Ponovi
 	Reduce Noise	Smanji šum
-	Refine	Doradi
-	Reflected	Odraženo
+	Refine	Doteraj
+	Reflected	Reflektivno
 	Refresh	Osveži
 	Regular	Obično
 	Relative	Relativno
-	Relative Colorimetric	Relativno kolorimetrijsko
+	Relative Colorimetric	Relativno kolorimetrijski
 	Relaxed	Opušteno
 	Relief	Reljef
 	Reload	Ponovo učitaj
 	Remove	Ukloni
 	Remove Background	Ukloni pozadinu
-	Remove from favorites	Ukloni iz omiljenog
+	Remove from favorites	Ukloni iz omiljenih
 	Rename	Preimenuj
 	Rename Group…	Preimenuj grupu…
 	Rename Style	Preimenuj stil
 	Rename…	Preimenuj…
-	Repeat	Ponovi
+	Repeat	Ponavljaj
 	Replace	Zameni
 	Replace:	Zameni:
 	Reply	Odgovori
 	Report	Izveštaj
 	Report an Issue…	Prijavi problem…
 	Reselect	Ponovo izaberi
-	Reset	Vrati
-	Reset Preferences	Vrati postavke
+	Reset	Resetuj
+	Reset Preferences	Resetuj podešavanja
 	Reset…	Resetuj…
 	Resize panel window	Promeni veličinu prozora panela
 	Resize panels	Promeni veličinu panela
@@ -975,16 +975,16 @@
 	Reveal in Finder	Prikaži u Finder-u
 	Reverse	Obrni
 	Reverse the order	Obrni redosled
-	Revert	Vrati prethodno stanje
+	Revert	Vrati sačuvano
 	Review	Pregled
 	RGB	RGB
-	RGB Color	RGB boja
+	RGB Color	RGB boje
 	RGB:	RGB:
 	Right	Desno
 	Right Diagonal	Desna dijagonala
 	Right:	Desno:
 	Rotate	Rotiraj
-	Rotate:	Rotiraj:
+	Rotate:	Rotacija:
 	Rotation	Rotacija
 	Rotation:	Rotacija:
 	Rounded Rectangle	Zaokružen pravougaonik
@@ -1006,12 +1006,12 @@
 	Save as Template	Sačuvaj kao šablon
 	Save as Template…	Sačuvaj kao šablon…
 	Save As…	Sačuvaj kao…
-	Save Preset…	Sačuvaj podešavanje…
-	Save Selection	Sačuvaj izbor
-	Save Selection…	Sačuvaj izbor…
+	Save Preset…	Sačuvaj šablon…
+	Save Selection	Sačuvaj selekciju
+	Save Selection…	Sačuvaj selekciju…
 	Saved	Sačuvano
 	Save…	Sačuvaj…
-	Scale	Razmera
+	Scale	Skaliranje
 	Scale:	Razmera:
 	Scaling	Skaliranje
 	Scratch Disks	Radni diskovi
@@ -1022,7 +1022,7 @@
 	Search	Pretraga
 	Security	Bezbednost
 	Segments	Segmenti
-	Select	Izaberi
+	Select	Selekcija
 	Select All	Izaberi sve
 	Select Objects	Izaberi objekte
 	Select:	Izaberi:
@@ -1031,24 +1031,24 @@
 	Selection Tool	Alatka za izbor
 	Selective	Selektivno
 	Send Backward	Pomeri nazad
-	Send to Back	Postavi iza svih
+	Send to Back	Premesti na dno
 	Sensitivity	Osetljivost
 	Sent to {printer}	Poslato na {printer}
 	Services	Usluge
 	Set	Postavi
 	Set as Default	Postavi kao podrazumevano
-	Set:	Postavi:
+	Set:	Skup:
 	Settings	Podešavanja
 	Settings:	Podešavanja:
 	Settings…	Podešavanja…
 	Shadow	Senka
-	Shadows	Tamni tonovi
+	Shadows	Senke
 	Shape	Oblik
 	Shape Effects	Efekti oblika
 	Shape:	Oblik:
 	Shapes	Oblici
 	Share	Deli
-	Sharpen	Izoštri
+	Sharpen	Izoštravanje
 	Sharpness	Oštrina
 	Shift	Shift
 	Short Lines	Kratke linije
@@ -1058,7 +1058,7 @@
 	Show	Prikaži
 	Show All	Prikaži sve
 	Show Grid	Prikaži mrežu
-	Show Guides	Prikaži vođice
+	Show Guides	Prikaži vodilje
 	Show in Folder	Prikaži u fascikli
 	Show Mask	Prikaži masku
 	Show Mesh	Prikaži mrežu deformacije
@@ -1075,21 +1075,21 @@
 	Slice	Isečak
 	Slice Options	Opcije isečka
 	Slice Options…	Opcije isečka…
-	Slice Tool	Alatka za isečke
+	Slice Tool	Alatka za isecanje na isečke
 	Slices	Isečci
-	Small	Malo
-	Small Caps	Kapitelke
+	Small	Mala
+	Small Caps	Mala slova
 	Smart Blur	Pametno zamućenje
 	Smart Blur…	Pametno zamućenje…
-	Smart Guides	Pametne vođice
-	Smart quotes	Tipografski navodnici
+	Smart Guides	Pametne vodilje
+	Smart quotes	Pametni navodnici
 	Smoothness	Glatkoća
 	Snap to Grid	Prianjaj uz mrežu
 	Soft	Meko
 	Soft Light	Meko svetlo
-	Soften	Umekšaj
+	Soften	Omekšaj
 	Softness	Mekoća
-	Solarize	Solarizuj
+	Solarize	Solarizacija
 	Sort	Sortiraj
 	Sort by	Sortiraj po
 	Source	Izvor
@@ -1106,7 +1106,7 @@
 	Spherize	Pretvori u sferu
 	Split	Podeli
 	Spot Color	Posebna boja
-	Spray Radius	Poluprečnik prskanja
+	Spray Radius	Poluprečnik raspršavanja
 	Square	Kvadratno
 	Square Size	Veličina kvadrata
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
@@ -1123,7 +1123,7 @@
 	Stippled	Tačkasto
 	Stop	Zaustavi
 	Strength	Jačina
-	Stretch	Razvuci
+	Stretch	Rastegni
 	Strikethrough	Precrtano
 	Stroke	Potez
 	Stroke Color	Boja poteza
@@ -1134,20 +1134,20 @@
 	Style	Stil
 	Style:	Stil:
 	Styles	Stilovi
-	Stylize	Stilizuj
+	Stylize	Stilizacija
 	Subdivisions	Podele
 	Subject	Tema
-	Subscript	Indeks dole
+	Subscript	Indeks
 	Subset	Podskup
 	Subtitle	Podnaslov
-	Subtract	Oduzmi
+	Subtract	Oduzimanje
 	Sumi-e	Sumi-e
 	Summary	Sažetak
-	Superscript	Indeks gore
+	Superscript	Eksponent
 	Swatches	Uzorci boja
 	Symbol	Simbol
 	Symbols	Simboli
-	Sync with system	Uskladi sa sistemom
+	Sync with system	Usklađeno sa sistemom
 	System	Sistem
 	Tab	Tab
 	Table	Tabela
@@ -1155,7 +1155,7 @@
 	Tables	Tabele
 	Tabloid	Tabloid
 	Tabs	Tabulatori
-	Taper	Suženje
+	Taper	Sužavanje kraja
 	Target	Cilj
 	Target:	Cilj:
 	Temperature	Temperatura
@@ -1170,7 +1170,7 @@
 	This document has no bookmarks.	Ovaj dokument nema obeleživače.
 	Threshold	Prag
 	Thumbnails	Sličice
-	Tile	Pločica
+	Tile	Popločaj
 	Tile Size	Veličina pločice
 	Tilt	Nagib
 	Time	Vreme
@@ -1183,7 +1183,7 @@
 	Tolerance	Tolerancija
 	Tolerance:	Tolerancija:
 	Tool	Alatka
-	Toolbars	Trake sa alatima
+	Toolbars	Trake alatki
 	Tools	Alati
 	Top	Gore
 	Top Left	Gore levo
@@ -1191,16 +1191,16 @@
 	Top:	Gore:
 	Total	Ukupno
 	Total:	Ukupno:
-	Tracking	Praćenje
+	Tracking	Razmak između slova
 	Transform	Transformacija
 	Translate	Prevedi
-	Transparency	Transparentnost
+	Transparency	Providnost
 	Transparent	Providno
 	Trap…	Preklop boja…
 	Triangle	Trougao
-	Turbulent	Vrtložno
-	Twirl	Vrtlog
-	Twist	Uvrtanje
+	Turbulent	Turbulentno
+	Twirl	Uvrtanje
+	Twist	Zavrtanje
 	Type	Tip
 	Type Tool	Alatka za tekst
 	Type:	Vrsta:
@@ -1210,8 +1210,8 @@
 	Underline	Podvučeno
 	Undo	Opozovi
 	Undo {action}	Opozovi {action}
-	Ungroup	Razgrupisanje
-	Uniform	Ujednačeno
+	Ungroup	Razgrupiši
+	Uniform	Ravnomerno
 	Union	Unija
 	Units	Jedinice
 	Unknown	Nepoznato
@@ -1233,9 +1233,9 @@
 	Version {version}	Verzija {version}
 	Vertical	Uspravno
 	Vertical Alignment	Uspravno poravnanje
-	Vertical Type Tool	Alatka za uspravni tekst
-	Vertically	Uspravno
-	Very High	Veoma visoko
+	Vertical Type Tool	Alatka za vertikalni tekst
+	Vertically	Vertikalno
+	Very High	Veoma visoka
 	Vibrance	Živost boja
 	Video	Video
 	View	Prikaz
@@ -1246,18 +1246,18 @@
 	W:	Š:
 	Warning	Upozorenje
 	Warnings	Upozorenja
-	Warp	Deformiši
+	Warp	Krivljenje
 	Watermark	Vodeni žig
-	Wave	Talasasto
+	Wave	Talas
 	Wave…	Talas…
 	Web	Veb
 	Website	Veb-sajt
 	Weight	Debljina
-	Wet	Vlažno
+	Wet	Vlažnost
 	White	Bela
 	White Intensity	Intenzitet bele
-	White Is High	Bela označava visoko
-	Whites	Beli tonovi
+	White Is High	Bela je visoko
+	Whites	Bele
 	Width	Širina
 	Width and Height	Širina i visina
 	Width:	Širina:
@@ -1274,11 +1274,11 @@
 	yesterday	juče
 	Your changes will be lost if you don't save them.	Vaše izmene će biti izgubljene ako ih ne sačuvate.
 	Zoom	Zumiranje
-	Zoom In	Uvećaj
+	Zoom In	Uvećaj prikaz
 	Zoom in	Uvećaj
-	Zoom Out	Umanji
+	Zoom Out	Umanji prikaz
 	Zoom out	Umanji
-	Zoom Tool	Alatka za zumiranje
+	Zoom Tool	Alatka lupa
 	{n} files	{n} datoteka
 	{n} h ago	pre {n} č
 	{n} min ago	pre {n} min

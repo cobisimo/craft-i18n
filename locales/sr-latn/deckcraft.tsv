@@ -13,7 +13,7 @@
 
 	  Fixed date (empty = update automatically):	  Fiksni datum (prazno = automatsko ažuriranje):
 	  Footer text:	  Tekst podnožja:
-	  Present  	  Prezentuj  
+	  Present  	  Prezentuj
 	 (not checked)	 (nije provereno)
 	 — Edited	 — Izmenjeno
 	(no spelling suggestions)	(nema pravopisnih predloga)
@@ -172,7 +172,7 @@
 	Delete Columns	Obriši kolone
 	Delete Comment	Obriši komentar
 	Delete cropped areas of pictures	Obriši isečene delove slika
-	Delete Guide	Obriši vođicu
+	Delete Guide	Obriši vodilju
 	Delete Layout	Obriši raspored
 	Delete Point	Obriši tačku
 	Delete Repeated Word	Obriši ponovljenu reč
@@ -184,7 +184,7 @@
 	Demote	Spusti nivo
 	Design	Dizajn
 	Design\nIdeas	Ideje za\ndizajn
-	Display drawing guides on screen	Prikaži vođice za crtanje na ekranu
+	Display drawing guides on screen	Prikaži vodilje za crtanje na ekranu
 	Display grid on screen	Prikaži mrežu na ekranu
 	Distribute Columns	Ravnomerno razmesti kolone
 	Distribute Horizontally	Rasporedi horizontalno
@@ -347,7 +347,7 @@
 	More presentations	Još prezentacija
 	More templates	Još šablona
 	More themes	Još tema
-	Move Guide	Pomeri vođicu
+	Move Guide	Pomeri vodilju
 	Move Handle	Pomeri ručicu
 	Move Point	Pomeri tačku
 	Move Section	Pomeri odeljak
@@ -556,7 +556,7 @@
 	Shape Outline	Kontura oblika
 	Shape\nStyles	Stilovi\noblika
 	Show Media Controls	Prikaži kontrole medija
-	Show smart guides	Prikaži pametne vođice
+	Show smart guides	Prikaži pametne vodilje
 	Show type	Vrsta projekcije
 	Show without animation	Prikaži bez animacije
 	Show without narration	Prikaži bez naracije
@@ -659,7 +659,7 @@
 	Widescreen (16:9)	Široki ekran (16:9)
 	Width (pixels):	Širina (pikseli):
 	Width ({abbr}):	Širina ({abbr}):
-	Width: 	Širina: 
+	Width: 	Širina:
 	Window title bar	Naslovna traka prozora
 	With	Sa
 	With:	Sa:

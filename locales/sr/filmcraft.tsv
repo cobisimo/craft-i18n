@@ -179,7 +179,7 @@
 	Add Edit to All Tracks	Додај рез на све траке
 	Add Flash Cue Marker…	Додај маркер Фласх знака…
 	Add Frame Hold	Додај задржавање сличице
-	Add Guide…	Додај вођицу…
+	Add Guide…	Додај водиљу…
 	Add keyframe	Додај кључну сличицу
 	Add Lumetri Color to clip	Додај Lumetri боје снимку
 	Add Marker	Додај маркер
@@ -275,7 +275,7 @@
 	Apply Default Transitions to Selection	Примени подразумеване прелазе на избор
 	Apply Default Transitions to Selection (Shift+D)	Примени подразумеване прелазе на избор (Shift+D)
 	Apply Default Video Transition	Примени подразумевани видео прелаз
-	Apply Guide Template	Примени предложак вођица
+	Apply Guide Template	Примени предложак водиља
 	Apply Match	Примени подударање
 	Apply to Selected Clips	Примени на изабране клипове
 	Apply Video Transition	Примени видео прелаз
@@ -785,7 +785,7 @@
 	Delete Empty Caption Tracks	Избриши празне траке титлова
 	Delete files older than	Бриши датотеке старије од
 	Delete Graphic Layer	Избриши графички слој
-	Delete Guide Template	Избриши предложак вођица
+	Delete Guide Template	Избриши предложак водиља
 	Delete Media Cache Files	Избриши кеш датотеке медија
 	Delete oldest files when the cache exceeds	Бриши најстарије датотеке кад кеш премаши
 	Delete Preset	Избриши предложак
@@ -1206,7 +1206,7 @@
 	Grid spacing:	Размак мреже:
 	Growing Files	Датотеке које расту
 	Grunge & Distort	Грунге и изобличење
-	Guide Templates	Предлошци вођица
+	Guide Templates	Предлошци водиља
 	GuitarSuite	Гуитарсуите
 	H.264	Х.264
 	H.264 1920×1080 for video sharing sites, VBR 1 pass, 16 Mbps	Х.264 1920×1080 за сајтове за дељење видеа, VBR 1 пролаз, 16 Мбпс
@@ -1759,7 +1759,7 @@
 	No Motion	Без покрета
 	No multi-camera clip at the playhead	Нема клипа с више камера на глави за репродукцију
 	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Нема инсталираних додатака. Промене ће ступити на снагу при следећем покретању FilmCraft-а.
-	No saved guide templates.	Нема сачуваних предложака вођица.
+	No saved guide templates.	Нема сачуваних предложака водиља.
 	No Scroll	Без померања
 	No templates match.	Ниједан предложак не одговара.
 	No text graphics in this sequence. Add text with the Type tool.	У овој секвенци нема текстуалних графика. Додајте текст алатом за текст.
@@ -2241,8 +2241,8 @@
 	Save changes to “{project_name}” before closing?	Сачувати промене у „{project_name}” пре затварања?
 	Save current settings as:	Сачувај тренутне поставке као:
 	Save Current View Preset	Сачувај тренутни предложак приказа
-	Save Guides as Template	Сачувај вођице као предложак
-	Save Guides as Template…	Сачувај вођице као предложак…
+	Save Guides as Template	Сачувај водиље као предложак
+	Save Guides as Template…	Сачувај водиље као предложак…
 	Save Preset	Сачувај предложак
 	Save preset as:	Сачувај предложак као:
 	Save Project	Сачувај пројекат

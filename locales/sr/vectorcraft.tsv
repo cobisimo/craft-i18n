@@ -61,7 +61,7 @@
 	Decorative	Декоративни
 	Definition	Дефиниција
 	Delete Anchor Point Tool	Алатка за брисање сидришне тачке
-	Delete Guide	Обриши вођицу
+	Delete Guide	Обриши водиљу
 	Delete Point	Обриши тачку
 	Detail	Детаљи
 	Diffuse	Расипање
@@ -120,7 +120,7 @@
 	Missing Fonts	Фонтови који недостају
 	Miter	Шиљато
 	Monochromatic	Једнобојно
-	Move Guide	Помери вођицу
+	Move Guide	Помери водиљу
 	New Brush	Нова четкица
 	New file	Нови фајл
 	New Group…	Нова група…
@@ -491,7 +491,7 @@ swatch	[Registration]	[Регистрација]
 	Add Fonts	Додај фонтове
 	Add Freeform Line	Додај линију слободног облика
 	Add Freeform Point	Додај тачку слободног облика
-	Add Guides	Додај вођице
+	Add Guides	Додај водиље
 	Add JavaScript File	Додај JavaScript датотеку
 	Add Light	Додај светло
 	Add Mesh Line	Додај линију мреже
@@ -536,7 +536,7 @@ swatch	[Registration]	[Регистрација]
 	Align to Path	Поравнај с путањом
 	Align To:	Поравнај с:
 	Align:	Поравнај:
-	Alignment Guides	Вођице за поравнање
+	Alignment Guides	Водиље за поравнање
 	All Affected Objects	Сви захваћени објекти
 	All Artwork Above	Сав цртеж изнад
 	All colours are within the CMYK gamut	Све боје су у CMYK опсегу
@@ -1021,7 +1021,7 @@ swatch	Coffee	Кафа
 	Constrain	Ограничи
 	Constrain Angle	Ограничи угао
 	Constrain Width and Height Proportions	Задржи пропорције ширине и висине
-	Construction Guides	Конструкцијске вођице
+	Construction Guides	Конструкцијске водиље
 	Continue in Background	Настави у позадини
 	Control	Контрола
 @msg	control must be fillStroke, coloring, drawMode or screenMode	control мора бити fillStroke, coloring, drawMode или screenMode
@@ -1062,7 +1062,7 @@ swatch	Copper	Бакарна
 	Copy Artboard	Копирај радну плочу
 	Copy Color Value (Hex)	Копирај вредност боје (hex)
 	Copy Fonts Used in the Document	Копирај фонтове кориштене у документу
-	Copy Guide	Копирај вођицу
+	Copy Guide	Копирај водиљу
 	Copy in Perspective	Копирај у перспективи
 	Copy into the document's folder	Копирај у фолдер документа
 	Copy Links	Копирај везе
@@ -1097,9 +1097,9 @@ swatch	Copper	Бакарна
 	Create Compound Path From Ellipses	Креирај сложену путању од елипси
 	Create Dimension	Креирај коту
 	Create Document	Направи документ
-	Create from Guides	Креирај из вођица
-@msg	Create from Guides: the document has no artboard	Креирај из вођица: документ нема радну плочу
-@msg	Create from Guides: the guides make more than {MAX_PIECES} slices	Креирај из вођица: вођице праве више од {MAX_PIECES} исечака
+	Create from Guides	Креирај из водиља
+@msg	Create from Guides: the document has no artboard	Креирај из водиља: документ нема радну плочу
+@msg	Create from Guides: the guides make more than {MAX_PIECES} slices	Креирај из водиља: водиље праве више од {MAX_PIECES} исечака
 	Create from Selection	Креирај из избора
 @msg	Create from Selection: the selection has no area	Креирај из избора: избор нема површину
 	Create From:	Креирај из:
@@ -1122,7 +1122,7 @@ swatch	Copper	Бакарна
 	Create Report	Креирај извештај
 	Create Slice	Креирај исечак
 	Create Slice from Selection	Креирај исечак из избора
-	Create Slices from Guides	Креирај исечке из вођица
+	Create Slices from Guides	Креирај исечке из водиља
 	Create Sub-folders	Креирај подфолдере
 	Create Text	Креирај текст
 	Create Trim Marks	Креирај ознаке за обрезивање
@@ -1194,7 +1194,7 @@ swatch	Cyan Green	Цијан-зелена
 	Delete Graphic Style	Избриши графички стил
 	Delete Graphic Style (Alt-click: without asking)	Избриши графички стил (Alt-клик: без питања)
 	Delete Graphic Styles	Избриши графичке стилове
-	Delete Guides	Избриши вођице
+	Delete Guides	Избриши водиље
 	Delete Library	Избриши библиотеку
 	Delete Library Group	Избриши групу библиотеке
 	Delete Library Item	Избриши ставку библиотеке
@@ -1459,7 +1459,7 @@ swatch	Emerald	Смарагдна
 	Enable Background Save	Омогући чување у позадини
 	Enable Contextual Task Bar	Омогући контекстну траку задатака
 	Enable copying of text, images and other content	Омогући копирање текста, слика и осталог садржаја
-	Enable Guides for 9-Slice Scaling	Омогући вођице за скалирање у 9 делова
+	Enable Guides for 9-Slice Scaling	Омогући водиље за скалирање у 9 делова
 	Enable in-menu font previews	Омогући прегледе фонтова у менију
 	Enable Missing Glyph Protection	Омогући заштиту од недостајућих глифова
 	Enable Opacity Mask	Омогући маску непрозирности
@@ -1717,7 +1717,7 @@ file-filter	Flattener presets	Предлошци спљоштавања
 	General › Thumbnails	Опћенито › Сличице
 	Generate CSS	Генериши CSS
 	Generate CSS: the whole document's CSS while nothing is selected	Генериши CSS: CSS целог документа кад ништа није изабрано
-	Geometric Guides	Геометријске вођице
+	Geometric Guides	Геометријске водиље
 	Get Preferences	Преузми поставке
 	Get Text Range	Преузми распон текста
 	GIF, 128 colours	GIF, 128 боја
@@ -1790,9 +1790,9 @@ swatch	Green	Зелена
 	Group Selection	Избор групе
 	Group Selection Tool	Алат за избор групе
 	Growth:	Раст:
-	Guide	Вођица
-	Guides & Grid	Вођице и мрежа
-@msg	guides are locked	вођице су закључане
+	Guide	Водиља
+	Guides & Grid	Водиље и мрежа
+@msg	guides are locked	водиље су закључане
 	Gutter:	Међупростор:
 	H Spacing:	Хоризонтални размак:
 	Hair Space	Танки размак
@@ -1824,7 +1824,7 @@ swatch	Green	Зелена
 	Hide Corner Widget for angles greater than	Сакриј widget угла за углове веће од
 	Hide Edges	Сакриј ивице
 	Hide Gradient Annotator	Сакриј анотатор градијента
-	Hide Guides	Сакриј вођице
+	Hide Guides	Сакриј водиље
 	Hide Hidden Characters	Сакриј скривене знакове
 	Hide Live Paint Gaps	Сакриј празнине живог бојења
 	Hide Note	Сакриј белешку
@@ -1869,7 +1869,7 @@ effect	Horizontal	Хоризонтално
 	Horizontal Distribute Space	Хоризонтална расподела размака
 	Horizontal Dividers:	Хоризонтални разделници:
 	Horizontal Grid:	Хоризонтална мрежа:
-	Horizontal Guide	Хоризонтална вођица
+	Horizontal Guide	Хоризонтална водиља
 	Horizontal Plane	Хоризонтална раван
 	Horizontal Scale %	Хоризонтална скала %
 	Horizontal:	Хоризонтално:
@@ -2224,8 +2224,8 @@ swatch	Magenta	Магента
 	Make Dynamic	Учини динамичким
 	Make Envelope	Направи омотницу
 	Make Graph Dynamic	Учини графикон динамичким
-	Make Guides	Направи вођице
-@msg	Make Guides: select paths	Направи вођице: изаберите путање
+	Make Guides	Направи водиље
+@msg	Make Guides: select paths	Направи водиље: изаберите путање
 	Make Image Dynamic	Учини слику динамичком
 	Make Intertwine	Направи Intertwine
 	Make Live Paint	Направи живо бојење
@@ -2335,7 +2335,7 @@ swatch	Magenta	Магента
 	Move Envelope Mesh Point	Помери тачку мреже омотнице
 	Move Envelope Point	Помери тачку омотнице
 	Move Graphic Style	Премести графички стил
-	Move Guide to Layer	Премести вођицу у слој
+	Move Guide to Layer	Премести водиљу у слој
 	Move in Perspective	Помери у перспективи
 	Move Library Group	Премести групу библиотеке
 	Move Library Item to Group	Премести ставку библиотеке у групу
@@ -3144,8 +3144,8 @@ effect	Regular	Обично
 	Release Compound Path	Ослободи сложену путању
 	Release Compound Shape	Ослободи сложени облик
 	Release Envelope	Ослободи омотницу
-	Release Guides	Ослободи вођице
-@msg	Release Guides: no guides	Ослободи вођице: нема вођица
+	Release Guides	Ослободи водиље
+@msg	Release Guides: no guides	Ослободи водиље: нема водиља
 	Release Image Trace	Ослободи праћење слике
 	Release Intertwine	Ослободи Intertwine
 	Release Live Paint	Ослободи живо бојење
@@ -3181,7 +3181,7 @@ effect	Regular	Обично
 	Remove Brush Stroke	Уклони потез четкицом
 	Remove Color Profile…	Уклони профил боја…
 	Remove Effect	Уклони ефекат
-	Remove Guide	Уклони вођицу
+	Remove Guide	Уклони водиљу
 	Remove Item	Уклони ставку
 	Remove JavaScript File	Уклони JavaScript датотеку
 	Remove Plug-in	Уклони додатак
@@ -3536,7 +3536,7 @@ swatch	Sand	Песак
 	Select Fills	Изабери испуне
 	Select Freeform Point	Изабери тачку слободног облика
 	Select Gradient Stop	Изабери тачку градијента
-	Select Guides	Изабери вођице
+	Select Guides	Изабери водиље
 	Select objects to see their CSS, or Generate CSS for the whole document.	Изаберите објекте да видите њихов CSS или Генериши CSS за цео документ.
 @msg	select objects, not layers	изаберите објекте, а не слојеве
 @msg	select one path, or give its `id`	изаберите једну путању или наведите њен `id`
@@ -3738,8 +3738,8 @@ swatch	Sand	Песак
 	Small Thumbnail View	Приказ малих сличица
 	Smaller ↔ Larger	Мање ↔ веће
 	Smallest File Size	Најмања величина датотеке
-	Smart Guides (View → Smart Guides)	Паметне вођице (Приказ → Паметне вођице)
-	Smart Guides (⌘U)	Паметне вођице (⌘U)
+	Smart Guides (View → Smart Guides)	Паметне водиље (Приказ → Паметне водиље)
+	Smart Guides (⌘U)	Паметне водиље (⌘U)
 	Smart Punctuation…	Паметна интерпункција…
 	Smooth Color	Глатка боја
 	Smooth Tool	Алат за заглађивање
@@ -3777,7 +3777,7 @@ effect	Soft	Меко
 3d	Space	Простор
 	Space After Paragraph	Размак након пасуса
 	Space Before Paragraph	Размак пре пасуса
-	Spacing Guides	Вођице размака
+	Spacing Guides	Водиље размака
 @msg	span must be "object" or "selection", got {v}	span мора бити "object" или "selection", добивено {v}
 @msg	span: "selection" places a `gradient`, not a swatch	span: "selection" поставља `gradient`, а не узорак боје
 @msg	span: "selection" places a gradient: give `gradient`	span: "selection" поставља градијент: наведите `gradient`
@@ -3835,7 +3835,7 @@ effect	Soft	Меко
 @msg	stop {i}: `{k}` must be a number	тачка {i}: `{k}` мора бити број
 	Straight Line	Равна линија
 	Stray Points	Залутале тачке
-	Stretch Between Guides	Развуци између вођица
+	Stretch Between Guides	Развуци између водиља
 	Stretch to fit	Развуци да стане
 	Stretch to Fit Stroke Length	Развуци да стане у дужину потеза
 	String not closed	Низ знакова није затворен
@@ -3999,7 +3999,7 @@ file-filter	Templates	Предлошци
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	Графички процесор који је први покушан није могао приказати прозор, па се VectorCraft поново покренуо на {summary}
 @msg	The graphics were lost and couldn't be restarted.	Графика је изгубљена и није је могуће поново покренути.
 @msg	The graphics were lost and have been restarted	Графика је изгубљена и поново је покренута
-@msg	the guide is on a hidden or locked layer	вођица је на скривеном или закључаном слоју
+@msg	the guide is on a hidden or locked layer	водиља је на скривеном или закључаном слоју
 @msg	the image can't be read as a texture	слика се не може читати као текстура
 @msg	the image has no usable size or position	слика нема употребљиву величину или положај
 @msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	Слика има {_1} × {_2} пиксела, више од {LARGE_TRACE_SIDE} по страни: прати се, али спорије. Предложак ниже верости или мања копија слике прате се брже.
@@ -4279,7 +4279,7 @@ diagnostics	ui	интерфејс
 	Unlock All	Откључај све
 	Unlock All Layers	Откључај све слојеве
 	Unlock Grid	Откључај мрежу
-	Unlock Guides	Откључај вођице
+	Unlock Guides	Откључај водиље
 	Unlock Variables	Откључај варијабле
 	Unnamed Objects	Неименовани објекти
 	Unprintable margin:	Маргина која се не штампа:
@@ -4398,7 +4398,7 @@ effect	Vertical	Вертикално
 	Vertical Distribute Space	Вертикална расподела размака
 	Vertical Distribute Top	Вертикална расподела горе
 	Vertical Dividers:	Вертикални разделници:
-	Vertical Guide	Вертикална вођица
+	Vertical Guide	Вертикална водиља
 	Vertical Scale %	Вертикална скала %
 	Vertical Type	Вертикални текст
 	Vertical Type on a Path	Вертикални текст на путањи
