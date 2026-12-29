@@ -1530,6 +1530,7 @@ swatch	Aqua	水绿色
 	Arrows	箭头画笔
 @msg	arrowScale must be [start, end]	arrowScale 必须是 [start, end]
 	Art	图稿
+page-box	Art	图稿
 	Art & Illustration	艺术和插画
 	Art and Bright Colors	艺术和亮色
 	Art Brush	艺术画笔
@@ -1771,6 +1772,7 @@ swatch	Black	黑色
 	Black Overprint	黑色叠印
 	BLANK DOCUMENT PRESETS	空白文档预设
 	Bleed	出血
+page-box	Bleed	出血
 @msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}	bleed 必须为 0–{MAX_BLEED} pt：一个数字、[top, bottom, left, right] 或 {{top, bottom, left, right}}
 	Bleed:	出血：
 	Bleeds	出血
@@ -1818,6 +1820,7 @@ axis	Both	两者
 	Bottom to Top	从下到上
 	Bottom-Justified Tab	底对齐制表位
 	Bottom-to-Bottom Leading	基线至基线行距
+page-box	Bounding Box	定界框
 	Bounds	边界
 	Bounds (Fill Proportionally)	边界 (按比例填满)
 	Bounds (Fit Proportionally)	边界 (按比例符合)
@@ -2214,7 +2217,7 @@ swatch	Chocolate	巧克力色
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	已略去 VectorCraft 尚不能读取的 CMX 文本、图像、矩形、椭圆、剪切路径和其他对象
 	CMYK	CMYK
 	CMYK and Gray percent fields show and take whole numbers, and a color the Color panel's CMYK sliders convert to CMYK (such as a spectrum pick or a hex value) stores whole percents. When off, they show up to two decimals.	CMYK 和灰度百分比字段会以整数显示并接受整数输入；由“颜色”面板的 CMYK 滑块转换为 CMYK 的颜色（如光谱选取值或十六进制值）也会以整数百分比存储。关闭后，最多显示两位小数。
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK 颜色以其本身的数值打印；关闭时，也会经过色彩设置处理。
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK 颜色以其本身的数值打印；关闭时，也会经过色彩设置处理。
 	CMYK Equivalents	CMYK 等效值
 	CMYK Images	CMYK 图像
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	采样无法按 CMYK 读取的 CMYK 图像已按 RGB 导入
@@ -2355,7 +2358,7 @@ swatch	Coffee	咖啡色
 	Complementary Teal	蓝绿，互补色
 	Complexity:	复杂度：
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer 必须是 "singleLine"、"everyLine"、"standardSingleLine" 或 "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	复合颜色会转换为此配置文件；其为 CMYK 配置文件时，分色也会使用它。
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	复合颜色会转换为此配置文件；其为 CMYK 配置文件时，分色也会使用它。
 	Composite Fonts	复合字体
 file-filter	Composite fonts	复合字体
 	Composite Fonts…	复合字体…
@@ -2613,6 +2616,7 @@ swatch	Copper	铜色
 	Crisp	清晰
 	CRLF (Windows)	CRLF (Windows)
 	Croatian	克罗地亚语
+page-box	Crop	裁剪
 @msg	crop `{_1}`: only PDF pages have art, trim, bleed and media boxes; use "crop" or "bounding"	crop `{_1}`：只有 PDF 页面才有 art、trim、bleed 和 media 框；请使用 "crop" 或 "bounding"
 	Crop Image	裁剪图像
 	Crop Marks	裁切标记
@@ -3735,6 +3739,7 @@ file-filter	Flattener presets	拼合预设
 	Font Style:	字体样式：
 	Font Technology	字体技术
 @id	fontPicker.classScript	手写花体
+@id	fontPicker.formatVariable	可变
 	Fonts added in the last 30 days	最近 30 天内添加的字体
 	Fonts in Document	文档中的字体
 	Fonts in Document: {count}	文档中的字体：{count}
@@ -3747,6 +3752,7 @@ file-filter	Flattener presets	拼合预设
 	Fonts whose licence doesn't allow embedding are not copied.	许可证不允许嵌入的字体不会被复制。
 	Fonts you install from Browse go here, for every Craft app.	从“浏览”安装的字体会显示在这里，供所有 Craft 应用使用。
 @id	fontsBrowse.filters	筛选条件
+@id	fontsBrowse.variable	可变
 @id	fontsPanel.display	展示
 	For Fractions:	对于小数部分：
 	For you	为你推荐
@@ -4233,7 +4239,7 @@ effect	Horizontal	水平
 	Horizontal Scale %	水平缩放 %
 	Horizontal Stripes	横条纹
 	Horizontal:	水平：
-	How colours outside the press's gamut are separated.	印刷机色域以外的颜色如何分色。
+	How colors outside the press's gamut are separated.	印刷机色域以外的颜色如何分色。
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	按一次箭头键移动所选对象的距离；按住 Shift 时移动十倍距离。
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	未指定位置时（例如从脚本粘贴），粘贴将副本向右和向下移动的距离；在应用中粘贴会把副本放在视图中央。
 	How hold shortcuts work	按住快捷键的工作方式
@@ -5092,6 +5098,7 @@ digits	Malayalam	马拉雅拉姆数字
 	Measurement Labels	测量标签
 	Measures objects with their strokes and shape-changing effects for size, position and alignment; shadows, glows and blurs are not measured.	在尺寸、位置和对齐中按对象的描边和改变形状的效果测量对象；阴影、发光和模糊不计入测量。
 	Media	介质
+page-box	Media	介质
 	Media Controls	媒体控制
 	Medium	中
 	Medium (150 ppi)	中 (150 ppi)
@@ -9591,6 +9598,7 @@ file-filter	Tracing presets	描摹预设
 	Triangle to Bar	三角至条形
 	Triangles	三角形
 	Trim	修边
+page-box	Trim	成品尺寸
 	Trim at Crossings	在交叉处修剪
 	Trim at Crossings Tool	在交叉处修剪工具
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	扩展外观时裁剪被遮挡的几何区域。实时预览保留完整表面。透明绘制或超出可见性处理限制的表面保留所有面。

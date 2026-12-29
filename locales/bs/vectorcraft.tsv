@@ -331,7 +331,7 @@ swatch	[Registration]	[Registracija]
 	All Affected Objects	Svi zahvaćeni objekti
 	All Artwork Above	Sav crtež iznad
 	All categories	Sve kategorije
-	All colours are within the CMYK gamut	Sve boje su unutar CMYK gamuta
+@msg	All colors are within the CMYK gamut	Sve boje su unutar CMYK gamuta
 	All in One Folder	Sve u jednom folderu
 	All on Active Artboard	Sve na aktivnoj radnoj ploči
 	All on Same Layers	Sve na istim slojevima
@@ -431,6 +431,7 @@ swatch	Aqua	Akva
 	Arrow (open)	Strelica (otvorena)
 	Arrowheads:	Vrhovi strelica:
 	Art	Crtež
+page-box	Art	Crtež
 	Art & Illustration	Umjetnost i ilustracija
 	Art and Bright Colors	Crtež i jarke boje
 	Art Brush	Umjetnička četkica
@@ -541,6 +542,7 @@ swatch	Black	Crna
 	Black Outline	Crni obris
 	BLANK DOCUMENT PRESETS	PREDLOŠCI PRAZNIH DOKUMENATA
 	Bleed	Napust
+page-box	Bleed	Napust
 	Bleed:	Napust:
 	Bleeds	Napusti
 	Blend	Stapanje
@@ -568,6 +570,7 @@ axis	Both	Obje
 	Bottom-Justified Tab	Tabulator poravnat na dno
 	Bottom-to-Bottom Leading	Prored od dna do dna
 	Bounding Box	Granični okvir
+page-box	Bounding Box	Granični okvir
 	Bounds	Granice
 	Bounds (Fill Proportionally)	Granice (proporcionalna ispuna)
 	Bounds (Fit Proportionally)	Granice (proporcionalno uklapanje)
@@ -761,7 +764,7 @@ swatch	Chocolate	Čokoladna
 @msg	closing needs three anchors	zatvaranje zahtijeva tri sidra
 	Clumped	Nakupljeno
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK boje se štampaju vlastitim vrijednostima; kad je isključeno, prolaze i kroz postavke boja.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK boje se štampaju vlastitim vrijednostima; kad je isključeno, prolaze i kroz postavke boja.
 	CMYK Equivalents	CMYK ekvivalenti
 	CMYK profile in effect	Važeći CMYK profil
 swatch	Coffee	Kafa
@@ -835,7 +838,7 @@ swatch	Coffee	Kafa
 	Complementary 2	Komplementarne 2
 	Complete	Dovršeno
 	Complexity:	Složenost:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Kompozitne boje se pretvaraju u njega; separacije se razdvajaju njime kad je CMYK profil.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Kompozitne boje se pretvaraju u njega; separacije se razdvajaju njime kad je CMYK profil.
 	Compound	Složeno
 	Compound 2	Složeno 2
 	Compound Path	Složena putanja
@@ -981,6 +984,7 @@ swatch	Copper	Bakarna
 	Created	Kreirano
 	Created:	Kreirano:
 	CRLF (Windows)	CRLF (Windows)
+page-box	Crop	Izrezivanje
 	Crop Image	Izreži sliku
 	Crop Marks	Oznake za izrezivanje
 	Crop To	Izreži na
@@ -1576,6 +1580,7 @@ file-filter	Flattener presets	Predlošci spljoštavanja
 	Font store	Skladište fontova
 	Font Style:	Stil fonta:
 @id	fontPicker.classScript	Pisani
+@id	fontPicker.formatVariable	Varijabilni
 	Fonts in Document	Fontovi u dokumentu
 	Fonts in Document: {count}	Fontovi u dokumentu: {count}
 	fonts not copied: {fonts}	fontovi nisu kopirani: {fonts}
@@ -1583,6 +1588,7 @@ file-filter	Flattener presets	Predlošci spljoštavanja
 	Fonts whose licence doesn't allow embedding are not copied.	Fontovi čija licenca ne dozvoljava ugrađivanje ne kopiraju se.
 	Fonts you install from Browse go here, for every Craft app.	Ovdje se nalaze fontovi koje instalirate s kartice Pregledaj, za svaku aplikaciju Craft.
 @id	fontsBrowse.tabInstalled	Instalirani
+@id	fontsBrowse.variable	Varijabilni
 @id	fontsPanel.display	Za naslove
 	For Fractions:	Za razlomke:
 	Force	Prisili
@@ -1790,7 +1796,7 @@ effect	Horizontal	Vodoravno
 	Horizontal Plane	Vodoravna ravan
 	Horizontal Scale %	Vodoravna skala %
 	Horizontal:	Vodoravno:
-	How colours outside the press's gamut are separated.	Kako se razdvajaju boje izvan gamuta štamparije.
+	How colors outside the press's gamut are separated.	Kako se razdvajaju boje izvan gamuta štamparije.
 	HTML and Images	HTML i slike
 	Hyphen Limit:	Ograničenje crtica:
 	Hyphenate	Rastavljaj riječi
@@ -2215,6 +2221,7 @@ swatch	Magenta	Magenta
 @msg	Measured segment no longer exists	Izmjereni segment više ne postoji
 	Measurement Labels	Oznake mjerenja
 	Media	Medij
+page-box	Media	Medij
 	Medium (150 ppi)	Srednje (150 ppi)
 	Medium Dark	Srednje tamno
 	Medium Gaps	Srednje praznine
@@ -4278,6 +4285,7 @@ file-filter	Templates	Predlošci
 	Triangle (open)	Trougao (otvoreni)
 	Triangle to Bar	Trougao u traku
 	Trim	Obreži
+page-box	Trim	Završni format
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Obreži prekrivenu geometriju pri Proširi izgled. Pregled uživo zadržava cijelu površinu. Prozirne boje i površine koje premašuju ograničenja vidljivosti zadržavaju sva lica.
 	Trim mark weight:	Debljina oznaka za obrezivanje:
 	Trim marks	Oznake za obrezivanje

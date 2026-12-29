@@ -339,7 +339,7 @@
 	All Caps	მთავრული
 	All Categories	ყველა კატეგორია
 	All categories	ყველა კატეგორია
-	All colours are within the CMYK gamut	ყველა ფერი CMYK-ის გამის ფარგლებშია
+@msg	All colors are within the CMYK gamut	ყველა ფერი CMYK-ის გამის ფარგლებშია
 	All in One Folder	ყველა ერთ საქაღალდეში
 	All Layers	ყველა შრე
 	All on Active Artboard	ყველა აქტიურ სამუშაო დაფაზე
@@ -455,6 +455,7 @@ theme	Appearance	იერსახე
 	Arrow (open)	ისარი (ღია)
 	Arrowheads:	ისრის წვერები:
 	Art	ნახატი
+page-box	Art	ნახატი
 	Art & Illustration	ხელოვნება და ილუსტრაცია
 	Art Brush	მხატვრული ფუნჯი
 	Art Brush Options	მხატვრული ფუნჯის პარამეტრები
@@ -593,6 +594,7 @@ theme	Appearance	იერსახე
 	Black Outline	შავი კონტური
 	BLANK DOCUMENT PRESETS	ცარიელი დოკუმენტის პრესეტები
 	Bleed	ჭრისპირა არე
+page-box	Bleed	ჭრისპირა არე
 	Bleed:	ჭრისპირა არე:
 	Bleeds	ჭრისპირა არეები
 	Blend	გადასვლა
@@ -630,6 +632,7 @@ axis	Both	ორივე
 	Bottom-to-Bottom Leading	სტრიქონთა დაშორება ქვედა კიდიდან ქვედა კიდემდე
 	Bottom:	ქვემოთ:
 	Bounding Box	შემომსაზღვრელი ჩარჩო
+page-box	Bounding Box	შემომსაზღვრელი ჩარჩო
 	Bounds	საზღვრები
 	Bounds (Fill Proportionally)	საზღვრები (პროპორციული შევსება)
 	Bounds (Fit Proportionally)	საზღვრები (პროპორციული მორგება)
@@ -857,7 +860,7 @@ axis	Both	ორივე
 	Cmd	Cmd
 	CMYK	CMYK
 	CMYK Color	CMYK ფერი
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK ფერები იბეჭდება საკუთარი მნიშვნელობებით; გამორთვისას ისინიც ფერის პარამეტრებს გადიან.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK ფერები იბეჭდება საკუთარი მნიშვნელობებით; გამორთვისას ისინიც ფერის პარამეტრებს გადიან.
 	CMYK Equivalents	CMYK ეკვივალენტები
 	CMYK profile in effect	მოქმედი CMYK პროფილი
 	CMYK:	CMYK:
@@ -953,7 +956,7 @@ axis	Both	ორივე
 	Complete	სრული
 	Complexity:	სირთულე:
 	Composite	კომპოზიტი
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	შედგენილი ფერები მასში გარდაიქმნება; სეპარაცია მისით ხდება, როცა ის CMYK პროფილია.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	შედგენილი ფერები მასში გარდაიქმნება; სეპარაცია მისით ხდება, როცა ის CMYK პროფილია.
 	Compound	კომპლექსური
 	Compound 2	კომპლექსური 2
 	Compound Path	შედგენილი ტრაექტორია
@@ -1117,6 +1120,7 @@ axis	Both	ორივე
 	Created:	შექმნილია:
 	CRLF (Windows)	CRLF (Windows)
 	Crop	ჩამოჭრა
+page-box	Crop	ჩამოჭრა
 	Crop Image	გამოსახულების ჩამოჭრა
 	Crop Marks	ჭრის ნიშნები
 	Crop To	ჩამოჭრა:
@@ -2109,7 +2113,7 @@ effect	Horizontal	ჰორიზონტალური
 	Horizontal Plane	ჰორიზონტალური სიბრტყე
 	Horizontal Scale %	ჰორიზონტალური მასშტაბი %
 	Horizontal:	ჰორიზონტალური:
-	How colours outside the press's gamut are separated.	როგორ სეპარირდება ფერები, რომლებიც საბეჭდი მანქანის გამის მიღმაა.
+	How colors outside the press's gamut are separated.	როგორ სეპარირდება ფერები, რომლებიც საბეჭდი მანქანის გამის მიღმაა.
 	HTML and Images	HTML და გამოსახულებები
 	Hue	ფერის ტონი
 	Hue Shift	ფერის ტონის წანაცვლება
@@ -2629,6 +2633,7 @@ lighting	Light	სინათლე
 @msg	Measured segment no longer exists	გაზომილი სეგმენტი აღარ არსებობს
 	Measurement Labels	გაზომვის წარწერები
 	Media	მედია
+page-box	Media	გვერდის სრული ზომა
 	Medium	საშუალო
 	Medium (150 ppi)	საშუალო (150 ppi)
 	Medium Dark	საშუალოდ ბნელი
@@ -5011,6 +5016,7 @@ file-filter	Templates	შაბლონები
 	Triangle (open)	სამკუთხედი (ღია)
 	Triangle to Bar	სამკუთხედიდან ზოლამდე
 	Trim	წაკვეთა
+page-box	Trim	საბოლოო ზომა
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	იერსახის გაშლისას დაფარული გეომეტრიის მოჭრა. ცოცხალი წინასწარი ნახვა სრულ ზედაპირს ინარჩუნებს. გამჭვირვალე საღებავები და ხილვადობის ზღვარს გადაცილებული ზედაპირები ყველა წახნაგს ინარჩუნებენ.
 	Trim mark weight:	ჭრის ნიშნის სისქე:
 	Trim marks	ჭრის ნიშნები
