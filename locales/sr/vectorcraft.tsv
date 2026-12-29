@@ -227,67 +227,67 @@
 	  — missing	  — недостаје
 	  — substituted by {style}	  — замењено стилом {style}
 	  — {n} characters from another font	  — {n} знакова из другог фонта
-	 a pin to warp  |  	 прибадачу за искривљење  |
-	 a point to edit it  |  	 тачку да је уредите  |
-	 a stroke to add a width point  |  	 потез да додате тачку ширине  |
+	 a pin to warp  |  	 прибадачу за искривљење  |  
+	 a point to edit it  |  	 тачку да је уредите  |  
+	 a stroke to add a width point  |  	 потез да додате тачку ширине  |  
 	 across a selected object to set the gradient direction	 преко изабраног објекта да поставите смер градијента
-	 across paths to push them along  |  	 преко путања да их гурате  |
-	 an anchor or path segment to select it  |  	 сидро или сегмент путање да га одаберете  |
-	 an object to copy its attributes  |  	 објекат да копирате његове атрибуте  |
-	 an object, then another to blend them  |  	 објекат, затим други да их стопите  |
+	 across paths to push them along  |  	 преко путања да их гурате  |  
+	 an anchor or path segment to select it  |  	 сидро или сегмент путање да га одаберете  |  
+	 an object to copy its attributes  |  	 објекат да копирате његове атрибуте  |  
+	 an object, then another to blend them  |  	 објекат, затим други да их стопите  |  
 	 cancels  |  Double-click the tool for options	 отказује  |  Двоструки клик на алат за опције
 	 for exact size	 за тачну величину
 	 for exact values	 за тачне вредности
-	 from center  |  	 из средишта  |
+	 from center  |  	 из средишта  |  
 	 keeps its proportions)	 задржава пропорције)
-	 near a selected pin to rotate  |  	 близу изабране прибадаче за ротацију  |
+	 near a selected pin to rotate  |  	 близу изабране прибадаче за ротацију  |  
 	 on the canvas to create one	 на платно да креирате један
 	 on the canvas to create one (	 на платно да креирате један (
-	 out from a highlighted edge to place its dimension  |  	 од истакнуте ивице да поставите њену коту  |
-	 over paths to roughen their outlines  |  	 преко путања да охрапавите њихове обрисе  |
-	 over paths, and hold still to keep going  |  	 преко путања и мирујте да наставите  |
-	 right or left to zoom in or out  |  	 десно или лево за увећање или умањење  |
+	 out from a highlighted edge to place its dimension  |  	 од истакнуте ивице да поставите њену коту  |  
+	 over paths to roughen their outlines  |  	 преко путања да охрапавите њихове обрисе  |  
+	 over paths, and hold still to keep going  |  	 преко путања и мирујте да наставите  |  
+	 right or left to zoom in or out  |  	 десно или лево за увећање или умањење  |  
 	 selects several, or draws one inside an artboard)	 одабире више или црта један унутар радне плоче)
-	 the art to add a pin  |  	 по цртежу да додате прибадачу  |
+	 the art to add a pin  |  	 по цртежу да додате прибадачу  |  
 	 the object to duplicate	 објекат за дуплицирање
-	 the object to select  |  	 објекат за избор  |
+	 the object to select  |  	 објекат за избор  |  
 	 to add	 за додавање
-	 to add a corner point  |  	 за додавање угаоне тачке  |
-	 to add a smooth point  |  	 за додавање глатке тачке  |
-	 to add smooth points  |  	 за додавање глатких тачака  |
-	 to apply the selection's to it  |  	 да примените онај из избора  |
-	 to blend from it  |  	 да стапате од њега  |
-	 to change one side  |  	 за промену једне стране  |
-	 to close  |  	 за затварање  |
-	 to constrain proportions  |  	 за задржавање пропорција  |
-	 to copy  |  	 за копирање  |
-	 to create area type  |  	 за креирање текста у подручју  |
-	 to create point type  |  	 за креирање тачкастог текста  |
-	 to draw  |  	 за цртање  |
+	 to add a corner point  |  	 за додавање угаоне тачке  |  
+	 to add a smooth point  |  	 за додавање глатке тачке  |  
+	 to add smooth points  |  	 за додавање глатких тачака  |  
+	 to apply the selection's to it  |  	 да примените онај из избора  |  
+	 to blend from it  |  	 да стапате од њега  |  
+	 to change one side  |  	 за промену једне стране  |  
+	 to close  |  	 за затварање  |  
+	 to constrain proportions  |  	 за задржавање пропорција  |  
+	 to copy  |  	 за копирање  |  
+	 to create area type  |  	 за креирање текста у подручју  |  
+	 to create point type  |  	 за креирање тачкастог текста  |  
+	 to draw  |  	 за цртање  |  
 	 to exit editing	 за излазак из уређивања
 	 to finish	 за завршетак
 	 to keep zooming	 за наставак зумирања
-	 to move  |  	 за померање  |
-	 to move in perspective  |  	 за померање у перспективи  |
+	 to move  |  	 за померање  |  
+	 to move in perspective  |  	 за померање у перспективи  |  
 	 to pan the view	 за померање приказа
 	 to remove pins	 за уклањање прибадача
 	 to remove points	 за уклањање тачака
 	 to sample a color	 за узимање узорка боје
 	 to scale in perspective	 за скалирање у перспективи
 	 to search every command	 за претрагу свих наредби
-	 to select an artboard  |  	 за избор радне плоче  |
-	 to select more pins  |  	 за избор више прибадача  |
-	 to select more points  |  	 за избор више тачака  |
-	 to select multiple objects  |  	 за избор више објеката  |
+	 to select an artboard  |  	 за избор радне плоче  |  
+	 to select more pins  |  	 за избор више прибадача  |  
+	 to select more points  |  	 за избор више тачака  |  
+	 to select multiple objects  |  	 за избор више објеката  |  
 	 to set spacing and orientation	 за постављање размака и оријентације
-	 to set the reference point  |  	 за постављање референтне тачке  |
+	 to set the reference point  |  	 за постављање референтне тачке  |  
 	 to size the brush (	 за величину четкице (
-	 to toggle corner  |  	 за пребацивање угла  |
-	 to transform  |  	 за трансформисање  |
-	 to zoom in  |  	 за увећање  |
+	 to toggle corner  |  	 за пребацивање угла  |  
+	 to transform  |  	 за трансформисање  |  
+	 to zoom in  |  	 за увећање  |  
 	 to zoom into an area	 за зумирање подручја
-	 to zoom out  |  	 за умањење  |
-	 while dragging to move perpendicular to the plane  |  	 током превлачења за померање вертикално на раван  |
+	 to zoom out  |  	 за умањење  |  
+	 while dragging to move perpendicular to the plane  |  	 током превлачења за померање вертикално на раван  |  
 @msg	"{0}" is not a colour: write it as #rrggbb	"{0}" није боја: напишите је као #rrggbb
 	(closest)	(најближе)
 	+ Add Scale	+ Додај скалу
@@ -2983,7 +2983,7 @@ effect	Points	Тачке
 	Preset {number}	Предложак {number}
 	Preset {}	Предложак {}
 	Presets you save with the Save Preset button appear here.	Предлошци које сачувате дугметом Сачувај предложак појављују се овде.
-	Press 	Притисните
+	Press 	Притисните 
 	Press a key…	Притисните типку…
 	Press Quality	Штампарски квалитет
 	Preview (1 inch on the page)	Преглед (1 инч на страници)
@@ -4299,7 +4299,7 @@ diagnostics	ui	интерфејс
 @msg	Updated {_1} linked file(s) changed on disk	Ажурирано повезаних датотека промењених на диску: {_1}
 	Updated {} image(s)	Ажурирано слика: {}
 	URL:	URL:
-	Use 	Користите
+	Use 	Користите 
 	Use Artboards	Користи радне плоче
 	Use Black Point Compensation	Користи компензацију црне тачке
 	Use Compression	Користи компресију

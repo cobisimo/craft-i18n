@@ -71,8 +71,8 @@
 	Whole words	Samo cele reči
 
 # Untranslated source rows; remove # and supply a Serbian Cyrillic translation.
-	  Cancel  	  Otkaži
-	  OK  	  U redu
+	  Cancel  	  Otkaži  
+	  OK  	  U redu  
 	 or [	 ili [
 	* Wildcard Match	* Podudaranje džokera
 	*VARIES*	*RAZLIČITO*

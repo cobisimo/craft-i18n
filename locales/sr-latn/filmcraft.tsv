@@ -108,7 +108,7 @@
 	 (removed from {list})	 (uklonjeno iz {list})
 	 (unavailable)	 (nedostupno)
 	 ({ch} output channels)	 ({ch} izlaznih kanala)
-	 and 	 i
+	 and 	 i 
 	 frames	 sličica
 	 seconds	 sekundi
 	 · {time} left	 · preostalo {time}
@@ -1994,7 +1994,7 @@
 	Post-roll:	Postrol:
 	Posterize Time	Posterizuj vreme
 	Postroll	Postrol
-	pre 	pre
+	pre 	pre 
 	Pre-Delay	Predkašnjenje
 	Pre-Fader	Pre fadera
 	Pre-roll:	Predrol:

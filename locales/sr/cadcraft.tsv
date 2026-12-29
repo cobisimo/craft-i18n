@@ -71,8 +71,8 @@
 	Whole words	Само целе речи
 
 # Untranslated source rows; remove # and supply a Serbian Cyrillic translation.
-	  Cancel  	  Откажи
-	  OK  	  У реду
+	  Cancel  	  Откажи  
+	  OK  	  У реду  
 	 or [	 или [
 	* Wildcard Match	* Подударање џокера
 	*VARIES*	*РАЗЛИЧИТО*
