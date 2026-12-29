@@ -52,7 +52,7 @@
 	Alignment	Поравнање
 	Alignment:	Поравнање:
 	All	Сви
-	All Caps	Све велика слова
+	All Caps	Сва велика слова
 	All Categories	Све категорије
 	All files	Све датотеке
 	All Layers	Сви слојеви
@@ -148,7 +148,7 @@
 	Brick	Цигла
 	Brightness	Осветљеност
 	Bring Forward	Помери напред
-	Bring to Front	Постави на врх
+	Bring to Front	Премести на врх
 	Brown	Смеђа
 	Browse	Потражи
 	Browse…	Потражи…
@@ -167,7 +167,7 @@
 	Category	Категорија
 	Category:	Категорија:
 	Cell Size	Величина ћелије
-	Center	Центар
+	Center	Центрирај
 	Center X	Центар X
 	Center Y	Центар Y
 	Centered	Центрирано
@@ -255,7 +255,7 @@
 	Copies	Примерци
 	Copies:	Примерци:
 	Copy	Копирај
-	Copyright	Ауторска права
+	Copyright	Знак ауторског права
 	Copyrighted	Заштићено ауторским правима
 	Corner	Угао
 	Corners	Углови
@@ -273,7 +273,7 @@
 	Crystallize	Кристализација
 	Crystallize…	Кристализација…
 	Ctrl	Ctrl
-	Current	Текуће
+	Current	Тренутна
 	Current page	Тренутна страница
 	Current Time	Тренутно време
 	Curvature	Закривљеност
@@ -338,7 +338,7 @@
 	Discord	Discord
 	Discretionary Ligatures	Опционе лигатуре
 	Dismiss	Одбаци
-	Display	Екран
+	Display	Приказ
 	Display name	Име за приказ
 	Distance	Удаљеност
 	Distort	Изобличење
@@ -668,7 +668,7 @@
 	Linear Burn	Линеарно затамњивање
 	Linear Gradient	Линеарни градијент
 	Linear Light	Линеарно светло
-	Lines	Линије
+	Lines	Редови
 	Lines +/−	Редови +/−
 	Lines added	Додати редови
 	Lines deleted	Обрисани редови
@@ -936,7 +936,7 @@
 	Recent Files	Недавне датотеке
 	Recover	Опорави
 	Rectangle	Правоугаоник
-	Rectangle Tool	Алатка за правоугаоник
+	Rectangle Tool	Алатка правоугаоник
 	Rectangular	Правоугаона
 	Red	Црвена
 	Redo	Понови
@@ -1013,7 +1013,7 @@
 	Save Selection…	Сачувај селекцију…
 	Saved	Сачувано
 	Save…	Сачувај…
-	Scale	Скалирање
+	Scale	Размера
 	Scale:	Размера:
 	Scaling	Скалирање
 	Scratch Disks	Радни дискови
@@ -1024,7 +1024,7 @@
 	Search	Претрага
 	Security	Безбедност
 	Segments	Сегменти
-	Select	Селекција
+	Select	Изабери
 	Select All	Изабери све
 	Select Objects	Изабери објекте
 	Select:	Изабери:
@@ -1064,8 +1064,8 @@
 	Show in Folder	Прикажи у фасцикли
 	Show Mask	Прикажи маску
 	Show Mesh	Прикажи мрежицу
-	Show rulers	Прикажи лењире
 	Show Rulers	Прикажи лењире
+	Show rulers	Прикажи лењире
 	Show Tool Tips	Прикажи савете за алатке
 	Show:	Прикажи:
 	Sides:	Странице:
@@ -1080,7 +1080,7 @@
 	Slice Tool	Алатка за исецање на исечке
 	Slices	Исечци
 	Small	Мала
-	Small Caps	Мала слова
+	Small Caps	Мала почетна слова
 	Smart Blur	Паметно замућење
 	Smart Blur…	Паметно замућење…
 	Smart Guides	Паметне водиље
@@ -1105,7 +1105,7 @@
 	Speckle	Пегавост
 	Speed	Брзина
 	Spelling	Правопис
-	Spherize	Претвори у сферу
+	Spherize	Сферизација
 	Split	Подели
 	Spot Color	Посебна боја
 	Spray Radius	Полупречник распршивања
@@ -1138,7 +1138,7 @@
 	Styles	Стилови
 	Stylize	Стилизација
 	Subdivisions	Поделе
-	Subject	Тема
+	Subject	Субјекат
 	Subscript	Индекс
 	Subset	Подскуп
 	Subtitle	Поднаслов

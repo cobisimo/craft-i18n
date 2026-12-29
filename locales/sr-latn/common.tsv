@@ -52,7 +52,7 @@
 	Alignment	Poravnanje
 	Alignment:	Poravnanje:
 	All	Svi
-	All Caps	Sve velika slova
+	All Caps	Sva velika slova
 	All Categories	Sve kategorije
 	All files	Sve datoteke
 	All Layers	Svi slojevi
@@ -148,7 +148,7 @@
 	Brick	Cigla
 	Brightness	Osvetljenost
 	Bring Forward	Pomeri napred
-	Bring to Front	Postavi na vrh
+	Bring to Front	Premesti na vrh
 	Brown	Smeđa
 	Browse	Potraži
 	Browse…	Potraži…
@@ -167,7 +167,7 @@
 	Category	Kategorija
 	Category:	Kategorija:
 	Cell Size	Veličina ćelije
-	Center	Centar
+	Center	Centriraj
 	Center X	Centar X
 	Center Y	Centar Y
 	Centered	Centrirano
@@ -255,7 +255,7 @@
 	Copies	Primerci
 	Copies:	Primerci:
 	Copy	Kopiraj
-	Copyright	Autorska prava
+	Copyright	Znak autorskog prava
 	Copyrighted	Zaštićeno autorskim pravima
 	Corner	Ugao
 	Corners	Uglovi
@@ -273,7 +273,7 @@
 	Crystallize	Kristalizacija
 	Crystallize…	Kristalizacija…
 	Ctrl	Ctrl
-	Current	Tekuće
+	Current	Trenutna
 	Current page	Trenutna stranica
 	Current Time	Trenutno vreme
 	Curvature	Zakrivljenost
@@ -338,7 +338,7 @@
 	Discord	Discord
 	Discretionary Ligatures	Opcione ligature
 	Dismiss	Odbaci
-	Display	Ekran
+	Display	Prikaz
 	Display name	Ime za prikaz
 	Distance	Udaljenost
 	Distort	Izobličenje
@@ -668,7 +668,7 @@
 	Linear Burn	Linearno zatamnjivanje
 	Linear Gradient	Linearni gradijent
 	Linear Light	Linearno svetlo
-	Lines	Linije
+	Lines	Redovi
 	Lines +/−	Redovi +/−
 	Lines added	Dodati redovi
 	Lines deleted	Obrisani redovi
@@ -936,7 +936,7 @@
 	Recent Files	Nedavne datoteke
 	Recover	Oporavi
 	Rectangle	Pravougaonik
-	Rectangle Tool	Alatka za pravougaonik
+	Rectangle Tool	Alatka pravougaonik
 	Rectangular	Pravougaona
 	Red	Crvena
 	Redo	Ponovi
@@ -1013,7 +1013,7 @@
 	Save Selection…	Sačuvaj selekciju…
 	Saved	Sačuvano
 	Save…	Sačuvaj…
-	Scale	Skaliranje
+	Scale	Razmera
 	Scale:	Razmera:
 	Scaling	Skaliranje
 	Scratch Disks	Radni diskovi
@@ -1024,7 +1024,7 @@
 	Search	Pretraga
 	Security	Bezbednost
 	Segments	Segmenti
-	Select	Selekcija
+	Select	Izaberi
 	Select All	Izaberi sve
 	Select Objects	Izaberi objekte
 	Select:	Izaberi:
@@ -1064,8 +1064,8 @@
 	Show in Folder	Prikaži u fascikli
 	Show Mask	Prikaži masku
 	Show Mesh	Prikaži mrežicu
-	Show rulers	Prikaži lenjire
 	Show Rulers	Prikaži lenjire
+	Show rulers	Prikaži lenjire
 	Show Tool Tips	Prikaži savete za alatke
 	Show:	Prikaži:
 	Sides:	Stranice:
@@ -1080,7 +1080,7 @@
 	Slice Tool	Alatka za isecanje na isečke
 	Slices	Isečci
 	Small	Mala
-	Small Caps	Mala slova
+	Small Caps	Mala početna slova
 	Smart Blur	Pametno zamućenje
 	Smart Blur…	Pametno zamućenje…
 	Smart Guides	Pametne vodilje
@@ -1105,7 +1105,7 @@
 	Speckle	Pegavost
 	Speed	Brzina
 	Spelling	Pravopis
-	Spherize	Pretvori u sferu
+	Spherize	Sferizacija
 	Split	Podeli
 	Spot Color	Posebna boja
 	Spray Radius	Poluprečnik raspršivanja
@@ -1138,7 +1138,7 @@
 	Styles	Stilovi
 	Stylize	Stilizacija
 	Subdivisions	Podele
-	Subject	Tema
+	Subject	Subjekat
 	Subscript	Indeks
 	Subset	Podskup
 	Subtitle	Podnaslov
